@@ -871,6 +871,42 @@ ${list.map((e) => e.xml).join('\n')}
 ${[...parts.keys()].map((k) => `  <sitemap><loc>${SITE_URL}/sitemap-${k}.xml</loc>${newest(parts.get(k)) ? `<lastmod>${newest(parts.get(k))}</lastmod>` : ''}</sitemap>`).join('\n')}
 </sitemapindex>
 `);
+  // /rss.xml: Korean pages as an RSS 2.0 feed (Naver Search Advisor "RSS 제출"). Newest first, title/description read from the built pages.
+  {
+    const x = (s) => String(s).replace(/&(?!(?:amp|lt|gt|quot|#\d+);)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+    const items = [];
+    for (const { path } of parts.get('ko') ?? []) {
+      const file = new URL(`..${path}index.html`, import.meta.url);
+      if (!existsSync(file)) continue;
+      const html = readFileSync(file, 'utf8');
+      if (/name="robots" content="noindex/.test(html)) continue;
+      const title = html.match(/<title>([^<]*)<\/title>/)?.[1];
+      const desc = html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? '';
+      if (!title) continue;
+      items.push({ path, title: unesc(title), desc: unesc(desc), date: lastmod[path] ?? '2026-01-01' });
+    }
+    items.sort((a, b) => b.date.localeCompare(a.date) || a.path.localeCompare(b.path));
+    const rfc = (d) => new Date(`${d}T09:00:00+09:00`).toUTCString();
+    writeFileSync(new URL('../rss.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>DigiStep365 – 휴대폰 사용법 무료 교육</title>
+<link>${SITE_URL}/</link>
+<description>갤럭시·아이폰·카카오톡·유튜브 사용법과 생활 디지털 교육을 그림과 음성으로 한 단계씩 배우는 무료 수업</description>
+<language>ko</language>
+<atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml"/>
+${items[0] ? `<lastBuildDate>${rfc(items[0].date)}</lastBuildDate>\n` : ''}${items.map((i) => `<item>
+<title>${x(i.title)}</title>
+<link>${SITE_URL}${i.path}</link>
+<guid isPermaLink="true">${SITE_URL}${i.path}</guid>
+<description>${x(i.desc)}</description>
+<pubDate>${rfc(i.date)}</pubDate>
+</item>`).join('\n')}
+</channel>
+</rss>
+`);
+  }
   // /llms.txt: short site guide for AI search tools (built from the same data, so the numbers stay right)
   {
     const ko = [['갤럭시 사용법', '/learn/galaxy/'], ['아이폰 사용법', '/learn/iphone/'], ['카카오톡 사용법', '/learn/kakaotalk/'], ['유튜브 사용법', '/learn/youtube/'], ['전화 사기 예방 교실', '/learn/scam/'], ['생활 디지털 연습장(키오스크·교통·병원·은행 앱)', '/learn/digital/'], ['시니어 AI 교실(ChatGPT·Gemini)', '/learn/ai/'], ['시니어 창작교실', '/learn/creative/'], ['시니어 재취업·창업교실', '/learn/career/']];
