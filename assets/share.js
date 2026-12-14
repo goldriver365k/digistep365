@@ -59,3 +59,29 @@
     if (e.target.closest('[data-qr-close]') || e.target === dialog) dialog.close();
   });
 })();
+
+// HelloLife365 홈으로 가는 줄: 모든 페이지 맨 위(언어는 <html lang> 기준). 스타일은 hl-bar.css.
+(() => {
+  if (document.querySelector('.hl-bar')) return;
+  const L = {
+    ko: '홈으로 가기', en: 'Back to home', 'zh-hant': '回首頁', 'zh-hans': '返回首页', ja: 'ホームへ', de: 'Zur Startseite', es: 'Ir al inicio',
+    pt: 'Voltar ao início', fr: "Retour à l'accueil", vi: 'Về trang chủ', id: 'Ke beranda', th: 'กลับหน้าแรก', hi: 'होम पर जाएँ', it: 'Vai alla home',
+    ru: 'На главную', tr: 'Ana sayfaya dön', ms: 'Kembali ke laman utama', fil: 'Bumalik sa home', bn: 'হোমে ফিরুন', ar: 'العودة إلى الرئيسية',
+  };
+  const lang = (document.documentElement.lang || 'ko').toLowerCase();
+  const key = lang.startsWith('zh') ? (/hant|tw|hk/.test(lang) ? 'zh-hant' : 'zh-hans') : lang.split('-')[0];
+  const rtl = document.documentElement.dir === 'rtl';
+  const css = document.createElement('link');
+  css.rel = 'stylesheet'; css.href = '/assets/hl-bar.css';
+  document.head.appendChild(css);
+  const bar = document.createElement('div');
+  bar.className = 'hl-bar';
+  const a = document.createElement('a');
+  a.href = 'https://hellolife365.com';
+  const arrow = document.createElement('span'); arrow.setAttribute('aria-hidden', 'true'); arrow.textContent = '🏠';
+  const name = document.createElement('span'); name.textContent = 'HelloLife365';
+  const label = document.createElement('span'); label.textContent = L[key] || L.en;
+  a.append(arrow, name, label); bar.appendChild(a);
+  const first = document.body.firstElementChild;
+  if (first && first.tagName === 'A' && /sr-only|skip/.test(first.className)) first.after(bar); else document.body.prepend(bar);
+})();
