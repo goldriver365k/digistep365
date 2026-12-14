@@ -1,0 +1,751 @@
+1|Tap “{x}”.
+2|Turn on “{x}”.
+3|Choose “{x}”.
+4|How to Use YouTube
+5|From music and videos to your own YouTube channel
+6|How to Use YouTube | Free YouTube Tutorial for Beginners & Seniors | DigiStep365
+7|Free YouTube user guide for beginners and seniors: install the app, watch videos, listen to music, subscribe, captions, Shorts and your own channel.
+8|DigiStep365 is an independent educational website and is not affiliated with, sponsored, or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.
+9|The pictures are example screens drawn for learning, not the real app. Menu names and positions may differ slightly by phone, country and app version.
+10|Galaxy (Android)
+11|iPhone
+12|Choose your phone
+13|The steps are the same on Galaxy and iPhone.
+14|YouTube Premium (paid)
+15|Stop
+16|This device has no voice for this language. Please read the text instead.
+17|{n} lessons
+18|{n} steps
+19|{c} chapters · {n} lessons
+20|All lessons
+21|Basics
+22|Everyday use
+23|Safety and settings
+24|Creating videos
+25|Start from the first lesson, or pick any lesson you need. Each lesson shows one action per step.
+26|From music and videos to your own YouTube channel
+27|Getting started with YouTube
+28|Understanding the YouTube screen
+29|Searching for videos
+30|Watching videos
+31|Making videos easier to watch
+32|Subscribing to channels
+33|Likes and comments
+34|Sharing videos
+35|Listening to music
+36|Using YouTube Shorts
+37|Saving videos to watch again
+38|Watching YouTube on a TV
+39|Managing YouTube settings
+40|Privacy and history
+41|Using YouTube safely
+42|About YouTube Premium
+43|Creating your own channel
+44|Uploading a video
+45|Making YouTube Shorts
+46|Managing your channel
+47|Install the YouTube app
+48|Open the YouTube app
+49|Update the YouTube app
+50|Sign in to YouTube
+51|Sign out of YouTube
+52|The YouTube home screen
+53|Find the search button
+54|The Subscriptions screen
+55|The Shorts screen
+56|The “You” page
+57|Search by typing
+58|Search with your voice
+59|Use search filters
+60|Search for a channel
+61|Use your search history
+62|Play a video
+63|Pause a video
+64|Watch in full screen
+65|Skip forward or back
+66|Continue a video you started
+67|Turn on captions
+68|Caption settings (language and size)
+69|Change video quality
+70|Change playback speed
+71|Turn the screen sideways
+72|Subscribe to a channel
+73|Unsubscribe from a channel
+74|See your subscriptions
+75|Get notified about new videos
+76|Watch the newest videos
+77|Like a video
+78|Write a comment
+79|Edit your comment
+80|Delete your comment
+81|Reply to a comment
+82|Copy a video link
+83|Send a video in a messenger app
+84|Send a video by text message
+85|Share to other apps
+86|Open a YouTube link you received
+87|Find songs by singer
+88|Find a song by title
+89|Listen to a playlist of songs
+90|Keep songs playing (Autoplay)
+91|Save a song you like
+92|Watch Shorts
+93|Go to the next Short
+94|Like a Short
+95|Share a Short
+96|Search for Shorts
+97|Save to Watch later
+98|See your watch history
+99|Create a playlist
+100|Add a video to a playlist
+101|Remove a video from a playlist
+102|Link your phone to a smart TV (TV code)
+103|Send a video to the TV (Cast)
+104|Control the TV with your phone
+105|Stop casting to the TV
+106|When the TV will not connect
+107|Change the YouTube language
+108|Turn notifications on or off
+109|Turn off Autoplay
+110|Save mobile data
+111|Use the dark theme
+112|Clear your watch history
+113|Clear your search history
+114|Pause watch history
+115|Keep subscriptions and playlists private
+116|Protect your Google Account
+117|Recognize ads
+118|Avoid scams on YouTube
+119|Report a harmful video
+120|Avoid a channel and block users
+121|Turn on Restricted Mode
+122|Free YouTube vs Premium
+123|The Premium sign-up screen
+124|Download videos to watch offline
+125|Keep playing with the screen off
+126|Cancel YouTube Premium
+127|Create a YouTube channel
+128|Change your channel name
+129|Change your profile picture
+130|Write a channel description
+131|Change your channel handle
+132|Choose a video to upload
+133|Write a title
+134|Write a description
+135|Choose who can see it
+136|Upload the video
+137|Record a Short
+138|Add music to a Short
+139|Add text to a Short
+140|Trim a Short
+141|Post your Short
+142|Use the YouTube Studio app
+143|Check your views
+144|Check your subscribers
+145|Manage comments
+146|Understand copyright
+147|Many Galaxy phones already have the YouTube app. First look for it on your home screen or in your app list.
+148|Install it only if you cannot find the app.
+149|Tap the magnifying glass (Search) at the top right.
+150|Type “YouTube” and check that the developer is “Google LLC”.
+151|Install only the official app. Never install from a link someone sends you.
+152|Confirm with your passcode or Face ID. The YouTube app is free.
+153|Look for the icon with a triangle inside a box.
+154|The YouTube home screen opens. Recommended videos go down the screen.
+155|If you only see “Open”, you already have the latest version.
+156|Wait until the update finishes. Use Wi-Fi to save mobile data.
+157|On Galaxy, YouTube often signs in by itself with the Google Account already on your phone.
+158|If you are not signed in, a list of accounts appears. Tap your account.
+159|This is a practice picture. Type your password only on the real screen of your own phone.
+160|Tap “Sign in”, then tap your Google Account in the list.
+161|If your account is not there, tap “Add account” and sign in with your Google Account.
+162|You can watch videos without signing in. Subscribing, commenting and playlists need you to sign in.
+163|Tap your name at the top.
+164|You can also tap “Switch account” under your name.
+165|On Galaxy, the Google Account stays on your phone. Only YouTube is used signed out.
+166|“Home” is the first screen. It shows videos picked for you.
+167|Tap a topic at the top to see only videos about it.
+168|Tap a video picture to start watching.
+169|The search box opens with the keyboard. Type what you want to watch.
+170|The channels you subscribe to appear in circles at the top.
+171|New videos from those channels appear below.
+172|Shorts are short, upright videos, up to about 3 minutes. Swipe up to see the next one.
+173|“History” keeps the videos you watched, newest first.
+174|“Playlists” holds the videos you saved.
+175|Tap the gear (Settings) at the top right.
+176|You change YouTube settings here.
+177|Type what you want to watch. For example: kimchi stew
+178|You can also press the search key on the keyboard.
+179|Tap the video you want to watch.
+180|Tap the microphone next to the search box.
+181|The first time, you are asked to allow the microphone. Tap “Allow”.
+182|When you see “Listening…”, say what you want to find clearly.
+183|Videos matching what you said appear.
+184|First search for something. The results appear.
+185|Tap the filter button (two lines) at the top right.
+186|Choose “This week” to see only recent videos.
+187|Type the channel name. For example: Mom’s Kitchen
+188|Tap the round channel picture at the top of the results to open the channel.
+189|Rows with a clock are things you searched before. Tap one to search again.
+190|To remove one, touch and hold it, then tap “Remove”.
+191|Tap the picture or the title.
+192|The video plays at the top. The title and channel are below.
+193|Tap the playing video once. The buttons appear.
+194|Tap Pause (two bars) in the middle of the video.
+195|Tap Play (triangle) in the middle of the video.
+196|Tap it again to keep watching from the same place.
+197|Tap Full screen (four corners) at the bottom right of the video.
+198|Turn your phone sideways to fill the screen.
+199|To go back, tap the video, then tap the same button at the bottom right again.
+200|Double-tap the right side of the video to skip ahead 10 seconds.
+201|Double-tap the left side to go back 10 seconds.
+202|Drag the red line under the video to where you want to watch.
+203|Videos you started are in “History”. The red line under a picture shows how far you watched.
+204|Tap the video. It continues where you stopped.
+205|Sign in to continue on your other devices too.
+206|Tap the video once.
+207|Tap CC (Captions) at the top of the video.
+208|Captions appear at the bottom. Tap CC again to turn them off.
+209|Captions appear only if the creator added them or they were made automatically. No CC button means the video has no captions.
+210|Tap the video once, then tap the gear (Settings) at the top.
+211|Auto-translated captions may have mistakes.
+212|To change the text size, go to You › Settings › Captions › “Caption size and style”.
+213|You can also use the phone’s caption settings (Android) or Accessibility › Subtitles & Captioning (iPhone).
+214|Higher quality uses more data. Watch on Wi-Fi.
+215|0.75x is slower. Choose “Normal” to go back.
+216|Swipe down from the top of the screen to open the quick panel.
+217|Tap “Auto rotate” to turn it on. If it says “Portrait”, rotation is locked.
+218|Go back to YouTube and turn your phone sideways.
+219|Swipe down from the top-right corner to open Control Center.
+220|If “Portrait Orientation Lock” (a lock with a round arrow) is red, tap it to turn it off.
+221|Go back to YouTube and turn your iPhone sideways.
+222|If the screen does not turn, check your phone’s rotation setting.
+223|Open a video from a channel you like.
+224|The button changes to “Subscribed”. Now you can easily see this channel’s new videos.
+225|Subscribing is free. Do not confuse it with the paid “Join” (membership) button.
+226|All your channels are listed. Tap one to open it.
+227|Tap the bell on the “Subscribed” button.
+228|“All” alerts you for every new video, “Personalized” sometimes, “None” never.
+229|If YouTube notifications are off in your phone settings, no alerts arrive.
+230|“Today” shows only videos posted today.
+231|Tap a new video to watch it.
+232|Tap the thumbs-up (Like) under the video.
+233|The thumb fills in. Liked videos are collected on your “You” page.
+234|Tap again to undo.
+235|Type your message. For example: Thank you for the video!
+236|Tap Send on the right.
+237|Anyone can read comments. Never write your phone number or address.
+238|Tap the three dots next to your comment.
+239|Fix the words, then tap Send.
+240|Type your reply, then tap Send.
+241|You see “Link copied”. In a message box, touch and hold, then tap “Paste”.
+242|Choose who to send it to.
+243|The messenger app must be installed on your phone to appear in the list.
+244|Choose who to send it to, then tap Send.
+245|Swipe the row sideways to see more apps.
+246|Your phone’s share window opens. Choose an app, such as email or notes.
+247|In your messenger, tap the video link you received.
+248|If you are asked which app to use, choose YouTube. The video starts playing.
+249|Do not open links from strangers. If a message from someone you know seems strange, call them first.
+250|Type the singer’s name. For example: Mina Song
+251|Tap the song you want to hear.
+252|Type the song title. Adding the singer’s name helps.
+253|Add “lyrics” to find videos that show the words.
+254|Search for the singer’s name plus “playlist”.
+255|A playlist plays many songs one after another.
+256|To repeat one song, turn on “Loop video”.
+257|The first time, tap “New playlist” and give it a name.
+258|Find saved songs again under “Playlists” on your “You” page.
+259|Shorts play full screen. Tap to pause, tap again to play.
+260|Swipe up on the screen. The next Short appears.
+261|Swipe down to go back to the one you just watched.
+262|Tap the thumbs-up (Like) on the right.
+263|The thumb turns blue when you liked it.
+264|You can also double-tap the video.
+265|Tap the arrow (Share) on the right.
+266|Type what you are looking for and search.
+267|Tap “Shorts” to see only short videos.
+268|Tap the three dots at the top right.
+269|Find it later under “Watch later” on your “You” page.
+270|It is next to “History”.
+271|Videos you watched are listed, newest first. Tap one to watch again.
+272|Type a name for the playlist. For example: Cooking
+273|“Private” means only you can see it.
+274|A check mark means it is saved.
+275|In the playlist, touch and hold the video, or tap the three dots next to it.
+276|On the TV, open YouTube, go to Settings and choose “Link with TV code”. A number code appears.
+277|Your TV needs the YouTube app. TV menu names differ a little by brand.
+278|Tap the Cast button (a square with waves) at the top of the video.
+279|The video plays on the TV. It keeps playing even if you use other apps on your phone.
+280|Your phone and TV must be on the same Wi-Fi.
+281|The video on the TV pauses.
+282|Use the volume buttons on the side of your phone to change the TV sound.
+283|Check that the phone and TV use the same Wi-Fi.
+284|Update the YouTube app on the phone and on the TV.
+285|Turn the TV and the Wi-Fi router off, wait 1 minute, then turn them on.
+286|If it still fails, link again with “Link with TV code”.
+287|Choose the language you want.
+288|Open the iPhone “Settings” app.
+289|Scroll down, tap “Apps”, then tap “YouTube”.
+290|Tap “Language” and choose a language.
+291|The YouTube app usually follows your phone’s language.
+292|Too many alerts? Turn off “Recommended videos”.
+293|Tap “Autoplay next video” to turn it off. Videos stop when they end.
+294|Lowers quality on mobile data to save data.
+295|“Use device theme” follows your phone setting.
+296|Clearing history cannot be undone. Recommendations start over.
+297|Touch and hold the search you want to remove.
+298|To clear everything, go to You › Settings › “Manage all history”.
+299|Videos you watch while paused are not saved.
+300|In “Security”, turn on “2-Step Verification”. Even if someone learns your password, your phone must confirm.
+301|YouTube uses your Google Account. Security is managed in your Google Account.
+302|A yellow “Ad” label means it is an advertisement, not the video.
+303|Some ads show “Skip” after a few seconds. Some cannot be skipped.
+304|Think twice before buying or sending money through an ad.
+305|“You won a prize” or “guaranteed investment” comments and videos may be scams.
+306|Ignore comments that claim to be a celebrity or YouTube staff and ask you to contact them.
+307|If unsure, ask your family or the police before you decide.
+308|Tap “Next”, then “Report”. The uploader is not told who reported.
+309|For someone who leaves bad comments on your channel, open their channel and tap the three dots.
+310|They can no longer comment on your videos.
+311|YouTube has no button that hides a channel completely. “Don’t recommend channel” keeps it out of your recommendations.
+312|Restricted Mode hides videos that may be for adults. It is not perfect.
+313|Free YouTube: watch, search, subscribe, comment, Shorts and your own channel. Ads are shown.
+314|YouTube Premium (monthly fee): no ads, downloads, and playing with the screen off (background play).
+315|Prices and benefits differ by country and how you sign up. Always check the price on the sign-up screen.
+316|Read the price and the free trial period. Signing up needs payment details.
+317|After any free trial, you are charged every month. Do not tap the payment button while practising.
+318|Downloaded videos are under “Downloads” on your “You” page. Watch them without internet.
+319|Downloads are mainly a Premium feature. In some countries free users can download some videos.
+320|Background play is a Premium feature. Without Premium, playback stops when you leave the app.
+321|On the next screen, tap “Continue to cancel”.
+322|If you signed up through the App Store, cancel in iPhone Settings. Open “Settings”.
+323|Tap your name at the top, then tap “Subscriptions”.
+324|Tap “YouTube Premium”, then “Cancel Subscription”.
+325|After canceling, you keep Premium until the end of the period you paid for.
+326|Check the channel name and handle (an address that starts with @). You can change them later.
+327|Creating a channel is free. You must be at least 13 (may differ by country).
+328|Tap “Name” and type the new name.
+329|You can change the name twice in 14 days.
+330|Tap the round profile picture.
+331|Choose a photo from your Gallery (Photos on iPhone), then tap “Save”.
+332|Tap “Description” and write about your channel. For example: Stories from my balcony garden.
+333|Do not write your phone number or home address.
+334|Tap “Handle” and change the name after @. Handles already in use are not allowed.
+335|You can change your handle twice in 14 days.
+336|Tap the + button at the bottom center.
+337|The first time, you are asked to allow access to photos and videos. Tap “Allow”.
+338|Tap the video you want to upload.
+339|When asked about Photos, choose “Allow Full Access” or “Select Photos”.
+340|Write a short title that says what it is about. For example: My first tomato harvest
+341|Write a few lines about what, when and where you filmed.
+342|To show only family, choose “Unlisted” and send them the link.
+343|Keep the app open until the upload finishes. Wi-Fi is best.
+344|The first time, allow the camera and microphone.
+345|Tap the red circle at the bottom. Tap it again to stop.
+346|Tap the check mark (Done) at the bottom right.
+347|Tap a song you like, then tap the check mark.
+348|Type your text and tap “Done”. Drag the text with your finger to move it.
+349|Drag the handles at both ends to cut what you do not need, then tap “Done”.
+350|Write a caption and check the visibility.
+351|Search for “YouTube Studio” in the Play Store (App Store on iPhone) and install it.
+352|Open the app. Your channel summary (dashboard) appears.
+353|YouTube Studio is YouTube’s free app for managing your channel.
+354|See how many times your videos were watched in the last 28 days under “Views”.
+355|On the dashboard, “Subscribers” shows your total and how many joined recently.
+356|Reply with “Reply”, or tap the three dots to remove a comment or block the user.
+357|Upload only videos, music and photos you made yourself.
+358|For music, use the free tracks in YouTube Studio’s Audio Library.
+359|If you get a copyright claim or strike, check it in Studio under “Content”.
+360|Camera
+361|Gallery
+362|Settings
+363|Messages
+364|Phone
+365|Example screen for learning
+366|Contains ads
+367|Install
+368|Get the official YouTube app on Android phones and tablets. See what the world is watching.
+369|Open
+370|Photos
+371|Photo & Video
+372|Get
+373|All
+374|Music
+375|News
+376|Cooking
+377|Live
+378|Easy kimchi stew at home
+379|Mom’s Kitchen · 25K views · 3 days ago
+380|Morning walk in the park
+381|Nature Walks · 8K views · 1 week ago
+382|Home
+383|Shorts
+384|Subscriptions
+385|You
+386|Update
+387|Installing…
+388|Your Google Account
+389|YouTube uses the Google Account on your phone.
+390|You do not need a new password for YouTube.
+391|Create a channel
+392|History
+393|View all
+394|Playlists
+395|Watch later
+396|Liked videos
+397|Your videos
+398|Downloads
+399|Choose an account
+400|Add account
+401|Practice picture only. Sign in on your own phone, never on a page someone sends you.
+402|Accounts
+403|Manage accounts on this device
+404|Use YouTube signed out
+405|Sign out
+406|Search YouTube
+407|kimchi stew recipe
+408|morning stretching
+409|kimchi stew
+410|kimchi stew easy
+411|Mom’s Kitchen
+412|Nature Walks
+413|Garden Diary
+414|Health Tips
+415|Today
+416|Videos
+417|Dislike
+418|Share
+419|Remix
+420|Subscribe
+421|Planting tomatoes on my balcony
+422|Listening…
+423|morning walk
+424|Search filters
+425|Sort by
+426|Relevance
+427|Type
+428|Upload date
+429|Any time
+430|Duration
+431|Any
+432|Mom’s Kitchen kimchi
+433|25K views · 3 days ago
+434|182K subscribers
+435|Download
+436|Save
+437|Comments 128
+438|This recipe is so easy. Thank you!
+439|« 10 seconds
+440|First, wash the kimchi well.
+441|Quality
+442|Auto (480p)
+443|Playback speed
+444|Normal
+445|Captions
+446|Off
+447|Additional settings
+448|Turn off captions
+449|English (auto-generated)
+450|Korean (auto-translated)
+451|Caption size and style
+452|Text size
+453|Caption style
+454|White on black
+455|Quality for current video
+456|Auto (recommended)
+457|Higher picture quality
+458|Data saver
+459|Advanced
+460|Galaxy quick panel
+461|Swipe down from the top with one finger.
+462|Find “Auto rotate” or “Portrait”.
+463|Auto rotate
+464|On: the screen turns with your phone.
+465|Portrait: the screen stays upright.
+466|iPhone Control Center
+467|Swipe down from the top-right corner.
+468|Find the lock with a round arrow.
+469|Portrait Orientation Lock
+470|Red: the screen stays upright.
+471|Grey: the screen turns with your iPhone.
+472|Subscribed
+473|Personalized
+474|None
+475|Unsubscribe
+476|Unsubscribe from Mom’s Kitchen?
+477|You will no longer see this channel in your Subscriptions.
+478|Cancel
+479|All subscriptions
+480|Comments
+481|Reply
+482|I tried it today and my family loved it.
+483|Add a comment…
+484|Add a comment
+485|Thank you for the video!
+486|Thank you!
+487|Edit
+488|Delete
+489|Delete comment?
+490|Delete your comment permanently?
+491|Me too! It was delicious.
+492|KakaoTalk
+493|Email
+494|More
+495|Copy link
+496|Link copied
+497|Share to
+498|Family
+499|Look at this recipe!
+500|The video link is already in the message.
+501|Choose a person, then tap Send.
+502|Share window
+503|Galaxy and iPhone each show their own share window.
+504|Choose the app you want to use.
+505|Message
+506|Mina Song spring rain
+507|Mina Song playlist
+508|Spring Rain (Official Audio)
+509|Mina Song · 1.2M views · 2 years ago
+510|Mina Song – Greatest Hits Playlist
+511|Mina Song · Playlist · 20 videos
+512|spring rain Mina Song
+513|spring rain lyrics
+514|Autoplay
+515|Plays the next video automatically
+516|Loop video
+517|Save video to…
+518|Favorite songs
+519|New playlist
+520|balcony garden
+521|balcony garden tomatoes
+522|Unwatched
+523|Add to queue
+524|Save to Watch later
+525|Save to playlist
+526|Download video
+527|Not interested
+528|Don’t recommend channel
+529|Report
+530|Mom’s Kitchen · 12:05
+531|Nature Walks · 6:40
+532|Create
+533|Title
+534|Visibility
+535|Private
+536|Soft tofu stew for beginners
+537|Mom’s Kitchen · 9:30
+538|Remove from Cooking
+539|On your TV
+540|Open the YouTube app on the TV.
+541|Settings › Link with TV code
+542|Write down the blue number code.
+543|General
+544|Watch on TV
+545|Notifications
+546|Data saving
+547|Enter TV code
+548|Linked TVs
+549|Select a device
+550|Living room TV
+551|Link with TV code
+552|Playing on Living room TV
+553|The phone works like a remote control.
+554|You can lock your phone.
+555|Volume
+556|Press the volume buttons on your phone.
+557|The TV sound changes.
+558|Disconnect
+559|Check 1: Wi-Fi
+560|Phone and TV on the same Wi-Fi network.
+561|Mobile data alone does not work for casting.
+562|Check 2: Update
+563|Update YouTube on your phone.
+564|Update YouTube on your TV.
+565|Check 3: Restart
+566|Turn off the TV and router.
+567|Wait 1 minute.
+568|Turn them on and try again.
+569|Video quality preferences
+570|Manage all history
+571|Privacy
+572|Appearance
+573|Use device theme
+574|App language
+575|Device language
+576|Restricted Mode
+577|Hides potentially mature videos
+578|Remind me to take a break
+579|iPhone Settings
+580|Settings › Apps › YouTube
+581|Older iOS: Settings › YouTube
+582|YouTube › Language
+583|Choose a language for this app only.
+584|Other apps keep the iPhone language.
+585|Scheduled digest
+586|Get all notifications once a day
+587|Activity from channels you subscribe to
+588|Recommended videos
+589|Activity on my comments
+590|Autoplay next video
+591|Mobile phone/tablet
+592|Data saving mode
+593|Uses less mobile data
+594|Reduce video quality
+595|Download over Wi-Fi only
+596|Dark theme
+597|Light theme
+598|Clear all watch history
+599|Pause watch history
+600|Remove from search history?
+601|Remove
+602|Keep all my subscriptions private
+603|Keep all my saved playlists private
+604|Google Account
+605|Switch account
+606|Google Account › Security
+607|Turn on 2-Step Verification.
+608|Never tell anyone a verification code.
+609|Use a password you use nowhere else.
+610|Ad · 0:05
+611|Skip
+612|Ads
+613|Ads pay for free YouTube.
+614|“Sponsored” and “Ad” mean paid content.
+615|Check the shop yourself before buying.
+616|Warning signs
+617|Prizes you never entered
+618|Guaranteed profits or “double your money”
+619|Asking you to message them on another app
+620|Never share
+621|Passwords or verification codes
+622|Bank or card numbers
+623|Money transfers to strangers
+624|If in doubt
+625|Stop and do not reply.
+626|Ask someone you trust.
+627|Report the comment or video.
+628|Report video
+629|Sexual content
+630|Violent or repulsive content
+631|Hateful or abusive content
+632|Harmful or dangerous acts
+633|Spam or misleading
+634|Report sent
+635|YouTube reviews the video.
+636|Your name is not shown to the uploader.
+637|Free gift for you
+638|My first tomato harvest
+639|Share channel
+640|Block user
+641|Report user
+642|Free YouTube
+643|Watch and search videos
+644|Subscribe, like and comment
+645|Make Shorts and videos
+646|Ads appear
+647|YouTube Premium (paid)
+648|No ads
+649|Download videos to watch offline
+650|Background play
+651|YouTube Music Premium included
+652|Get YouTube Premium
+653|Before you sign up
+654|Check the monthly price.
+655|Note when the free trial ends.
+656|Family and student plans may be cheaper.
+657|Download quality
+658|High (720p)
+659|Standard (480p)
+660|Low (144p)
+661|Background & downloads
+662|Always on
+663|Headphones or external speakers
+664|Purchases and memberships
+665|YouTube Premium
+666|Next billing date: Dec 1
+667|Deactivate
+668|Settings › your name › Subscriptions
+669|YouTube Premium › Cancel Subscription
+670|If you signed up on the web or Android, cancel in the YouTube app instead.
+671|Create your channel
+672|Create channel
+673|Name
+674|Handle
+675|View channel ›
+676|View channel
+677|Edit channel
+678|Manage videos
+679|Description
+680|Tell viewers about your channel
+681|Profile picture
+682|Choose a clear photo or a logo.
+683|Do not use other people’s photos.
+684|Stories from my balcony garden.
+685|Create a Short
+686|Upload a video
+687|Go live
+688|Create a post
+689|Allow access
+690|Galaxy: “Allow” lets YouTube see your gallery.
+691|You can change this later in phone settings.
+692|Photos access
+693|iPhone: “Allow Full Access” shows all videos.
+694|“Select Photos” shows only the ones you pick.
+695|Add details
+696|Next
+697|Create a title
+698|Add description
+699|Picking tomatoes on my balcony in July.
+700|Public
+701|Everyone
+702|Unlisted
+703|Anyone with the link
+704|Only you
+705|Select audience
+706|Upload video
+707|Is this video made for kids? This is required by law in many countries.
+708|Audience
+709|Yes, it’s made for kids
+710|No, it’s not made for kids
+711|Add sound
+712|Flip
+713|Speed
+714|Timer
+715|Add
+716|Only use music offered in the list.
+717|Other music may be blocked for copyright.
+718|Sound
+719|Text
+720|Timeline
+721|Filters
+722|My balcony tomatoes
+723|Drag the left handle to cut the start.
+724|Drag the right handle to cut the end.
+725|Upload Short
+726|Caption
+727|Developer: Google LLC
+728|Sign in with the same Google Account as your channel.
+729|Channel dashboard
+730|Views
+731|Last 28 days
+732|Subscribers
+733|+12 in last 28 days
+734|Watch time (hours)
+735|Dashboard
+736|Content
+737|Analytics
+738|Earn
+739|@sunny_days: Lovely tomatoes!
+740|@spam77: Free gift, message me
+741|Held for review
+742|Copyright basics
+743|Your own videos: OK
+744|TV shows, films, other people’s videos: not OK
+745|Songs you bought: still not yours to upload
+746|Audio Library
+747|Free music and sound effects
+748|Some tracks ask you to credit the artist
+749|Example YouTube screen: {x}
+750|Get the official YouTube app on iPhone and iPad. See what the world is watching.
+751|Tap the gear (Settings) at the top of the video.

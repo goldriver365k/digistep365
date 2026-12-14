@@ -1,0 +1,751 @@
+1|Ketik “{x}”.
+2|Hidupkan “{x}”.
+3|Pilih “{x}”.
+4|Panduan Menggunakan YouTube
+5|Daripada muzik dan video hingga saluran YouTube anda sendiri
+6|Cara Guna YouTube | Tutorial YouTube Percuma untuk Pemula & Warga Emas | DigiStep365
+7|Panduan YouTube percuma untuk pemula dan warga emas: pasang apl, cari dan tonton video, dengar muzik, langgan, sari kata, Shorts dan cipta saluran — langkah demi langkah dengan gambar dan suara.
+8|DigiStep365 ialah laman pendidikan bebas dan tidak bergabung dengan, ditaja atau disokong oleh YouTube atau Google. YouTube ialah tanda dagangan Google LLC.
+9|Gambar ini ialah contoh skrin yang dilukis untuk belajar, bukan apl sebenar. Nama dan kedudukan menu mungkin sedikit berbeza mengikut telefon, negara dan versi apl.
+10|Galaxy (Android)
+11|iPhone
+12|Pilih telefon anda
+13|Langkahnya sama pada Galaxy dan iPhone.
+14|YouTube Premium (berbayar)
+15|Berhenti
+16|Peranti ini tiada suara untuk bahasa ini. Sila baca teksnya.
+17|{n} pelajaran
+18|{n} langkah
+19|{c} bab · {n} pelajaran
+20|Semua pelajaran
+21|Asas
+22|Kegunaan harian
+23|Keselamatan dan tetapan
+24|Mencipta video
+25|Mula dengan pelajaran pertama, atau pilih yang anda perlukan. Setiap langkah hanya satu tindakan.
+26|Daripada muzik dan video hingga saluran YouTube anda sendiri
+27|Bermula dengan YouTube
+28|Mengenali skrin YouTube
+29|Mencari video
+30|Menonton video
+31|Menonton video dengan lebih selesa
+32|Melanggan saluran
+33|Suka dan ulasan
+34|Berkongsi video
+35|Mendengar muzik
+36|Menggunakan YouTube Shorts
+37|Menyimpan video untuk ditonton semula
+38|Menonton YouTube di TV
+39|Mengurus tetapan YouTube
+40|Privasi dan sejarah
+41|Menggunakan YouTube dengan selamat
+42|Tentang YouTube Premium
+43|Mencipta saluran sendiri
+44|Memuat naik video
+45|Membuat YouTube Shorts
+46|Mengurus saluran anda
+47|Pasang apl YouTube
+48|Buka apl YouTube
+49|Kemas kini apl YouTube
+50|Log masuk ke YouTube
+51|Log keluar daripada YouTube
+52|Skrin utama YouTube
+53|Cari butang carian
+54|Skrin Langganan
+55|Skrin Shorts
+56|Halaman “Anda”
+57|Cari dengan menaip
+58|Cari dengan suara
+59|Guna penapis carian
+60|Cari saluran
+61|Guna sejarah carian
+62|Main video
+63|Jeda video
+64|Tonton skrin penuh
+65|Langkau ke depan atau ke belakang
+66|Sambung video yang sudah ditonton
+67|Hidupkan sari kata
+68|Tetapan sari kata (bahasa dan saiz)
+69|Tukar kualiti video
+70|Tukar kelajuan main balik
+71|Pusing skrin ke sisi
+72|Langgan saluran
+73|Nyahlanggan saluran
+74|Lihat senarai langganan
+75|Dapat pemberitahuan video baharu
+76|Tonton video terbaharu
+77|Suka video
+78|Tulis ulasan
+79|Edit ulasan anda
+80|Padam ulasan anda
+81|Balas ulasan
+82|Salin pautan video
+83|Hantar video melalui apl mesej
+84|Hantar video melalui SMS
+85|Kongsi ke apl lain
+86|Buka pautan YouTube yang diterima
+87|Cari lagu mengikut penyanyi
+88|Cari lagu mengikut tajuk
+89|Dengar senarai main lagu
+90|Main lagu berterusan (Automain)
+91|Simpan lagu kegemaran
+92|Tonton Shorts
+93|Pergi ke Short seterusnya
+94|Suka Short
+95|Kongsi Short
+96|Cari Shorts
+97|Simpan ke Tonton kemudian
+98|Lihat sejarah tontonan
+99|Cipta senarai main
+100|Tambah video ke senarai main
+101|Alih keluar video daripada senarai main
+102|Sambung telefon ke TV pintar (kod TV)
+103|Hantar video ke TV (Hantar)
+104|Kawal TV dengan telefon
+105|Berhenti menghantar ke TV
+106|Jika TV tidak bersambung
+107|Tukar bahasa YouTube
+108|Hidupkan atau matikan pemberitahuan
+109|Matikan automain
+110|Jimatkan data mudah alih
+111|Guna tema gelap
+112|Kosongkan sejarah tontonan
+113|Kosongkan sejarah carian
+114|Jeda sejarah tontonan
+115|Rahsiakan langganan dan senarai main
+116|Lindungi Akaun Google anda
+117|Kenal pasti iklan
+118|Elak penipuan di YouTube
+119|Laporkan video berbahaya
+120|Elak saluran dan sekat pengguna
+121|Hidupkan Mod Terhad
+122|YouTube percuma vs Premium
+123|Skrin pendaftaran Premium
+124|Muat turun video untuk tonton di luar talian
+125|Terus main ketika skrin dimatikan
+126|Batalkan langganan YouTube Premium
+127|Cipta saluran YouTube
+128|Tukar nama saluran
+129|Tukar gambar profil
+130|Tulis penerangan saluran
+131|Tukar nama pengendali saluran
+132|Pilih video untuk dimuat naik
+133|Tulis tajuk
+134|Tulis penerangan
+135|Pilih siapa yang boleh melihat
+136|Muat naik video
+137|Rakam Short
+138|Tambah muzik pada Short
+139|Tambah teks pada Short
+140|Pangkas Short
+141|Siarkan Short anda
+142|Guna apl YouTube Studio
+143|Semak tontonan anda
+144|Semak pelanggan anda
+145|Urus ulasan
+146|Fahami hak cipta
+147|Banyak telefon Galaxy sudah ada apl YouTube. Cari dahulu di skrin utama atau senarai apl.
+148|Pasang hanya jika anda tidak menjumpai apl itu.
+149|Ketik kanta pembesar (Cari) di bahagian atas kanan.
+150|Taip “YouTube” dan pastikan pembangunnya “Google LLC”.
+151|Pasang apl rasmi sahaja. Jangan sekali-kali pasang daripada pautan yang dihantar orang.
+152|Sahkan dengan kod laluan atau Face ID. Apl YouTube adalah percuma.
+153|Cari ikon segi tiga di dalam kotak.
+154|Skrin utama YouTube terbuka. Video cadangan bersambung ke bawah.
+155|Jika anda hanya nampak “Buka”, anda sudah ada versi terkini.
+156|Tunggu sehingga kemas kini selesai. Guna Wi-Fi untuk jimat data.
+157|Pada Galaxy, YouTube selalunya log masuk sendiri dengan Akaun Google yang sudah ada dalam telefon.
+158|Jika anda belum log masuk, senarai akaun akan muncul. Ketik akaun anda.
+159|Ini gambar latihan. Taip kata laluan hanya pada skrin sebenar telefon anda sendiri.
+160|Ketik “Log masuk”, kemudian ketik Akaun Google anda dalam senarai.
+161|Jika akaun anda tiada, ketik “Tambah akaun” dan log masuk dengan Akaun Google anda.
+162|Anda boleh menonton tanpa log masuk. Melanggan, mengulas dan senarai main memerlukan log masuk.
+163|Ketik nama anda di bahagian atas.
+164|Anda juga boleh ketik “Tukar akaun” di bawah nama anda.
+165|Pada Galaxy, Akaun Google kekal dalam telefon. Hanya YouTube digunakan tanpa log masuk.
+166|“Utama” ialah skrin pertama. Ia menunjukkan video yang dipilih untuk anda.
+167|Ketik topik di bahagian atas untuk melihat video topik itu sahaja.
+168|Ketik gambar video untuk mula menonton.
+169|Kotak carian terbuka bersama papan kekunci. Taip apa yang ingin ditonton.
+170|Saluran yang anda langgan muncul dalam bulatan di bahagian atas.
+171|Video baharu daripada saluran itu muncul di bawahnya.
+172|Shorts ialah video pendek menegak, hingga kira-kira 3 minit. Leret ke atas untuk yang seterusnya.
+173|“Sejarah” menyimpan video yang anda tonton, yang terbaharu dahulu.
+174|“Senarai main” mengandungi video yang anda simpan.
+175|Ketik gear (Tetapan) di bahagian atas kanan.
+176|Di sini anda menukar tetapan YouTube.
+177|Taip apa yang ingin ditonton. Contoh: sup kimchi
+178|Anda juga boleh tekan kekunci carian pada papan kekunci.
+179|Ketik video yang ingin ditonton.
+180|Ketik mikrofon di sebelah kotak carian.
+181|Kali pertama, anda diminta membenarkan mikrofon. Ketik “Benarkan”.
+182|Apabila nampak “Mendengar…”, sebut dengan jelas apa yang dicari.
+183|Video yang sepadan dengan sebutan anda akan muncul.
+184|Cari sesuatu dahulu. Hasilnya muncul.
+185|Ketik butang penapis (dua garisan) di bahagian atas kanan.
+186|Pilih “Minggu ini” untuk melihat video terbaharu sahaja.
+187|Taip nama saluran. Contoh: Dapur Ibu
+188|Ketik gambar bulat saluran di atas hasil carian untuk membuka saluran.
+189|Baris dengan jam ialah carian lalu. Ketik untuk mencari semula.
+190|Untuk membuangnya, sentuh lama, kemudian ketik “Alih keluar”.
+191|Ketik gambar atau tajuknya.
+192|Video dimainkan di bahagian atas. Tajuk dan saluran di bawahnya.
+193|Ketik sekali video yang sedang dimainkan. Butang-butang muncul.
+194|Ketik Jeda (dua bar) di tengah video.
+195|Ketik Main (segi tiga) di tengah video.
+196|Ketik sekali lagi untuk sambung dari tempat yang sama.
+197|Ketik Skrin penuh (empat penjuru) di bahagian bawah kanan video.
+198|Pusing telefon ke sisi supaya memenuhi skrin.
+199|Untuk kembali, ketik video, kemudian ketik butang yang sama di bawah kanan sekali lagi.
+200|Ketik dua kali bahagian kanan video untuk ke depan 10 saat.
+201|Ketik dua kali bahagian kiri untuk ke belakang 10 saat.
+202|Seret garisan merah di bawah video ke bahagian yang ingin ditonton.
+203|Video yang sudah dimulakan ada dalam “Sejarah”. Garisan merah di bawah gambar menunjukkan setakat mana anda menonton.
+204|Ketik video itu. Ia bersambung dari tempat anda berhenti.
+205|Log masuk untuk sambung juga pada peranti lain.
+206|Ketik video sekali.
+207|Ketik CC (Sari kata) di bahagian atas video.
+208|Sari kata muncul di bawah. Ketik CC sekali lagi untuk mematikannya.
+209|Sari kata hanya ada jika pencipta menambahnya atau ia dijana secara automatik. Tiada butang CC bermakna video tiada sari kata.
+210|Ketik video sekali, kemudian ketik gear (Tetapan) di bahagian atas.
+211|Sari kata terjemahan automatik mungkin ada kesilapan.
+212|Untuk saiz teks, pergi ke Anda › Tetapan › Sari kata › “Saiz dan gaya sari kata”.
+213|Anda juga boleh guna tetapan sari kata telefon (Android) atau Kebolehcapaian › Sari Kata (iPhone).
+214|Kualiti tinggi guna lebih banyak data. Tonton dengan Wi-Fi.
+215|0.75x lebih perlahan. Pilih “Biasa” untuk kembali.
+216|Leret ke bawah dari atas skrin untuk membuka panel pantas.
+217|Ketik “Autoputar” untuk menghidupkannya. Jika tertulis “Potret”, putaran dikunci.
+218|Kembali ke YouTube dan pusing telefon ke sisi.
+219|Leret ke bawah dari penjuru atas kanan untuk membuka Pusat Kawalan.
+220|Jika “Kunci Orientasi Potret” (mangga dengan anak panah bulat) berwarna merah, ketik untuk mematikannya.
+221|Kembali ke YouTube dan pusing iPhone ke sisi.
+222|Jika skrin tidak berpusing, semak tetapan putaran telefon.
+223|Buka video daripada saluran yang anda suka.
+224|Butang bertukar kepada “Dilanggan”. Kini video baharu saluran ini mudah dilihat.
+225|Melanggan adalah percuma. Jangan keliru dengan butang berbayar “Sertai” (keahlian).
+226|Semua saluran anda disenaraikan. Ketik satu untuk membukanya.
+227|Ketik loceng pada butang “Dilanggan”.
+228|“Semua” memberitahu setiap video baharu, “Diperibadikan” kadangkala, “Tiada” tidak pernah.
+229|Jika pemberitahuan YouTube dimatikan dalam tetapan telefon, tiada makluman akan sampai.
+230|“Hari ini” menunjukkan video yang disiarkan hari ini sahaja.
+231|Ketik video baharu untuk menontonnya.
+232|Ketik ibu jari ke atas (Suka) di bawah video.
+233|Ibu jari menjadi berisi. Video yang disukai dikumpul di halaman “Anda”.
+234|Ketik sekali lagi untuk membatalkan.
+235|Taip mesej anda. Contoh: Terima kasih atas video ini!
+236|Ketik Hantar di sebelah kanan.
+237|Sesiapa boleh membaca ulasan. Jangan sekali-kali tulis nombor telefon atau alamat anda.
+238|Ketik tiga titik di sebelah ulasan anda.
+239|Betulkan perkataan, kemudian ketik Hantar.
+240|Taip balasan anda, kemudian ketik Hantar.
+241|Anda nampak “Pautan disalin”. Dalam kotak mesej, sentuh lama dan ketik “Tampal”.
+242|Pilih kepada siapa ingin dihantar.
+243|Apl mesej mesti dipasang dalam telefon untuk muncul dalam senarai.
+244|Pilih kepada siapa ingin dihantar, kemudian ketik Hantar.
+245|Leret baris ke sisi untuk melihat lebih banyak apl.
+246|Tetingkap kongsi telefon terbuka. Pilih apl, seperti e-mel atau nota.
+247|Dalam apl mesej anda, ketik pautan video yang diterima.
+248|Jika ditanya apl mana, pilih YouTube. Video mula dimainkan.
+249|Jangan buka pautan daripada orang yang tidak dikenali. Jika mesej daripada kenalan nampak pelik, telefon mereka dahulu.
+250|Taip nama penyanyi. Contoh: Mina Song
+251|Ketik lagu yang ingin didengar.
+252|Taip tajuk lagu. Menambah nama penyanyi membantu.
+253|Tambah “lirik” untuk mencari video yang menunjukkan lirik.
+254|Cari nama penyanyi berserta “senarai main”.
+255|Senarai main memainkan banyak lagu satu demi satu.
+256|Untuk mengulang satu lagu, hidupkan “Ulang video”.
+257|Kali pertama, ketik “Senarai main baharu” dan beri nama.
+258|Cari lagu yang disimpan dalam “Senarai main” di halaman “Anda”.
+259|Shorts dimainkan dalam skrin penuh. Ketik untuk jeda, ketik lagi untuk main.
+260|Leret ke atas. Short seterusnya muncul.
+261|Leret ke bawah untuk kembali ke yang baru ditonton.
+262|Ketik ibu jari ke atas (Suka) di sebelah kanan.
+263|Ibu jari bertukar biru apabila anda menyukainya.
+264|Anda juga boleh ketik dua kali pada video.
+265|Ketik anak panah (Kongsi) di sebelah kanan.
+266|Taip apa yang anda cari dan buat carian.
+267|Ketik “Shorts” untuk melihat video pendek sahaja.
+268|Ketik tiga titik di bahagian atas kanan.
+269|Cari semula dalam “Tonton kemudian” di halaman “Anda”.
+270|Ia di sebelah “Sejarah”.
+271|Video yang anda tonton disenaraikan, yang terbaharu dahulu. Ketik untuk menonton semula.
+272|Taip nama senarai main. Contoh: Memasak
+273|“Peribadi” bermakna hanya anda boleh melihatnya.
+274|Tanda semak bermakna ia telah disimpan.
+275|Dalam senarai main, sentuh lama video atau ketik tiga titik di sebelahnya.
+276|Pada TV, buka YouTube, pergi ke Tetapan dan pilih “Paut dengan kod TV”. Kod nombor akan muncul.
+277|TV perlu ada apl YouTube. Nama menu TV sedikit berbeza mengikut jenama.
+278|Ketik butang Hantar (segi empat dengan gelombang) di bahagian atas video.
+279|Video dimainkan di TV dan terus dimainkan walaupun anda guna apl lain di telefon.
+280|Telefon dan TV mesti pada Wi-Fi yang sama.
+281|Video di TV dijeda.
+282|Guna butang kelantangan di sisi telefon untuk menukar bunyi TV.
+283|Pastikan telefon dan TV guna Wi-Fi yang sama.
+284|Kemas kini apl YouTube pada telefon dan TV.
+285|Matikan TV dan penghala Wi-Fi, tunggu 1 minit, kemudian hidupkan semula.
+286|Jika masih gagal, paut semula dengan “Paut dengan kod TV”.
+287|Pilih bahasa yang anda mahu.
+288|Buka apl “Tetapan” iPhone.
+289|Skrol ke bawah, ketik “Apl”, kemudian ketik “YouTube”.
+290|Ketik “Bahasa” dan pilih satu bahasa.
+291|Apl YouTube biasanya mengikut bahasa telefon anda.
+292|Terlalu banyak makluman? Matikan “Video yang disyorkan”.
+293|Ketik “Automain video seterusnya” untuk mematikannya. Video berhenti apabila tamat.
+294|Merendahkan kualiti pada data mudah alih untuk jimat data.
+295|“Guna tema peranti” mengikut tetapan telefon.
+296|Mengosongkan sejarah tidak boleh dibuat asal. Cadangan bermula semula.
+297|Sentuh lama carian yang ingin dibuang.
+298|Untuk mengosongkan semua, pergi ke Anda › Tetapan › “Urus semua sejarah”.
+299|Video yang ditonton semasa dijeda tidak disimpan.
+300|Dalam “Keselamatan”, hidupkan “Pengesahan 2 Langkah”. Walaupun orang tahu kata laluan anda, telefon anda mesti mengesahkan.
+301|YouTube guna Akaun Google anda. Keselamatan diurus dalam Akaun Google anda.
+302|Label kuning “Iklan” bermakna ia iklan, bukan video itu.
+303|Sesetengah iklan menunjukkan “Langkau” selepas beberapa saat. Ada yang tidak boleh dilangkau.
+304|Fikir dua kali sebelum membeli atau menghantar wang melalui iklan.
+305|Ulasan dan video “Anda menang hadiah” atau “pelaburan dijamin” mungkin penipuan.
+306|Abaikan ulasan yang mengaku sebagai selebriti atau kakitangan YouTube dan meminta anda menghubungi mereka.
+307|Jika ragu, tanya keluarga atau polis sebelum membuat keputusan.
+308|Ketik “Seterusnya”, kemudian “Laporkan”. Pemuat naik tidak diberitahu siapa yang melapor.
+309|Bagi seseorang yang meninggalkan ulasan buruk di saluran anda, buka saluran mereka dan ketik tiga titik.
+310|Mereka tidak lagi boleh mengulas pada video anda.
+311|YouTube tiada butang untuk menyembunyikan saluran sepenuhnya. “Jangan syorkan saluran” menjauhkannya daripada cadangan anda.
+312|Mod Terhad menyembunyikan video yang mungkin untuk orang dewasa. Ia tidak sempurna.
+313|YouTube percuma: tonton, cari, langgan, ulas, Shorts dan saluran sendiri. Ada iklan.
+314|YouTube Premium (yuran bulanan): tanpa iklan, muat turun dan main ketika skrin dimatikan (main di latar).
+315|Harga dan faedah berbeza mengikut negara dan cara mendaftar. Sentiasa semak harga pada skrin pendaftaran.
+316|Baca harga dan tempoh percubaan percuma. Mendaftar memerlukan butiran pembayaran.
+317|Selepas percubaan percuma, anda dicaj setiap bulan. Jangan ketik butang bayar semasa berlatih.
+318|Video yang dimuat turun ada dalam “Muat turun” di halaman “Anda”. Tonton tanpa internet.
+319|Muat turun terutamanya ciri Premium. Di sesetengah negara, pengguna percuma boleh memuat turun sesetengah video.
+320|Main di latar ialah ciri Premium. Tanpa Premium, main balik berhenti apabila anda keluar dari apl.
+321|Pada skrin seterusnya, ketik “Teruskan untuk membatalkan”.
+322|Jika anda mendaftar melalui App Store, batalkan dalam Tetapan iPhone. Buka “Tetapan”.
+323|Ketik nama anda di bahagian atas, kemudian ketik “Langganan”.
+324|Ketik “YouTube Premium”, kemudian “Batalkan Langganan”.
+325|Selepas membatalkan, anda kekal dengan Premium hingga akhir tempoh yang dibayar.
+326|Semak nama saluran dan nama pengendali (alamat yang bermula dengan @). Anda boleh menukarnya kemudian.
+327|Mencipta saluran adalah percuma. Anda mesti berumur sekurang-kurangnya 13 tahun (mungkin berbeza mengikut negara).
+328|Ketik “Nama” dan taip nama baharu.
+329|Anda boleh menukar nama dua kali dalam 14 hari.
+330|Ketik gambar profil yang bulat.
+331|Pilih foto daripada Galeri (Foto pada iPhone), kemudian ketik “Simpan”.
+332|Ketik “Penerangan” dan tulis tentang saluran anda. Contoh: Cerita dari kebun balkoni saya.
+333|Jangan tulis nombor telefon atau alamat rumah anda.
+334|Ketik “Pengendali” dan tukar nama selepas @. Nama pengendali yang sudah digunakan tidak dibenarkan.
+335|Anda boleh menukar nama pengendali dua kali dalam 14 hari.
+336|Ketik butang + di tengah bawah.
+337|Kali pertama, anda diminta membenarkan akses kepada foto dan video. Ketik “Benarkan”.
+338|Ketik video yang ingin dimuat naik.
+339|Apabila ditanya tentang Foto, pilih “Benarkan Akses Penuh” atau “Pilih Foto”.
+340|Tulis tajuk pendek tentang isinya. Contoh: Tuaian tomato pertama saya
+341|Tulis beberapa baris tentang apa, bila dan di mana anda merakam.
+342|Untuk keluarga sahaja, pilih “Tidak tersenarai” dan hantar pautan kepada mereka.
+343|Biarkan apl terbuka sehingga muat naik selesai. Lebih baik guna Wi-Fi.
+344|Kali pertama, benarkan kamera dan mikrofon.
+345|Ketik bulatan merah di bawah. Ketik sekali lagi untuk berhenti.
+346|Ketik tanda semak (Selesai) di bahagian bawah kanan.
+347|Ketik lagu yang anda suka, kemudian ketik tanda semak.
+348|Taip teks anda dan ketik “Selesai”. Seret teks dengan jari untuk mengalihkannya.
+349|Seret pemegang di kedua-dua hujung untuk memotong bahagian yang tidak perlu, kemudian ketik “Selesai”.
+350|Tulis kapsyen dan semak keterlihatan.
+351|Cari “YouTube Studio” di Play Store (App Store pada iPhone) dan pasang.
+352|Buka apl itu. Ringkasan saluran anda (papan pemuka) muncul.
+353|YouTube Studio ialah apl percuma YouTube untuk mengurus saluran anda.
+354|Dalam “Tontonan”, lihat berapa kali video anda ditonton dalam 28 hari terakhir.
+355|Di papan pemuka, “Pelanggan” menunjukkan jumlah dan berapa yang baru menyertai.
+356|Balas dengan “Balas”, atau ketik tiga titik untuk mengalih keluar ulasan atau menyekat pengguna.
+357|Muat naik hanya video, muzik dan foto yang anda hasilkan sendiri.
+358|Untuk muzik, guna lagu percuma dalam Pustaka Audio YouTube Studio.
+359|Jika anda menerima tuntutan atau amaran hak cipta, semak dalam Studio di bawah “Kandungan”.
+360|Kamera
+361|Galeri
+362|Tetapan
+363|Mesej
+364|Telefon
+365|Contoh skrin untuk belajar
+366|Mengandungi iklan
+367|Pasang
+368|Dapatkan apl YouTube rasmi untuk telefon dan tablet Android.
+369|Buka
+370|Foto
+371|Foto & Video
+372|Dapatkan
+373|Semua
+374|Muzik
+375|Berita
+376|Memasak
+377|Langsung
+378|Sup kimchi mudah di rumah
+379|Dapur Ibu · 25K tontonan · 3 hari lalu
+380|Berjalan pagi di taman
+381|Jalan-jalan Alam · 8K tontonan · 1 minggu lalu
+382|Utama
+383|Shorts
+384|Langganan
+385|Anda
+386|Kemas kini
+387|Memasang…
+388|Akaun Google anda
+389|YouTube guna Akaun Google dalam telefon anda.
+390|Anda tidak perlu kata laluan baharu untuk YouTube.
+391|Cipta saluran
+392|Sejarah
+393|Lihat semua
+394|Senarai main
+395|Tonton kemudian
+396|Video yang disukai
+397|Video anda
+398|Muat turun
+399|Pilih akaun
+400|Tambah akaun
+401|Gambar latihan sahaja. Log masuk pada telefon anda sendiri, jangan pada halaman yang dihantar orang.
+402|Akaun
+403|Urus akaun pada peranti ini
+404|Guna YouTube tanpa log masuk
+405|Log keluar
+406|Cari YouTube
+407|resipi sup kimchi
+408|regangan pagi
+409|sup kimchi
+410|sup kimchi mudah
+411|Dapur Ibu
+412|Jalan-jalan Alam
+413|Diari Kebun
+414|Tip Kesihatan
+415|Hari ini
+416|Video
+417|Tidak suka
+418|Kongsi
+419|Adun semula
+420|Langgan
+421|Menanam tomato di balkoni saya
+422|Mendengar…
+423|berjalan pagi
+424|Penapis carian
+425|Isih mengikut
+426|Kaitan
+427|Jenis
+428|Tarikh muat naik
+429|Bila-bila masa
+430|Tempoh
+431|Mana-mana
+432|Dapur Ibu kimchi
+433|25K tontonan · 3 hari lalu
+434|182K pelanggan
+435|Muat turun
+436|Simpan
+437|Ulasan 128
+438|Resipi ini sangat mudah. Terima kasih!
+439|« 10 saat
+440|Mula-mula, basuh kimchi dengan bersih.
+441|Kualiti
+442|Auto (480p)
+443|Kelajuan main balik
+444|Biasa
+445|Sari kata
+446|Mati
+447|Tetapan tambahan
+448|Matikan sari kata
+449|Inggeris (dijana secara automatik)
+450|Korea (diterjemah secara automatik)
+451|Saiz dan gaya sari kata
+452|Saiz teks
+453|Gaya sari kata
+454|Putih atas hitam
+455|Kualiti untuk video semasa
+456|Auto (disyorkan)
+457|Kualiti gambar lebih tinggi
+458|Penjimat data
+459|Lanjutan
+460|Panel pantas Galaxy
+461|Leret satu jari dari atas ke bawah.
+462|Cari “Autoputar” atau “Potret”.
+463|Autoputar
+464|Hidup: skrin berpusing mengikut telefon.
+465|Potret: skrin kekal tegak.
+466|Pusat Kawalan iPhone
+467|Leret ke bawah dari penjuru atas kanan.
+468|Cari mangga dengan anak panah bulat.
+469|Kunci Orientasi Potret
+470|Merah: skrin kekal tegak.
+471|Kelabu: skrin berpusing mengikut iPhone.
+472|Dilanggan
+473|Diperibadikan
+474|Tiada
+475|Nyahlanggan
+476|Nyahlanggan Dapur Ibu?
+477|Anda tidak akan melihat saluran ini lagi dalam Langganan anda.
+478|Batal
+479|Semua langganan
+480|Ulasan
+481|Balas
+482|Saya cuba hari ini, keluarga saya sangat suka.
+483|Tambah ulasan…
+484|Tambah ulasan
+485|Terima kasih atas video ini!
+486|Terima kasih!
+487|Edit
+488|Padam
+489|Padam ulasan?
+490|Padam ulasan anda secara kekal?
+491|Saya pun! Sedap sangat.
+492|KakaoTalk
+493|E-mel
+494|Lagi
+495|Salin pautan
+496|Pautan disalin
+497|Kongsi kepada
+498|Keluarga
+499|Tengok resipi ini!
+500|Pautan video sudah ada dalam mesej.
+501|Pilih seseorang, kemudian ketik Hantar.
+502|Tetingkap kongsi
+503|Galaxy dan iPhone masing-masing ada tetingkap sendiri.
+504|Pilih apl yang ingin digunakan.
+505|Mesej
+506|Mina Song hujan musim bunga
+507|Mina Song senarai main
+508|Hujan Musim Bunga (Audio Rasmi)
+509|Mina Song · 1.2J tontonan · 2 tahun lalu
+510|Mina Song – Senarai Main Lagu Hit
+511|Mina Song · Senarai main · 20 video
+512|hujan musim bunga Mina Song
+513|hujan musim bunga lirik
+514|Automain
+515|Memainkan video seterusnya secara automatik
+516|Ulang video
+517|Simpan video ke…
+518|Lagu kegemaran
+519|Senarai main baharu
+520|kebun balkoni
+521|kebun balkoni tomato
+522|Belum ditonton
+523|Tambah ke baris gilir
+524|Simpan ke Tonton kemudian
+525|Simpan ke senarai main
+526|Muat turun video
+527|Tidak berminat
+528|Jangan syorkan saluran
+529|Laporkan
+530|Dapur Ibu · 12:05
+531|Jalan-jalan Alam · 6:40
+532|Cipta
+533|Tajuk
+534|Keterlihatan
+535|Peribadi
+536|Sup tauhu lembut untuk pemula
+537|Dapur Ibu · 9:30
+538|Alih keluar daripada Memasak
+539|Pada TV anda
+540|Buka apl YouTube pada TV.
+541|Tetapan › Paut dengan kod TV
+542|Catat kod nombor biru.
+543|Umum
+544|Tonton di TV
+545|Pemberitahuan
+546|Penjimatan data
+547|Masukkan kod TV
+548|TV yang dipaut
+549|Pilih peranti
+550|TV ruang tamu
+551|Paut dengan kod TV
+552|Dimainkan di TV ruang tamu
+553|Telefon berfungsi seperti alat kawalan jauh.
+554|Anda boleh mengunci telefon.
+555|Kelantangan
+556|Tekan butang kelantangan telefon.
+557|Bunyi TV berubah.
+558|Putuskan sambungan
+559|Semakan 1: Wi-Fi
+560|Telefon dan TV pada rangkaian Wi-Fi yang sama.
+561|Data mudah alih sahaja tidak boleh digunakan untuk menghantar.
+562|Semakan 2: Kemas kini
+563|Kemas kini YouTube pada telefon.
+564|Kemas kini YouTube pada TV.
+565|Semakan 3: Mula semula
+566|Matikan TV dan penghala.
+567|Tunggu 1 minit.
+568|Hidupkan dan cuba lagi.
+569|Pilihan kualiti video
+570|Urus semua sejarah
+571|Privasi
+572|Rupa
+573|Guna tema peranti
+574|Bahasa apl
+575|Bahasa peranti
+576|Mod Terhad
+577|Menyembunyikan video yang mungkin untuk orang dewasa
+578|Ingatkan saya untuk berehat
+579|Tetapan iPhone
+580|Tetapan › Apl › YouTube
+581|iOS lama: Tetapan › YouTube
+582|YouTube › Bahasa
+583|Pilih bahasa untuk apl ini sahaja.
+584|Apl lain kekal dengan bahasa iPhone.
+585|Ringkasan berjadual
+586|Terima semua pemberitahuan sekali sehari
+587|Aktiviti daripada saluran yang anda langgan
+588|Video yang disyorkan
+589|Aktiviti pada ulasan saya
+590|Automain video seterusnya
+591|Telefon mudah alih/tablet
+592|Mod penjimatan data
+593|Guna kurang data mudah alih
+594|Kurangkan kualiti video
+595|Muat turun melalui Wi-Fi sahaja
+596|Tema gelap
+597|Tema cerah
+598|Kosongkan semua sejarah tontonan
+599|Jeda sejarah tontonan
+600|Alih keluar daripada sejarah carian?
+601|Alih keluar
+602|Rahsiakan semua langganan saya
+603|Rahsiakan semua senarai main yang disimpan
+604|Akaun Google
+605|Tukar akaun
+606|Akaun Google › Keselamatan
+607|Hidupkan Pengesahan 2 Langkah.
+608|Jangan sekali-kali beritahu sesiapa kod pengesahan.
+609|Guna kata laluan yang tidak digunakan di tempat lain.
+610|Iklan · 0:05
+611|Langkau
+612|Iklan
+613|Iklan membiayai YouTube percuma.
+614|“Ditaja” dan “Iklan” bermakna kandungan berbayar.
+615|Semak sendiri kedai itu sebelum membeli.
+616|Tanda amaran
+617|Hadiah peraduan yang tidak pernah anda sertai
+618|Untung dijamin atau “gandakan wang anda”
+619|Meminta anda mesej mereka di apl lain
+620|Jangan sekali-kali kongsi
+621|Kata laluan atau kod pengesahan
+622|Nombor akaun bank atau kad
+623|Pindahan wang kepada orang asing
+624|Jika ragu
+625|Berhenti dan jangan balas.
+626|Tanya orang yang anda percayai.
+627|Laporkan ulasan atau video itu.
+628|Laporkan video
+629|Kandungan seksual
+630|Kandungan ganas atau menjijikkan
+631|Kandungan kebencian atau kesat
+632|Perbuatan berbahaya
+633|Spam atau mengelirukan
+634|Laporan dihantar
+635|YouTube menyemak video itu.
+636|Nama anda tidak ditunjukkan kepada pemuat naik.
+637|Hadiah percuma untuk anda
+638|Tuaian tomato pertama saya
+639|Kongsi saluran
+640|Sekat pengguna
+641|Laporkan pengguna
+642|YouTube percuma
+643|Tonton dan cari video
+644|Langgan, suka dan ulas
+645|Buat Shorts dan video
+646|Ada iklan
+647|YouTube Premium (berbayar)
+648|Tiada iklan
+649|Muat turun video untuk tonton di luar talian
+650|Main di latar
+651|Termasuk YouTube Music Premium
+652|Dapatkan YouTube Premium
+653|Sebelum mendaftar
+654|Semak harga bulanan.
+655|Catat bila percubaan percuma tamat.
+656|Pelan keluarga dan pelajar mungkin lebih murah.
+657|Kualiti muat turun
+658|Tinggi (720p)
+659|Standard (480p)
+660|Rendah (144p)
+661|Latar & muat turun
+662|Sentiasa hidup
+663|Fon kepala atau pembesar suara luaran
+664|Pembelian dan keahlian
+665|YouTube Premium
+666|Bil seterusnya: 1 Dis
+667|Nyahaktifkan
+668|Tetapan › nama anda › Langganan
+669|YouTube Premium › Batalkan Langganan
+670|Jika mendaftar di web atau Android, batalkan dalam apl YouTube.
+671|Cipta saluran anda
+672|Cipta saluran
+673|Nama
+674|Pengendali
+675|Lihat saluran ›
+676|Lihat saluran
+677|Edit saluran
+678|Urus video
+679|Penerangan
+680|Ceritakan tentang saluran anda kepada penonton
+681|Gambar profil
+682|Pilih foto yang jelas atau logo.
+683|Jangan guna foto orang lain.
+684|Cerita dari kebun balkoni saya.
+685|Cipta Short
+686|Muat naik video
+687|Siarkan secara langsung
+688|Cipta siaran
+689|Benarkan akses
+690|Galaxy: “Benarkan” membolehkan YouTube melihat galeri anda.
+691|Anda boleh menukarnya kemudian dalam tetapan telefon.
+692|Akses Foto
+693|iPhone: “Benarkan Akses Penuh” menunjukkan semua video.
+694|“Pilih Foto” hanya menunjukkan yang anda pilih.
+695|Tambah butiran
+696|Seterusnya
+697|Cipta tajuk
+698|Tambah penerangan
+699|Memetik tomato di balkoni saya pada bulan Julai.
+700|Awam
+701|Semua orang
+702|Tidak tersenarai
+703|Sesiapa yang ada pautan
+704|Hanya anda
+705|Pilih penonton
+706|Muat naik video
+707|Adakah video ini dibuat untuk kanak-kanak? Ia dikehendaki oleh undang-undang di banyak negara.
+708|Penonton
+709|Ya, ia dibuat untuk kanak-kanak
+710|Tidak, ia tidak dibuat untuk kanak-kanak
+711|Tambah bunyi
+712|Balik
+713|Kelajuan
+714|Pemasa
+715|Tambah
+716|Guna muzik dalam senarai sahaja.
+717|Muzik lain mungkin disekat kerana hak cipta.
+718|Bunyi
+719|Teks
+720|Garis masa
+721|Penapis
+722|Tomato balkoni saya
+723|Seret pemegang kiri untuk memotong permulaan.
+724|Seret pemegang kanan untuk memotong pengakhiran.
+725|Muat naik Short
+726|Kapsyen
+727|Pembangun: Google LLC
+728|Log masuk dengan Akaun Google yang sama dengan saluran anda.
+729|Papan pemuka saluran
+730|Tontonan
+731|28 hari terakhir
+732|Pelanggan
+733|+12 dalam 28 hari terakhir
+734|Masa tontonan (jam)
+735|Papan pemuka
+736|Kandungan
+737|Analitis
+738|Jana pendapatan
+739|@sunny_days: Cantiknya tomato!
+740|@spam77: Hadiah percuma, mesej saya
+741|Ditahan untuk semakan
+742|Asas hak cipta
+743|Video anda sendiri: OK
+744|Rancangan TV, filem, video orang lain: tidak OK
+745|Lagu yang dibeli: tetap tidak boleh dimuat naik
+746|Pustaka Audio
+747|Muzik dan kesan bunyi percuma
+748|Sesetengah lagu meminta anda menyebut nama artis
+749|Contoh skrin YouTube: {x}
+750|Dapatkan apl YouTube rasmi untuk iPhone dan iPad.
+751|Ketik gear (Tetapan) di bahagian atas video.

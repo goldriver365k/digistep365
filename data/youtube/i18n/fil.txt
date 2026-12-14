@@ -1,0 +1,751 @@
+1|I-tap ang “{x}”.
+2|I-on ang “{x}”.
+3|Piliin ang “{x}”.
+4|Paano Gamitin ang YouTube
+5|Mula sa musika at video hanggang sa sarili mong YouTube channel
+6|Paano Gamitin ang YouTube | Libreng YouTube Tutorial para sa Baguhan at Senior | DigiStep365
+7|Libreng gabay sa YouTube para sa baguhan at senior: i-install ang app, maghanap at manood ng video, makinig ng musika, mag-subscribe, caption, Shorts, at gumawa ng channel — hakbang-hakbang na may larawan at boses.
+8|Ang DigiStep365 ay isang malayang website pang-edukasyon at walang kaugnayan, sponsor, o pag-endorso mula sa YouTube o Google. Ang YouTube ay trademark ng Google LLC.
+9|Ang mga larawan ay halimbawang screen na iginuhit para matuto, hindi ang totoong app. Maaaring bahagyang iba ang pangalan at puwesto ng menu depende sa telepono, bansa, at bersyon ng app.
+10|Galaxy (Android)
+11|iPhone
+12|Piliin ang iyong telepono
+13|Pareho ang mga hakbang sa Galaxy at iPhone.
+14|YouTube Premium (may bayad)
+15|Ihinto
+16|Walang boses ang device na ito para sa wikang ito. Pakibasa na lang ang teksto.
+17|{n} aralin
+18|{n} hakbang
+19|{c} kabanata · {n} aralin
+20|Lahat ng aralin
+21|Mga pangunahing kaalaman
+22|Pang-araw-araw na gamit
+23|Kaligtasan at setting
+24|Paggawa ng video
+25|Magsimula sa unang aralin, o piliin ang kailangan mo. Isang galaw lang sa bawat hakbang.
+26|Mula sa musika at video hanggang sa sarili mong YouTube channel
+27|Pagsisimula sa YouTube
+28|Pag-unawa sa screen ng YouTube
+29|Paghahanap ng video
+30|Panonood ng video
+31|Mas komportableng panonood
+32|Pag-subscribe sa mga channel
+33|Mga like at komento
+34|Pagbabahagi ng video
+35|Pakikinig ng musika
+36|Paggamit ng YouTube Shorts
+37|Pag-save ng video para panoorin ulit
+38|Panonood ng YouTube sa TV
+39|Pamamahala ng setting ng YouTube
+40|Privacy at history
+41|Ligtas na paggamit ng YouTube
+42|Tungkol sa YouTube Premium
+43|Paggawa ng sariling channel
+44|Pag-upload ng video
+45|Paggawa ng YouTube Shorts
+46|Pamamahala ng iyong channel
+47|I-install ang YouTube app
+48|Buksan ang YouTube app
+49|I-update ang YouTube app
+50|Mag-sign in sa YouTube
+51|Mag-sign out sa YouTube
+52|Ang home screen ng YouTube
+53|Hanapin ang search button
+54|Ang screen ng Mga Subscription
+55|Ang screen ng Shorts
+56|Ang page na “Ikaw”
+57|Maghanap sa pag-type
+58|Maghanap gamit ang boses
+59|Gumamit ng search filter
+60|Maghanap ng channel
+61|Gamitin ang search history
+62|Mag-play ng video
+63|I-pause ang video
+64|Manood nang full screen
+65|Mag-skip pasulong o pabalik
+66|Ituloy ang videong nasimulan
+67|I-on ang caption
+68|Setting ng caption (wika at laki)
+69|Palitan ang kalidad ng video
+70|Palitan ang bilis ng pag-play
+71|Ipahiga ang screen
+72|Mag-subscribe sa channel
+73|Mag-unsubscribe sa channel
+74|Tingnan ang iyong mga subscription
+75|Maabisuhan sa bagong video
+76|Panoorin ang pinakabagong video
+77|I-like ang video
+78|Sumulat ng komento
+79|I-edit ang iyong komento
+80|I-delete ang iyong komento
+81|Sumagot sa komento
+82|Kopyahin ang link ng video
+83|Magpadala ng video sa messaging app
+84|Magpadala ng video sa text message
+85|Ibahagi sa ibang app
+86|Buksan ang natanggap na YouTube link
+87|Maghanap ng kanta ayon sa mang-aawit
+88|Maghanap ng kanta ayon sa pamagat
+89|Makinig sa playlist ng mga kanta
+90|Tuloy-tuloy na kanta (Autoplay)
+91|I-save ang paboritong kanta
+92|Manood ng Shorts
+93|Pumunta sa susunod na Short
+94|I-like ang Short
+95|Ibahagi ang Short
+96|Maghanap ng Shorts
+97|I-save sa Panoorin mamaya
+98|Tingnan ang history ng panonood
+99|Gumawa ng playlist
+100|Magdagdag ng video sa playlist
+101|Mag-alis ng video sa playlist
+102|Ikonekta ang telepono sa smart TV (TV code)
+103|Ipadala ang video sa TV (Cast)
+104|Kontrolin ang TV gamit ang telepono
+105|Ihinto ang pag-cast sa TV
+106|Kapag ayaw kumonekta ng TV
+107|Palitan ang wika ng YouTube
+108|I-on o i-off ang notification
+109|I-off ang Autoplay
+110|Makatipid sa mobile data
+111|Gamitin ang madilim na tema
+112|I-clear ang history ng panonood
+113|I-clear ang search history
+114|I-pause ang history ng panonood
+115|Gawing pribado ang subscription at playlist
+116|Protektahan ang iyong Google Account
+117|Kilalanin ang mga ad
+118|Iwasan ang scam sa YouTube
+119|I-report ang mapanganib na video
+120|Iwasan ang channel at i-block ang user
+121|I-on ang Restricted Mode
+122|Libreng YouTube kumpara sa Premium
+123|Ang screen ng pag-sign up sa Premium
+124|Mag-download ng video para panoorin offline
+125|Tuloy ang pag-play kahit patay ang screen
+126|Kanselahin ang YouTube Premium
+127|Gumawa ng YouTube channel
+128|Palitan ang pangalan ng channel
+129|Palitan ang profile picture
+130|Sumulat ng paglalarawan ng channel
+131|Palitan ang handle ng channel
+132|Pumili ng video na ia-upload
+133|Sumulat ng pamagat
+134|Sumulat ng paglalarawan
+135|Piliin kung sino ang makakakita
+136|I-upload ang video
+137|Mag-record ng Short
+138|Lagyan ng musika ang Short
+139|Lagyan ng text ang Short
+140|I-trim ang Short
+141|I-post ang iyong Short
+142|Gamitin ang YouTube Studio app
+143|Tingnan ang iyong views
+144|Tingnan ang iyong subscribers
+145|Pamahalaan ang mga komento
+146|Unawain ang copyright
+147|Maraming Galaxy ang may YouTube app na. Hanapin muna sa home screen o sa listahan ng app.
+148|I-install lang kung hindi mo makita ang app.
+149|I-tap ang magnifying glass (Search) sa kanang itaas.
+150|I-type ang “YouTube” at tiyaking ang developer ay “Google LLC”.
+151|Opisyal na app lang ang i-install. Huwag kailanman mula sa link na ipinadala ng iba.
+152|Kumpirmahin gamit ang passcode o Face ID. Libre ang YouTube app.
+153|Hanapin ang icon na may tatsulok sa loob ng kahon.
+154|Bubukas ang home screen ng YouTube. Ang mga inirerekomendang video ay tuloy pababa.
+155|Kung “Buksan” lang ang nakikita, nasa iyo na ang pinakabagong bersyon.
+156|Hintaying matapos ang update. Gumamit ng Wi-Fi para makatipid sa data.
+157|Sa Galaxy, kadalasang kusang nagsa-sign in ang YouTube gamit ang Google Account na nasa telepono na.
+158|Kung hindi ka naka-sign in, lalabas ang listahan ng account. I-tap ang iyong account.
+159|Larawang pang-praktis ito. I-type ang password lang sa totoong screen ng sarili mong telepono.
+160|I-tap ang “Mag-sign in”, saka ang iyong Google Account sa listahan.
+161|Kung wala ang iyong account, i-tap ang “Magdagdag ng account” at mag-sign in gamit ang Google Account.
+162|Puwedeng manood kahit hindi naka-sign in. Kailangang naka-sign in para mag-subscribe, magkomento, at gumamit ng playlist.
+163|I-tap ang pangalan mo sa itaas.
+164|Puwede mo ring i-tap ang “Lumipat ng account” sa ilalim ng pangalan mo.
+165|Sa Galaxy, nananatili ang Google Account sa telepono. YouTube lang ang ginagamit nang naka-sign out.
+166|Ang “Home” ang unang screen. Ipinapakita nito ang mga videong pinili para sa iyo.
+167|I-tap ang isang paksa sa itaas para makita lang ang video tungkol dito.
+168|I-tap ang larawan ng video para magsimulang manood.
+169|Bubukas ang search box kasama ang keyboard. I-type ang gusto mong panoorin.
+170|Lumalabas nang pabilog sa itaas ang mga channel na naka-subscribe ka.
+171|Sa ibaba lalabas ang mga bagong video ng mga channel na iyon.
+172|Ang Shorts ay maiikling patayong video, hanggang mga 3 minuto. Mag-swipe pataas para sa susunod.
+173|Sa “History” nakatago ang mga napanood mo, pinakabago muna.
+174|Nasa “Mga Playlist” ang mga video na na-save mo.
+175|I-tap ang gear (Settings) sa kanang itaas.
+176|Dito mo binabago ang setting ng YouTube.
+177|I-type ang gusto mong panoorin. Halimbawa: kimchi stew
+178|Puwede mo ring pindutin ang search key sa keyboard.
+179|I-tap ang video na gusto mong panoorin.
+180|I-tap ang mikropono sa tabi ng search box.
+181|Sa unang beses, hihingi ito ng pahintulot sa mikropono. I-tap ang “Payagan”.
+182|Kapag nakita ang “Nakikinig…”, sabihin nang malinaw ang hinahanap mo.
+183|Lalabas ang mga videong tugma sa sinabi mo.
+184|Maghanap muna ng kahit ano. Lalabas ang resulta.
+185|I-tap ang filter button (dalawang guhit) sa kanang itaas.
+186|Piliin ang “Ngayong linggo” para makita lang ang mga bagong video.
+187|I-type ang pangalan ng channel. Halimbawa: Kusina ni Nanay
+188|I-tap ang bilog na larawan ng channel sa itaas ng resulta para buksan ang channel.
+189|Ang mga hilerang may orasan ay mga dati mong hinanap. I-tap para hanapin ulit.
+190|Para alisin, pindutin nang matagal saka i-tap ang “Alisin”.
+191|I-tap ang larawan o pamagat.
+192|Nagpe-play ang video sa itaas. Nasa ibaba ang pamagat at channel.
+193|I-tap nang isang beses ang nagpe-play na video. Lalabas ang mga button.
+194|I-tap ang Pause (dalawang guhit) sa gitna ng video.
+195|I-tap ang Play (tatsulok) sa gitna ng video.
+196|I-tap ulit para ituloy mula sa parehong lugar.
+197|I-tap ang Full screen (apat na sulok) sa kanang ibaba ng video.
+198|Ipahiga ang telepono para mapuno ang screen.
+199|Para bumalik, i-tap ang video, saka i-tap ulit ang parehong button sa kanang ibaba.
+200|I-double tap ang kanang bahagi ng video para lumaktaw nang 10 segundo.
+201|I-double tap ang kaliwang bahagi para bumalik nang 10 segundo.
+202|I-drag ang pulang linya sa ilalim ng video sa bahaging gusto mong panoorin.
+203|Nasa “History” ang mga videong nasimulan mo. Ipinapakita ng pulang linya kung hanggang saan ka nakapanood.
+204|I-tap ang video. Itutuloy ito kung saan ka huminto.
+205|Mag-sign in para maituloy din sa ibang device.
+206|I-tap nang isang beses ang video.
+207|I-tap ang CC (Captions) sa itaas ng video.
+208|Lalabas ang caption sa ibaba. I-tap ulit ang CC para i-off.
+209|May caption lang kung idinagdag ng gumawa o awtomatikong ginawa. Kapag walang CC button, walang caption ang video.
+210|I-tap nang isang beses ang video, saka ang gear (Settings) sa itaas.
+211|Maaaring may mali ang awtomatikong isinaling caption.
+212|Para palitan ang laki ng text, pumunta sa Ikaw › Settings › Captions › “Laki at istilo ng caption”.
+213|Puwede ring gamitin ang caption setting ng telepono (Android) o Accessibility › Subtitles & Captioning (iPhone).
+214|Mas maraming data ang gamit ng mas mataas na kalidad. Manood sa Wi-Fi.
+215|Mas mabagal ang 0.75x. Piliin ang “Normal” para bumalik.
+216|Mag-swipe pababa mula sa itaas ng screen para buksan ang quick panel.
+217|I-tap ang “Auto rotate” para i-on. Kung “Portrait” ang nakasulat, naka-lock ang pag-ikot.
+218|Bumalik sa YouTube at ipahiga ang telepono.
+219|Mag-swipe pababa mula sa kanang itaas na sulok para buksan ang Control Center.
+220|Kung pula ang “Portrait Orientation Lock” (kandado na may bilog na arrow), i-tap para i-off.
+221|Bumalik sa YouTube at ipahiga ang iPhone.
+222|Kung hindi umiikot ang screen, tingnan ang setting ng pag-ikot ng telepono.
+223|Magbukas ng video mula sa channel na gusto mo.
+224|Magiging “Naka-subscribe” ang button. Madali mo nang makikita ang mga bagong video ng channel na ito.
+225|Libre ang pag-subscribe. Huwag ipagkamali sa may-bayad na button na “Sumali” (membership).
+226|Nakalista ang lahat ng channel mo. I-tap ang isa para buksan.
+227|I-tap ang kampana sa button na “Naka-subscribe”.
+228|Ang “Lahat” ay nag-aabiso sa bawat bagong video, ang “Naka-personalize” paminsan-minsan, ang “Wala” hindi kailanman.
+229|Kung naka-off ang notification ng YouTube sa setting ng telepono, walang darating na abiso.
+230|Ang “Ngayong araw” ay nagpapakita lang ng mga video na na-post ngayon.
+231|I-tap ang bagong video para panoorin.
+232|I-tap ang thumbs-up (Like) sa ilalim ng video.
+233|Mapupuno ang thumbs-up. Naiipon ang mga ni-like na video sa page na “Ikaw”.
+234|I-tap ulit para bawiin.
+235|I-type ang mensahe. Halimbawa: Salamat sa video!
+236|I-tap ang Ipadala sa kanan.
+237|Kahit sino ay makakabasa ng komento. Huwag kailanman isulat ang numero ng telepono o address.
+238|I-tap ang tatlong tuldok sa tabi ng komento mo.
+239|Ayusin ang mga salita, saka i-tap ang Ipadala.
+240|I-type ang sagot mo, saka i-tap ang Ipadala.
+241|Makikita mo ang “Nakopya ang link”. Sa message box, pindutin nang matagal saka i-tap ang “I-paste”.
+242|Piliin kung kanino ipapadala.
+243|Kailangang naka-install ang messaging app sa telepono para lumabas sa listahan.
+244|Piliin kung kanino ipapadala, saka i-tap ang Ipadala.
+245|I-swipe patagilid ang hilera para makita ang ibang app.
+246|Bubukas ang share window ng telepono. Pumili ng app, gaya ng email o notes.
+247|Sa messaging app mo, i-tap ang natanggap na link ng video.
+248|Kung tanungin kung aling app, piliin ang YouTube. Magsisimula ang video.
+249|Huwag buksan ang link mula sa hindi kakilala. Kung kakaiba ang mensahe ng kakilala, tawagan muna sila.
+250|I-type ang pangalan ng mang-aawit. Halimbawa: Mina Song
+251|I-tap ang kantang gusto mong pakinggan.
+252|I-type ang pamagat ng kanta. Makakatulong ang pangalan ng mang-aawit.
+253|Idagdag ang “lyrics” para makita ang video na may lyrics.
+254|Hanapin ang pangalan ng mang-aawit kasama ang “playlist”.
+255|Sunud-sunod na nagpe-play ng maraming kanta ang playlist.
+256|Para ulitin ang isang kanta, i-on ang “I-loop ang video”.
+257|Sa unang beses, i-tap ang “Bagong playlist” at bigyan ng pangalan.
+258|Makikita ulit ang mga na-save na kanta sa “Mga Playlist” ng page na “Ikaw”.
+259|Full screen ang Shorts. I-tap para i-pause, i-tap ulit para i-play.
+260|Mag-swipe pataas. Lalabas ang susunod na Short.
+261|Mag-swipe pababa para bumalik sa kakapanood mo lang.
+262|I-tap ang thumbs-up (Like) sa kanan.
+263|Magiging asul ang thumbs-up kapag ni-like mo.
+264|Puwede mo ring i-double tap ang video.
+265|I-tap ang arrow (Ibahagi) sa kanan.
+266|I-type ang hinahanap mo at maghanap.
+267|I-tap ang “Shorts” para makita lang ang maiikling video.
+268|I-tap ang tatlong tuldok sa kanang itaas.
+269|Makikita mo ito sa “Panoorin mamaya” sa page na “Ikaw”.
+270|Nasa tabi ito ng “History”.
+271|Nakalista ang mga napanood mo, pinakabago muna. I-tap para panoorin ulit.
+272|I-type ang pangalan ng playlist. Halimbawa: Pagluluto
+273|Ang “Pribado” ay ikaw lang ang makakakita.
+274|Ang check mark ay nangangahulugang naka-save na.
+275|Sa playlist, pindutin nang matagal ang video o i-tap ang tatlong tuldok sa tabi nito.
+276|Sa TV, buksan ang YouTube, pumunta sa Settings at piliin ang “I-link gamit ang TV code”. Lalabas ang numerong code.
+277|Kailangan ng TV ang YouTube app. Bahagyang iba ang menu depende sa brand.
+278|I-tap ang Cast button (parihaba na may alon) sa itaas ng video.
+279|Nagpe-play ang video sa TV, tuloy kahit gumamit ka ng ibang app sa telepono.
+280|Dapat nasa iisang Wi-Fi ang telepono at TV.
+281|Mapo-pause ang video sa TV.
+282|Gamitin ang volume button sa gilid ng telepono para baguhin ang tunog ng TV.
+283|Tiyaking iisang Wi-Fi ang gamit ng telepono at TV.
+284|I-update ang YouTube app sa telepono at sa TV.
+285|Patayin ang TV at Wi-Fi router, maghintay ng 1 minuto, saka buksan ulit.
+286|Kung ayaw pa rin, i-link ulit gamit ang “I-link gamit ang TV code”.
+287|Piliin ang wikang gusto mo.
+288|Buksan ang app na “Settings” ng iPhone.
+289|Mag-scroll pababa, i-tap ang “Apps”, saka ang “YouTube”.
+290|I-tap ang “Language” at pumili ng wika.
+291|Kadalasang sinusunod ng YouTube app ang wika ng telepono.
+292|Masyadong maraming abiso? I-off ang “Mga inirerekomendang video”.
+293|I-tap ang “I-autoplay ang susunod na video” para i-off. Hihinto ang video kapag tapos na.
+294|Binababa ang kalidad sa mobile data para makatipid.
+295|Sinusunod ng “Gamitin ang tema ng device” ang setting ng telepono.
+296|Hindi na maibabalik ang na-clear na history. Magsisimula ulit ang mga rekomendasyon.
+297|Pindutin nang matagal ang hinanap na gusto mong alisin.
+298|Para i-clear lahat, pumunta sa Ikaw › Settings › “Pamahalaan ang lahat ng history”.
+299|Hindi sine-save ang mga napanood habang naka-pause.
+300|Sa “Security”, i-on ang “2-Step Verification”. Kahit malaman ng iba ang password mo, kailangang kumpirmahin ng telepono mo.
+301|Ginagamit ng YouTube ang Google Account mo. Sa Google Account pinamamahalaan ang seguridad.
+302|Ang dilaw na label na “Ad” ay patalastas, hindi ang video.
+303|May mga ad na nagpapakita ng “Laktawan” pagkalipas ng ilang segundo. May mga hindi malalaktawan.
+304|Mag-isip nang dalawang beses bago bumili o magpadala ng pera mula sa ad.
+305|Ang mga komento at video na “Nanalo ka ng premyo” o “siguradong kita sa investment” ay maaaring scam.
+306|Huwag pansinin ang komentong nagpapanggap na artista o staff ng YouTube at nagpapakontak sa iyo.
+307|Kung hindi sigurado, magtanong muna sa pamilya o pulis bago magpasya.
+308|I-tap ang “Susunod”, saka “I-report”. Hindi sasabihin sa nag-upload kung sino ang nag-report.
+309|Para sa taong nag-iiwan ng masamang komento sa channel mo, buksan ang channel niya at i-tap ang tatlong tuldok.
+310|Hindi na siya makakapagkomento sa mga video mo.
+311|Walang button ang YouTube na tuluyang nagtatago ng channel. Inaalis ito ng “Huwag irekomenda ang channel” sa mga rekomendasyon mo.
+312|Itinatago ng Restricted Mode ang mga video na maaaring para sa matatanda. Hindi ito perpekto.
+313|Libreng YouTube: manood, maghanap, mag-subscribe, magkomento, Shorts, at sariling channel. May mga ad.
+314|YouTube Premium (buwanang bayad): walang ad, download, at pag-play kahit patay ang screen (background play).
+315|Iba-iba ang presyo at benepisyo ayon sa bansa at paraan ng pag-sign up. Laging tingnan ang presyo sa sign-up screen.
+316|Basahin ang presyo at ang libreng trial. Kailangan ng detalye ng bayad para mag-sign up.
+317|Pagkatapos ng libreng trial, sisingilin ka buwan-buwan. Huwag i-tap ang payment button habang nagpa-praktis.
+318|Nasa “Mga Download” ng page na “Ikaw” ang mga na-download. Panoorin kahit walang internet.
+319|Pangunahing Premium feature ang download. Sa ilang bansa, puwedeng mag-download ng ilang video ang libreng user.
+320|Premium feature ang background play. Kapag walang Premium, humihinto ito pag-alis mo sa app.
+321|Sa susunod na screen, i-tap ang “Ituloy ang pagkansela”.
+322|Kung nag-sign up ka sa App Store, kanselahin sa Settings ng iPhone. Buksan ang “Settings”.
+323|I-tap ang pangalan mo sa itaas, saka ang “Subscriptions”.
+324|I-tap ang “YouTube Premium”, saka ang “Cancel Subscription”.
+325|Pagkatapos magkansela, may Premium ka pa hanggang matapos ang binayarang panahon.
+326|Tingnan ang pangalan ng channel at handle (address na nagsisimula sa @). Mababago mo ito mamaya.
+327|Libre ang paggawa ng channel. Dapat ay hindi bababa sa 13 taon ka (maaaring iba sa bawat bansa).
+328|I-tap ang “Pangalan” at i-type ang bagong pangalan.
+329|Puwedeng palitan ang pangalan nang dalawang beses sa loob ng 14 na araw.
+330|I-tap ang bilog na profile picture.
+331|Pumili ng larawan sa Gallery (Photos sa iPhone), saka i-tap ang “I-save”.
+332|I-tap ang “Paglalarawan” at isulat ang tungkol sa channel mo. Halimbawa: Mga kuwento mula sa hardin ko sa balkonahe.
+333|Huwag isulat ang numero ng telepono o address ng bahay.
+334|I-tap ang “Handle” at palitan ang pangalan pagkatapos ng @. Hindi puwede ang handle na gamit na.
+335|Puwedeng palitan ang handle nang dalawang beses sa loob ng 14 na araw.
+336|I-tap ang + button sa gitnang ibaba.
+337|Sa unang beses, hihingi ito ng access sa larawan at video. I-tap ang “Payagan”.
+338|I-tap ang video na gusto mong i-upload.
+339|Kapag tinanong tungkol sa Photos, piliin ang “Allow Full Access” o “Select Photos”.
+340|Sumulat ng maikling pamagat na nagsasabi kung tungkol saan ito. Halimbawa: Unang ani ko ng kamatis
+341|Sumulat ng ilang linya kung ano, kailan, at saan ka nag-film.
+342|Para ipakita lang sa pamilya, piliin ang “Hindi Nakalista” at ipadala sa kanila ang link.
+343|Hayaang bukas ang app hanggang matapos ang upload. Mas mabuti sa Wi-Fi.
+344|Sa unang beses, payagan ang camera at mikropono.
+345|I-tap ang pulang bilog sa ibaba. I-tap ulit para ihinto.
+346|I-tap ang check mark (Tapos na) sa kanang ibaba.
+347|I-tap ang kantang gusto mo, saka ang check mark.
+348|I-type ang text at i-tap ang “Tapos na”. I-drag ang text gamit ang daliri para ilipat.
+349|I-drag ang hawakan sa magkabilang dulo para putulin ang hindi kailangan, saka i-tap ang “Tapos na”.
+350|Sumulat ng caption at tingnan ang visibility.
+351|Hanapin ang “YouTube Studio” sa Play Store (App Store sa iPhone) at i-install.
+352|Buksan ang app. Lalabas ang buod ng channel mo (dashboard).
+353|Ang YouTube Studio ay libreng app ng YouTube para pamahalaan ang channel mo.
+354|Sa “Views”, tingnan kung ilang beses napanood ang mga video mo sa nakaraang 28 araw.
+355|Sa dashboard, ipinapakita ng “Subscribers” ang kabuuan at kung ilan ang bagong sumali.
+356|Sumagot gamit ang “Sumagot”, o i-tap ang tatlong tuldok para alisin ang komento o i-block ang user.
+357|Mag-upload lang ng video, musika, at larawang ikaw mismo ang gumawa.
+358|Para sa musika, gamitin ang libreng track sa Audio Library ng YouTube Studio.
+359|Kung makatanggap ng copyright claim o strike, tingnan ito sa Studio sa “Content”.
+360|Camera
+361|Gallery
+362|Settings
+363|Messages
+364|Telepono
+365|Halimbawang screen para matuto
+366|May mga ad
+367|I-install
+368|Kunin ang opisyal na YouTube app para sa Android na telepono at tablet.
+369|Buksan
+370|Photos
+371|Larawan at Video
+372|Kunin
+373|Lahat
+374|Musika
+375|Balita
+376|Pagluluto
+377|Live
+378|Madaling kimchi stew sa bahay
+379|Kusina ni Nanay · 25K views · 3 araw ang nakalipas
+380|Paglalakad sa umaga sa parke
+381|Lakad sa Kalikasan · 8K views · 1 linggo ang nakalipas
+382|Home
+383|Shorts
+384|Mga Subscription
+385|Ikaw
+386|I-update
+387|Ini-install…
+388|Ang iyong Google Account
+389|Ginagamit ng YouTube ang Google Account sa telepono mo.
+390|Hindi mo kailangan ng bagong password para sa YouTube.
+391|Gumawa ng channel
+392|History
+393|Tingnan lahat
+394|Mga Playlist
+395|Panoorin mamaya
+396|Mga ni-like na video
+397|Iyong mga video
+398|Mga Download
+399|Pumili ng account
+400|Magdagdag ng account
+401|Larawang pang-praktis lang. Mag-sign in sa sarili mong telepono, huwag sa page na ipinadala ng iba.
+402|Mga Account
+403|Pamahalaan ang mga account sa device na ito
+404|Gamitin ang YouTube nang naka-sign out
+405|Mag-sign out
+406|Maghanap sa YouTube
+407|recipe ng kimchi stew
+408|stretching sa umaga
+409|kimchi stew
+410|madaling kimchi stew
+411|Kusina ni Nanay
+412|Lakad sa Kalikasan
+413|Talaarawan ng Hardin
+414|Tips sa Kalusugan
+415|Ngayong araw
+416|Mga Video
+417|Hindi gusto
+418|Ibahagi
+419|I-remix
+420|Mag-subscribe
+421|Nagtatanim ng kamatis sa balkonahe ko
+422|Nakikinig…
+423|paglalakad sa umaga
+424|Mga search filter
+425|Pagbukud-bukurin ayon sa
+426|Kaugnayan
+427|Uri
+428|Petsa ng pag-upload
+429|Kahit kailan
+430|Tagal
+431|Kahit ano
+432|Kusina ni Nanay kimchi
+433|25K views · 3 araw ang nakalipas
+434|182K subscribers
+435|I-download
+436|I-save
+437|Mga Komento 128
+438|Ang dali ng recipe na ito. Salamat!
+439|« 10 segundo
+440|Una, hugasang mabuti ang kimchi.
+441|Kalidad
+442|Auto (480p)
+443|Bilis ng pag-play
+444|Normal
+445|Captions
+446|Naka-off
+447|Iba pang setting
+448|I-off ang caption
+449|English (awtomatikong ginawa)
+450|Korean (awtomatikong isinalin)
+451|Laki at istilo ng caption
+452|Laki ng text
+453|Istilo ng caption
+454|Puti sa itim
+455|Kalidad para sa kasalukuyang video
+456|Auto (inirerekomenda)
+457|Mas mataas na kalidad ng larawan
+458|Data saver
+459|Advanced
+460|Quick panel ng Galaxy
+461|Mag-swipe pababa mula sa itaas gamit ang isang daliri.
+462|Hanapin ang “Auto rotate” o “Portrait”.
+463|Auto rotate
+464|Naka-on: umiikot ang screen kasama ng telepono.
+465|Portrait: nananatiling patayo ang screen.
+466|Control Center ng iPhone
+467|Mag-swipe pababa mula sa kanang itaas na sulok.
+468|Hanapin ang kandadong may bilog na arrow.
+469|Portrait Orientation Lock
+470|Pula: nananatiling patayo ang screen.
+471|Abo: umiikot ang screen kasama ng iPhone.
+472|Naka-subscribe
+473|Naka-personalize
+474|Wala
+475|Mag-unsubscribe
+476|Mag-unsubscribe sa Kusina ni Nanay?
+477|Hindi mo na makikita ang channel na ito sa Mga Subscription.
+478|Kanselahin
+479|Lahat ng subscription
+480|Mga Komento
+481|Sumagot
+482|Sinubukan ko ngayon, nagustuhan ng pamilya ko.
+483|Magdagdag ng komento…
+484|Magdagdag ng komento
+485|Salamat sa video!
+486|Salamat!
+487|I-edit
+488|I-delete
+489|I-delete ang komento?
+490|Permanenteng i-delete ang komento mo?
+491|Ako rin! Ang sarap.
+492|KakaoTalk
+493|Email
+494|Higit pa
+495|Kopyahin ang link
+496|Nakopya ang link
+497|Ibahagi kay
+498|Pamilya
+499|Tingnan mo ang recipe na ito!
+500|Nasa mensahe na ang link ng video.
+501|Pumili ng tao, saka i-tap ang Ipadala.
+502|Share window
+503|May sariling share window ang Galaxy at iPhone.
+504|Piliin ang app na gusto mong gamitin.
+505|Mensahe
+506|Mina Song ulan ng tagsibol
+507|Mina Song playlist
+508|Ulan ng Tagsibol (Official Audio)
+509|Mina Song · 1.2M views · 2 taon ang nakalipas
+510|Mina Song – Playlist ng Greatest Hits
+511|Mina Song · Playlist · 20 video
+512|ulan ng tagsibol Mina Song
+513|ulan ng tagsibol lyrics
+514|Autoplay
+515|Awtomatikong pine-play ang susunod na video
+516|I-loop ang video
+517|I-save ang video sa…
+518|Paboritong kanta
+519|Bagong playlist
+520|hardin sa balkonahe
+521|hardin sa balkonahe kamatis
+522|Hindi pa napapanood
+523|Idagdag sa queue
+524|I-save sa Panoorin mamaya
+525|I-save sa playlist
+526|I-download ang video
+527|Hindi interesado
+528|Huwag irekomenda ang channel
+529|I-report
+530|Kusina ni Nanay · 12:05
+531|Lakad sa Kalikasan · 6:40
+532|Gumawa
+533|Pamagat
+534|Visibility
+535|Pribado
+536|Malambot na tofu stew para sa baguhan
+537|Kusina ni Nanay · 9:30
+538|Alisin sa Pagluluto
+539|Sa iyong TV
+540|Buksan ang YouTube app sa TV.
+541|Settings › I-link gamit ang TV code
+542|Isulat ang asul na numerong code.
+543|Pangkalahatan
+544|Panoorin sa TV
+545|Mga Notification
+546|Pagtitipid ng data
+547|Ilagay ang TV code
+548|Mga naka-link na TV
+549|Pumili ng device
+550|TV sa sala
+551|I-link gamit ang TV code
+552|Nagpe-play sa TV sa sala
+553|Parang remote control ang telepono.
+554|Puwede mong i-lock ang telepono.
+555|Volume
+556|Pindutin ang volume button ng telepono.
+557|Nagbabago ang tunog ng TV.
+558|Idiskonekta
+559|Suriin 1: Wi-Fi
+560|Telepono at TV sa iisang Wi-Fi network.
+561|Hindi makakapag-cast gamit lang ang mobile data.
+562|Suriin 2: I-update
+563|I-update ang YouTube sa telepono.
+564|I-update ang YouTube sa TV.
+565|Suriin 3: I-restart
+566|Patayin ang TV at router.
+567|Maghintay ng 1 minuto.
+568|Buksan at subukan ulit.
+569|Mga kagustuhan sa kalidad ng video
+570|Pamahalaan ang lahat ng history
+571|Privacy
+572|Hitsura
+573|Gamitin ang tema ng device
+574|Wika ng app
+575|Wika ng device
+576|Restricted Mode
+577|Itinatago ang mga video na maaaring pang-matanda
+578|Paalalahanan akong magpahinga
+579|Settings ng iPhone
+580|Settings › Apps › YouTube
+581|Lumang iOS: Settings › YouTube
+582|YouTube › Language
+583|Pumili ng wika para sa app na ito lang.
+584|Mananatili sa wika ng iPhone ang ibang app.
+585|Naka-iskedyul na buod
+586|Tanggapin ang lahat ng notification isang beses sa isang araw
+587|Aktibidad ng mga channel na naka-subscribe ka
+588|Mga inirerekomendang video
+589|Aktibidad sa mga komento ko
+590|I-autoplay ang susunod na video
+591|Mobile phone/tablet
+592|Data saving mode
+593|Mas kaunting mobile data ang gamit
+594|Babaan ang kalidad ng video
+595|Mag-download sa Wi-Fi lang
+596|Madilim na tema
+597|Maliwanag na tema
+598|I-clear ang lahat ng history ng panonood
+599|I-pause ang history ng panonood
+600|Alisin sa search history?
+601|Alisin
+602|Panatilihing pribado ang lahat ng subscription ko
+603|Panatilihing pribado ang lahat ng na-save na playlist
+604|Google Account
+605|Lumipat ng account
+606|Google Account › Security
+607|I-on ang 2-Step Verification.
+608|Huwag kailanman sabihin kahit kanino ang verification code.
+609|Gumamit ng password na hindi mo ginagamit saanman.
+610|Ad · 0:05
+611|Laktawan
+612|Mga ad
+613|Ang mga ad ang nagbabayad sa libreng YouTube.
+614|Ang “Sponsored” at “Ad” ay bayad na nilalaman.
+615|Ikaw mismo ang mag-check ng tindahan bago bumili.
+616|Mga babala
+617|Premyo sa pa-raffle na hindi mo sinalihan
+618|Siguradong kita o “dodoblehin ang pera mo”
+619|Pinapa-message ka sa ibang app
+620|Huwag kailanman ibigay
+621|Password o verification code
+622|Numero ng bangko o card
+623|Pagpapadala ng pera sa hindi kakilala
+624|Kung nagdududa
+625|Huminto at huwag sumagot.
+626|Magtanong sa taong pinagkakatiwalaan mo.
+627|I-report ang komento o video.
+628|I-report ang video
+629|Sekswal na nilalaman
+630|Marahas o nakakadiring nilalaman
+631|Mapoot o mapang-abusong nilalaman
+632|Mapanganib na gawain
+633|Spam o nakakalinlang
+634|Naipadala ang report
+635|Susuriin ng YouTube ang video.
+636|Hindi ipinapakita ang pangalan mo sa nag-upload.
+637|Libreng regalo para sa iyo
+638|Unang ani ko ng kamatis
+639|Ibahagi ang channel
+640|I-block ang user
+641|I-report ang user
+642|Libreng YouTube
+643|Manood at maghanap ng video
+644|Mag-subscribe, mag-like, at magkomento
+645|Gumawa ng Shorts at video
+646|May mga ad
+647|YouTube Premium (may bayad)
+648|Walang ad
+649|Mag-download para panoorin offline
+650|Background play
+651|Kasama ang YouTube Music Premium
+652|Kumuha ng YouTube Premium
+653|Bago mag-sign up
+654|Tingnan ang buwanang presyo.
+655|Isulat kung kailan matatapos ang libreng trial.
+656|Maaaring mas mura ang family at student plan.
+657|Kalidad ng download
+658|Mataas (720p)
+659|Standard (480p)
+660|Mababa (144p)
+661|Background at download
+662|Laging naka-on
+663|Headphone o external speaker
+664|Mga binili at membership
+665|YouTube Premium
+666|Susunod na singil: Dis 1
+667|I-deactivate
+668|Settings › pangalan mo › Subscriptions
+669|YouTube Premium › Cancel Subscription
+670|Kung nag-sign up sa web o Android, kanselahin sa YouTube app.
+671|Gumawa ng iyong channel
+672|Gumawa ng channel
+673|Pangalan
+674|Handle
+675|Tingnan ang channel ›
+676|Tingnan ang channel
+677|I-edit ang channel
+678|Pamahalaan ang mga video
+679|Paglalarawan
+680|Ikuwento sa mga manonood ang channel mo
+681|Profile picture
+682|Pumili ng malinaw na larawan o logo.
+683|Huwag gamitin ang larawan ng ibang tao.
+684|Mga kuwento mula sa hardin ko sa balkonahe.
+685|Gumawa ng Short
+686|Mag-upload ng video
+687|Mag-live
+688|Gumawa ng post
+689|Payagan ang access
+690|Galaxy: Ang “Payagan” ay hinahayaang makita ng YouTube ang gallery mo.
+691|Mababago mo ito mamaya sa setting ng telepono.
+692|Access sa Photos
+693|iPhone: Ipinapakita ng “Allow Full Access” ang lahat ng video.
+694|Ang “Select Photos” ay mga pinili mo lang.
+695|Magdagdag ng detalye
+696|Susunod
+697|Gumawa ng pamagat
+698|Magdagdag ng paglalarawan
+699|Pumipitas ng kamatis sa balkonahe ko noong Hulyo.
+700|Pampubliko
+701|Lahat
+702|Hindi Nakalista
+703|Sinumang may link
+704|Ikaw lang
+705|Piliin ang audience
+706|I-upload ang video
+707|Para ba sa bata ang video na ito? Hinihingi ito ng batas sa maraming bansa.
+708|Audience
+709|Oo, para sa bata ito
+710|Hindi, hindi ito para sa bata
+711|Magdagdag ng tunog
+712|I-flip
+713|Bilis
+714|Timer
+715|Idagdag
+716|Gamitin lang ang musika sa listahan.
+717|Maaaring ma-block ang ibang musika dahil sa copyright.
+718|Tunog
+719|Text
+720|Timeline
+721|Mga filter
+722|Mga kamatis sa balkonahe ko
+723|I-drag ang kaliwang hawakan para putulin ang simula.
+724|I-drag ang kanang hawakan para putulin ang dulo.
+725|I-upload ang Short
+726|Caption
+727|Developer: Google LLC
+728|Mag-sign in gamit ang parehong Google Account ng channel mo.
+729|Dashboard ng channel
+730|Views
+731|Nakaraang 28 araw
+732|Subscribers
+733|+12 sa nakaraang 28 araw
+734|Oras ng panonood (oras)
+735|Dashboard
+736|Content
+737|Analytics
+738|Kumita
+739|@sunny_days: Ang ganda ng mga kamatis!
+740|@spam77: Libreng regalo, i-message mo ako
+741|Naka-hold para suriin
+742|Mga batayan ng copyright
+743|Sarili mong video: OK
+744|Palabas sa TV, pelikula, video ng iba: hindi OK
+745|Biniling kanta: hindi pa rin puwedeng i-upload
+746|Audio Library
+747|Libreng musika at sound effect
+748|May mga track na humihinging banggitin ang artist
+749|Halimbawang screen ng YouTube: {x}
+750|Kunin ang opisyal na YouTube app para sa iPhone at iPad.
+751|I-tap ang gear (Settings) sa itaas ng video.

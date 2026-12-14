@@ -1,0 +1,22 @@
+{
+  "name": "dojeon365",
+  "version": "0.1.0",
+  "private": true,
+  "description": "편한자판 시니어 교육 플랫폼 — 갤럭시 휴대폰 사용방법",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "test:e2e": "node tests/e2e.cjs",
+    "build:global": "node scripts/build-global.mjs",
+    "audit:install": "npm --prefix tools/audit install",
+    "audit:design": "node tools/audit/design.mjs",
+    "audit:accessibility": "node tools/audit/accessibility.mjs",
+    "audit:responsive": "node tools/audit/responsive.mjs",
+    "audit:performance": "node tools/audit/performance.mjs",
+    "audit": "npm run audit:design && npm run audit:accessibility && npm run audit:responsive && npm run audit:performance"
+  }
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap index: Korean site + each language site (published pages with hreflang alternates). Admin pages stay out. -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://digistep365.com/sitemap-ko.xml</loc><lastmod>2026-12-04</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-en.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-es.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-pt.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-de.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-fr.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-hi.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-id.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-vi.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-th.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-ja.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-zh-hans.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-zh-hant.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-it.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-ar.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-ru.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-tr.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-ms.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-fil.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+  <sitemap><loc>https://digistep365.com/sitemap-bn.xml</loc><lastmod>2026-12-08</lastmod></sitemap>
+</sitemapindex>

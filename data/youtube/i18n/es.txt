@@ -1,0 +1,751 @@
+1|Toca «{x}».
+2|Activa «{x}».
+3|Elige «{x}».
+4|Cómo usar YouTube
+5|Desde música y videos hasta tu propio canal de YouTube
+6|Cómo usar YouTube | Tutorial gratis de YouTube para principiantes y mayores | DigiStep365
+7|Guía gratis de YouTube para principiantes y personas mayores: instalar la app, buscar y ver videos, escuchar música, suscribirse, subtítulos, Shorts y crear un canal, paso a paso con imágenes y voz.
+8|DigiStep365 es un sitio educativo independiente y no está afiliado, patrocinado ni respaldado por YouTube ni por Google. YouTube es una marca de Google LLC.
+9|Las imágenes son pantallas de ejemplo dibujadas para aprender, no la app real. Los nombres y la posición de los menús pueden variar un poco según el teléfono, el país y la versión de la app.
+10|Galaxy (Android)
+11|iPhone
+12|Elige tu teléfono
+13|Los pasos son iguales en Galaxy y en iPhone.
+14|YouTube Premium (de pago)
+15|Detener
+16|Este dispositivo no tiene voz para este idioma. Lee el texto, por favor.
+17|{n} lecciones
+18|{n} pasos
+19|{c} capítulos · {n} lecciones
+20|Todas las lecciones
+21|Lo básico
+22|Uso diario
+23|Seguridad y ajustes
+24|Crear videos
+25|Empieza por la primera lección o elige la que necesites. Cada paso muestra una sola acción.
+26|Desde música y videos hasta tu propio canal de YouTube
+27|Primeros pasos con YouTube
+28|Conocer la pantalla de YouTube
+29|Buscar videos
+30|Ver videos
+31|Ver videos con más comodidad
+32|Suscribirse a canales
+33|Me gusta y comentarios
+34|Compartir videos
+35|Escuchar música
+36|Usar YouTube Shorts
+37|Guardar videos para verlos otra vez
+38|Ver YouTube en la tele
+39|Ajustes de YouTube
+40|Privacidad e historial
+41|Usar YouTube con seguridad
+42|Qué es YouTube Premium
+43|Crear tu propio canal
+44|Subir un video
+45|Hacer YouTube Shorts
+46|Administrar tu canal
+47|Instalar la app de YouTube
+48|Abrir la app de YouTube
+49|Actualizar la app de YouTube
+50|Iniciar sesión en YouTube
+51|Cerrar sesión en YouTube
+52|La pantalla principal de YouTube
+53|Encontrar el botón de búsqueda
+54|La pantalla Suscripciones
+55|La pantalla Shorts
+56|La página «Tú»
+57|Buscar escribiendo
+58|Buscar con la voz
+59|Usar los filtros de búsqueda
+60|Buscar un canal
+61|Usar el historial de búsqueda
+62|Reproducir un video
+63|Pausar un video
+64|Ver en pantalla completa
+65|Avanzar o retroceder
+66|Seguir viendo un video empezado
+67|Activar los subtítulos
+68|Ajustes de subtítulos (idioma y tamaño)
+69|Cambiar la calidad del video
+70|Cambiar la velocidad
+71|Girar la pantalla
+72|Suscribirse a un canal
+73|Anular la suscripción a un canal
+74|Ver tus suscripciones
+75|Recibir avisos de videos nuevos
+76|Ver los videos más nuevos
+77|Dar «Me gusta» a un video
+78|Escribir un comentario
+79|Editar tu comentario
+80|Borrar tu comentario
+81|Responder a un comentario
+82|Copiar el enlace de un video
+83|Enviar un video por mensajería
+84|Enviar un video por SMS
+85|Compartir en otras apps
+86|Abrir un enlace de YouTube recibido
+87|Buscar canciones por cantante
+88|Buscar una canción por título
+89|Escuchar una lista de canciones
+90|Seguir escuchando canciones (Reproducción automática)
+91|Guardar una canción que te gusta
+92|Ver Shorts
+93|Pasar al siguiente Short
+94|Dar «Me gusta» a un Short
+95|Compartir un Short
+96|Buscar Shorts
+97|Guardar en Ver más tarde
+98|Ver tu historial de reproducciones
+99|Crear una lista de reproducción
+100|Añadir un video a una lista
+101|Quitar un video de una lista
+102|Vincular el teléfono a una smart TV (código de TV)
+103|Enviar un video a la tele (Transmitir)
+104|Controlar la tele con el teléfono
+105|Dejar de transmitir a la tele
+106|Si la tele no se conecta
+107|Cambiar el idioma de YouTube
+108|Activar o desactivar notificaciones
+109|Desactivar la reproducción automática
+110|Ahorrar datos móviles
+111|Usar el tema oscuro
+112|Borrar el historial de reproducciones
+113|Borrar el historial de búsqueda
+114|Pausar el historial de reproducciones
+115|Hacer privadas tus suscripciones y listas
+116|Proteger tu cuenta de Google
+117|Reconocer los anuncios
+118|Evitar estafas en YouTube
+119|Denunciar un video dañino
+120|Evitar un canal y bloquear usuarios
+121|Activar el Modo restringido
+122|YouTube gratis frente a Premium
+123|La pantalla para suscribirse a Premium
+124|Descargar videos para verlos sin conexión
+125|Seguir escuchando con la pantalla apagada
+126|Cancelar YouTube Premium
+127|Crear un canal de YouTube
+128|Cambiar el nombre del canal
+129|Cambiar la foto de perfil
+130|Escribir la descripción del canal
+131|Cambiar el identificador del canal
+132|Elegir un video para subir
+133|Escribir un título
+134|Escribir una descripción
+135|Elegir quién puede verlo
+136|Subir el video
+137|Grabar un Short
+138|Añadir música a un Short
+139|Añadir texto a un Short
+140|Recortar un Short
+141|Publicar tu Short
+142|Usar la app YouTube Studio
+143|Ver tus visualizaciones
+144|Ver tus suscriptores
+145|Administrar comentarios
+146|Entender los derechos de autor
+147|Muchos teléfonos Galaxy ya traen la app de YouTube. Primero búscala en la pantalla de inicio o en la lista de apps.
+148|Instálala solo si no encuentras la app.
+149|Toca la lupa (Buscar) arriba a la derecha.
+150|Escribe «YouTube» y comprueba que el desarrollador sea «Google LLC».
+151|Instala solo la app oficial. Nunca instales desde un enlace que te envíe alguien.
+152|Confirma con tu código o Face ID. La app de YouTube es gratis.
+153|Busca el icono con un triángulo dentro de un recuadro.
+154|Se abre la pantalla principal de YouTube. Los videos recomendados siguen hacia abajo.
+155|Si solo ves «Abrir», ya tienes la última versión.
+156|Espera a que termine la actualización. Usa Wi-Fi para ahorrar datos.
+157|En Galaxy, YouTube suele iniciar sesión solo con la cuenta de Google que ya está en el teléfono.
+158|Si no has iniciado sesión, aparece una lista de cuentas. Toca tu cuenta.
+159|Esta es una imagen de práctica. Escribe tu contraseña solo en la pantalla real de tu propio teléfono.
+160|Toca «Iniciar sesión» y luego tu cuenta de Google en la lista.
+161|Si tu cuenta no está, toca «Añadir cuenta» e inicia sesión con tu cuenta de Google.
+162|Puedes ver videos sin iniciar sesión. Para suscribirte, comentar y usar listas debes iniciar sesión.
+163|Toca tu nombre arriba.
+164|También puedes tocar «Cambiar de cuenta» debajo de tu nombre.
+165|En Galaxy, la cuenta de Google sigue en el teléfono. Solo YouTube se usa sin sesión.
+166|«Principal» es la primera pantalla. Muestra videos elegidos para ti.
+167|Toca un tema arriba para ver solo videos de ese tema.
+168|Toca la imagen de un video para empezar a verlo.
+169|Se abre el cuadro de búsqueda con el teclado. Escribe lo que quieres ver.
+170|Los canales a los que te suscribes aparecen en círculos arriba.
+171|Debajo aparecen los videos nuevos de esos canales.
+172|Los Shorts son videos cortos y verticales, de hasta unos 3 minutos. Desliza hacia arriba para ver el siguiente.
+173|«Historial» guarda los videos que viste, del más reciente al más antiguo.
+174|«Listas» contiene los videos que guardaste.
+175|Toca el engranaje (Configuración) arriba a la derecha.
+176|Aquí cambias los ajustes de YouTube.
+177|Escribe lo que quieres ver. Por ejemplo: guiso de kimchi
+178|También puedes pulsar la tecla de búsqueda del teclado.
+179|Toca el video que quieres ver.
+180|Toca el micrófono junto al cuadro de búsqueda.
+181|La primera vez te pide permiso para usar el micrófono. Toca «Permitir».
+182|Cuando veas «Escuchando…», di claramente lo que quieres buscar.
+183|Aparecen videos que coinciden con lo que dijiste.
+184|Primero busca algo. Aparecen los resultados.
+185|Toca el botón de filtros (dos líneas) arriba a la derecha.
+186|Elige «Esta semana» para ver solo videos recientes.
+187|Escribe el nombre del canal. Por ejemplo: La Cocina de Mamá
+188|Toca la imagen redonda del canal arriba en los resultados para abrir el canal.
+189|Las filas con un reloj son búsquedas anteriores. Toca una para buscar de nuevo.
+190|Para quitar una, mantenla pulsada y toca «Quitar».
+191|Toca la imagen o el título.
+192|El video se reproduce arriba. El título y el canal están debajo.
+193|Toca una vez el video que se reproduce. Aparecen los botones.
+194|Toca Pausa (dos barras) en el centro del video.
+195|Toca Reproducir (triángulo) en el centro del video.
+196|Tócalo otra vez para seguir viendo desde el mismo punto.
+197|Toca Pantalla completa (cuatro esquinas) abajo a la derecha del video.
+198|Gira el teléfono de lado para llenar la pantalla.
+199|Para volver, toca el video y luego otra vez el mismo botón abajo a la derecha.
+200|Toca dos veces el lado derecho del video para avanzar 10 segundos.
+201|Toca dos veces el lado izquierdo para retroceder 10 segundos.
+202|Arrastra la línea roja bajo el video hasta donde quieras ver.
+203|Los videos empezados están en «Historial». La línea roja bajo la imagen muestra hasta dónde viste.
+204|Toca el video. Sigue donde lo dejaste.
+205|Inicia sesión para seguir también en tus otros dispositivos.
+206|Toca el video una vez.
+207|Toca CC (Subtítulos) arriba en el video.
+208|Los subtítulos aparecen abajo. Toca CC otra vez para quitarlos.
+209|Los subtítulos solo aparecen si el creador los añadió o se crearon automáticamente. Sin botón CC, el video no tiene subtítulos.
+210|Toca el video una vez y luego el engranaje (Configuración) arriba.
+211|Los subtítulos traducidos automáticamente pueden tener errores.
+212|Para cambiar el tamaño del texto, ve a Tú › Configuración › Subtítulos › «Tamaño y estilo de los subtítulos».
+213|También puedes usar los ajustes de subtítulos del teléfono (Android) o Accesibilidad › Subtítulos (iPhone).
+214|Más calidad usa más datos. Mira con Wi-Fi.
+215|0.75x es más lento. Elige «Normal» para volver.
+216|Desliza hacia abajo desde arriba de la pantalla para abrir el panel rápido.
+217|Toca «Girar automáticamente» para activarlo. Si dice «Vertical», el giro está bloqueado.
+218|Vuelve a YouTube y gira el teléfono de lado.
+219|Desliza hacia abajo desde la esquina superior derecha para abrir el Centro de control.
+220|Si el «Bloqueo de orientación vertical» (un candado con flecha redonda) está en rojo, tócalo para quitarlo.
+221|Vuelve a YouTube y gira el iPhone de lado.
+222|Si la pantalla no gira, revisa el ajuste de rotación del teléfono.
+223|Abre un video de un canal que te guste.
+224|El botón cambia a «Suscrito». Ahora verás fácilmente los videos nuevos de este canal.
+225|Suscribirse es gratis. No lo confundas con el botón de pago «Unirse» (membresía).
+226|Aparecen todos tus canales. Toca uno para abrirlo.
+227|Toca la campana del botón «Suscrito».
+228|«Todas» avisa de cada video nuevo, «Personalizadas» a veces, «Ninguna» nunca.
+229|Si las notificaciones de YouTube están desactivadas en el teléfono, no llegan avisos.
+230|«Hoy» muestra solo los videos publicados hoy.
+231|Toca un video nuevo para verlo.
+232|Toca el pulgar hacia arriba (Me gusta) debajo del video.
+233|El pulgar se rellena. Los videos que te gustan se guardan en tu página «Tú».
+234|Tócalo otra vez para deshacer.
+235|Escribe tu mensaje. Por ejemplo: ¡Gracias por el video!
+236|Toca Enviar a la derecha.
+237|Cualquiera puede leer los comentarios. Nunca escribas tu teléfono ni tu dirección.
+238|Toca los tres puntos junto a tu comentario.
+239|Corrige el texto y toca Enviar.
+240|Escribe tu respuesta y toca Enviar.
+241|Ves «Enlace copiado». En un cuadro de mensaje, mantén pulsado y toca «Pegar».
+242|Elige a quién enviarlo.
+243|La app de mensajería debe estar instalada en tu teléfono para aparecer en la lista.
+244|Elige a quién enviarlo y toca Enviar.
+245|Desliza la fila de lado para ver más apps.
+246|Se abre la ventana para compartir del teléfono. Elige una app, como el correo o notas.
+247|En tu app de mensajería, toca el enlace del video que recibiste.
+248|Si te pregunta con qué app abrirlo, elige YouTube. El video empieza.
+249|No abras enlaces de desconocidos. Si un mensaje de alguien conocido parece raro, llámale primero.
+250|Escribe el nombre del cantante. Por ejemplo: Mina Song
+251|Toca la canción que quieres escuchar.
+252|Escribe el título de la canción. Añadir el nombre del cantante ayuda.
+253|Añade «letra» para encontrar videos que muestran la letra.
+254|Busca el nombre del cantante más «lista».
+255|Una lista reproduce muchas canciones una tras otra.
+256|Para repetir una canción, activa «Repetir video».
+257|La primera vez, toca «Nueva lista» y ponle un nombre.
+258|Encuentra las canciones guardadas en «Listas» de tu página «Tú».
+259|Los Shorts se ven a pantalla completa. Toca para pausar y otra vez para reproducir.
+260|Desliza hacia arriba. Aparece el siguiente Short.
+261|Desliza hacia abajo para volver al que acabas de ver.
+262|Toca el pulgar hacia arriba (Me gusta) a la derecha.
+263|El pulgar se pone azul cuando te gusta.
+264|También puedes tocar dos veces el video.
+265|Toca la flecha (Compartir) a la derecha.
+266|Escribe lo que buscas y busca.
+267|Toca «Shorts» para ver solo videos cortos.
+268|Toca los tres puntos arriba a la derecha.
+269|Lo encontrarás en «Ver más tarde» de tu página «Tú».
+270|Está junto a «Historial».
+271|Aparecen los videos que viste, del más reciente. Toca uno para verlo otra vez.
+272|Escribe un nombre para la lista. Por ejemplo: Cocina
+273|«Privada» significa que solo tú puedes verla.
+274|Una marca de verificación indica que está guardado.
+275|En la lista, mantén pulsado el video o toca los tres puntos a su lado.
+276|En la tele, abre YouTube, ve a Configuración y elige «Vincular con código de TV». Aparece un código numérico.
+277|La tele necesita la app de YouTube. Los menús cambian un poco según la marca.
+278|Toca el botón Transmitir (un cuadrado con ondas) arriba en el video.
+279|El video se ve en la tele. Sigue aunque uses otras apps en el teléfono.
+280|El teléfono y la tele deben estar en la misma red Wi-Fi.
+281|El video de la tele se pausa.
+282|Usa los botones de volumen del teléfono para cambiar el sonido de la tele.
+283|Comprueba que el teléfono y la tele usen la misma Wi-Fi.
+284|Actualiza la app de YouTube en el teléfono y en la tele.
+285|Apaga la tele y el router Wi-Fi, espera 1 minuto y vuelve a encenderlos.
+286|Si sigue sin funcionar, vincula de nuevo con «Vincular con código de TV».
+287|Elige el idioma que quieras.
+288|Abre la app «Ajustes» del iPhone.
+289|Desliza hacia abajo, toca «Apps» y luego «YouTube».
+290|Toca «Idioma» y elige uno.
+291|La app de YouTube suele usar el idioma del teléfono.
+292|¿Demasiados avisos? Desactiva «Videos recomendados».
+293|Toca «Reproducir automáticamente el siguiente» para desactivarlo. Los videos se detienen al terminar.
+294|Baja la calidad con datos móviles para ahorrar datos.
+295|«Usar tema del dispositivo» sigue el ajuste del teléfono.
+296|Borrar el historial no se puede deshacer. Las recomendaciones empiezan de cero.
+297|Mantén pulsada la búsqueda que quieres quitar.
+298|Para borrarlo todo, ve a Tú › Configuración › «Gestionar todo el historial».
+299|Los videos que veas mientras está en pausa no se guardan.
+300|En «Seguridad», activa la «Verificación en dos pasos». Aunque alguien sepa tu contraseña, tu teléfono debe confirmar.
+301|YouTube usa tu cuenta de Google. La seguridad se gestiona en tu cuenta de Google.
+302|Una etiqueta amarilla «Anuncio» indica publicidad, no el video.
+303|Algunos anuncios muestran «Omitir» tras unos segundos. Otros no se pueden omitir.
+304|Piénsalo dos veces antes de comprar o enviar dinero desde un anuncio.
+305|Los comentarios y videos de «Has ganado un premio» o «inversión garantizada» pueden ser estafas.
+306|Ignora comentarios que dicen ser de un famoso o de YouTube y te piden contactarles.
+307|Si dudas, pregunta a tu familia o a la policía antes de decidir.
+308|Toca «Siguiente» y luego «Denunciar». No se le dice al autor quién denunció.
+309|Si alguien deja malos comentarios en tu canal, abre su canal y toca los tres puntos.
+310|Ya no podrá comentar en tus videos.
+311|YouTube no tiene un botón que oculte un canal por completo. «No recomendar este canal» lo saca de tus recomendaciones.
+312|El Modo restringido oculta videos que pueden ser para adultos. No es perfecto.
+313|YouTube gratis: ver, buscar, suscribirse, comentar, Shorts y tu propio canal. Hay anuncios.
+314|YouTube Premium (pago mensual): sin anuncios, descargas y reproducción con la pantalla apagada (en segundo plano).
+315|Precios y ventajas cambian según el país y la forma de suscribirse. Revisa siempre el precio en la pantalla de suscripción.
+316|Lee el precio y el periodo de prueba gratis. Suscribirse requiere datos de pago.
+317|Tras la prueba gratis, se cobra cada mes. No toques el botón de pago al practicar.
+318|Los videos descargados están en «Descargas» de tu página «Tú». Míralos sin internet.
+319|Las descargas son sobre todo de Premium. En algunos países los usuarios gratis pueden descargar algunos videos.
+320|La reproducción en segundo plano es de Premium. Sin Premium, se detiene al salir de la app.
+321|En la siguiente pantalla, toca «Continuar con la cancelación».
+322|Si te suscribiste en el App Store, cancela en los Ajustes del iPhone. Abre «Ajustes».
+323|Toca tu nombre arriba y luego «Suscripciones».
+324|Toca «YouTube Premium» y luego «Cancelar suscripción».
+325|Tras cancelar, sigues con Premium hasta el final del periodo pagado.
+326|Revisa el nombre del canal y el identificador (una dirección que empieza por @). Puedes cambiarlos después.
+327|Crear un canal es gratis. Debes tener al menos 13 años (puede variar según el país).
+328|Toca «Nombre» y escribe el nuevo nombre.
+329|Puedes cambiar el nombre dos veces en 14 días.
+330|Toca la foto de perfil redonda.
+331|Elige una foto de la Galería (Fotos en iPhone) y toca «Guardar».
+332|Toca «Descripción» y escribe sobre tu canal. Por ejemplo: Historias de mi huerto en el balcón.
+333|No escribas tu teléfono ni la dirección de tu casa.
+334|Toca «Identificador» y cambia el nombre después de @. No se permiten identificadores ya usados.
+335|Puedes cambiar el identificador dos veces en 14 días.
+336|Toca el botón + abajo en el centro.
+337|La primera vez te pide acceso a fotos y videos. Toca «Permitir».
+338|Toca el video que quieres subir.
+339|Cuando pregunte por Fotos, elige «Permitir acceso completo» o «Seleccionar fotos».
+340|Escribe un título corto que diga de qué trata. Por ejemplo: Mi primera cosecha de tomates
+341|Escribe unas líneas sobre qué, cuándo y dónde grabaste.
+342|Para mostrarlo solo a la familia, elige «Oculto» y envíales el enlace.
+343|Deja la app abierta hasta que termine la subida. Mejor con Wi-Fi.
+344|La primera vez, permite la cámara y el micrófono.
+345|Toca el círculo rojo abajo. Tócalo otra vez para parar.
+346|Toca la marca de verificación (Listo) abajo a la derecha.
+347|Toca una canción que te guste y luego la marca de verificación.
+348|Escribe tu texto y toca «Listo». Arrastra el texto con el dedo para moverlo.
+349|Arrastra las asas de ambos extremos para cortar lo que no necesitas y toca «Listo».
+350|Escribe un texto y revisa la visibilidad.
+351|Busca «YouTube Studio» en Play Store (App Store en iPhone) e instálala.
+352|Abre la app. Aparece el resumen de tu canal (panel).
+353|YouTube Studio es la app gratis de YouTube para administrar tu canal.
+354|En «Visualizaciones» ves cuántas veces se vieron tus videos en los últimos 28 días.
+355|En el panel, «Suscriptores» muestra el total y cuántos se unieron hace poco.
+356|Responde con «Responder» o toca los tres puntos para quitar un comentario o bloquear al usuario.
+357|Sube solo videos, música y fotos hechos por ti.
+358|Para música, usa las pistas gratis de la Biblioteca de audio de YouTube Studio.
+359|Si recibes una reclamación o un aviso de derechos de autor, revísalo en Studio en «Contenido».
+360|Cámara
+361|Galería
+362|Ajustes
+363|Mensajes
+364|Teléfono
+365|Pantalla de ejemplo para aprender
+366|Contiene anuncios
+367|Instalar
+368|Consigue la app oficial de YouTube para teléfonos y tablets Android.
+369|Abrir
+370|Fotos
+371|Foto y vídeo
+372|Obtener
+373|Todo
+374|Música
+375|Noticias
+376|Cocina
+377|En directo
+378|Guiso de kimchi fácil en casa
+379|La Cocina de Mamá · 25 K visualizaciones · hace 3 días
+380|Paseo matutino por el parque
+381|Paseos por la Naturaleza · 8 K visualizaciones · hace 1 semana
+382|Principal
+383|Shorts
+384|Suscripciones
+385|Tú
+386|Actualizar
+387|Instalando…
+388|Tu cuenta de Google
+389|YouTube usa la cuenta de Google de tu teléfono.
+390|No necesitas una contraseña nueva para YouTube.
+391|Crear un canal
+392|Historial
+393|Ver todo
+394|Listas
+395|Ver más tarde
+396|Videos que me gustan
+397|Tus videos
+398|Descargas
+399|Elige una cuenta
+400|Añadir cuenta
+401|Solo es una imagen de práctica. Inicia sesión en tu propio teléfono, nunca en una página que te envíen.
+402|Cuentas
+403|Gestionar cuentas en este dispositivo
+404|Usar YouTube sin iniciar sesión
+405|Cerrar sesión
+406|Buscar en YouTube
+407|receta guiso de kimchi
+408|estiramientos de mañana
+409|guiso de kimchi
+410|guiso de kimchi fácil
+411|La Cocina de Mamá
+412|Paseos por la Naturaleza
+413|Diario del Huerto
+414|Consejos de Salud
+415|Hoy
+416|Videos
+417|No me gusta
+418|Compartir
+419|Remix
+420|Suscribirse
+421|Plantando tomates en mi balcón
+422|Escuchando…
+423|paseo de mañana
+424|Filtros de búsqueda
+425|Ordenar por
+426|Relevancia
+427|Tipo
+428|Fecha de subida
+429|Cualquier fecha
+430|Duración
+431|Cualquiera
+432|La Cocina de Mamá kimchi
+433|25 K visualizaciones · hace 3 días
+434|182 K suscriptores
+435|Descargar
+436|Guardar
+437|Comentarios 128
+438|Esta receta es muy fácil. ¡Gracias!
+439|« 10 segundos
+440|Primero, lava bien el kimchi.
+441|Calidad
+442|Automática (480p)
+443|Velocidad
+444|Normal
+445|Subtítulos
+446|Desactivados
+447|Más ajustes
+448|Desactivar subtítulos
+449|Inglés (generados automáticamente)
+450|Coreano (traducidos automáticamente)
+451|Tamaño y estilo de los subtítulos
+452|Tamaño del texto
+453|Estilo de los subtítulos
+454|Blanco sobre negro
+455|Calidad del video actual
+456|Automática (recomendada)
+457|Mayor calidad de imagen
+458|Ahorro de datos
+459|Avanzada
+460|Panel rápido de Galaxy
+461|Desliza un dedo hacia abajo desde arriba.
+462|Busca «Girar automáticamente» o «Vertical».
+463|Girar automáticamente
+464|Activado: la pantalla gira con el teléfono.
+465|Vertical: la pantalla queda en vertical.
+466|Centro de control del iPhone
+467|Desliza hacia abajo desde la esquina superior derecha.
+468|Busca el candado con una flecha redonda.
+469|Bloqueo de orientación vertical
+470|Rojo: la pantalla queda en vertical.
+471|Gris: la pantalla gira con el iPhone.
+472|Suscrito
+473|Personalizadas
+474|Ninguna
+475|Anular suscripción
+476|¿Anular la suscripción a La Cocina de Mamá?
+477|Ya no verás este canal en tus Suscripciones.
+478|Cancelar
+479|Todas las suscripciones
+480|Comentarios
+481|Responder
+482|Lo probé hoy y a mi familia le encantó.
+483|Añade un comentario…
+484|Añade un comentario
+485|¡Gracias por el video!
+486|¡Gracias!
+487|Editar
+488|Eliminar
+489|¿Eliminar comentario?
+490|¿Eliminar tu comentario para siempre?
+491|¡Yo también! Estaba delicioso.
+492|KakaoTalk
+493|Correo
+494|Más
+495|Copiar enlace
+496|Enlace copiado
+497|Compartir con
+498|Familia
+499|¡Mira esta receta!
+500|El enlace del video ya está en el mensaje.
+501|Elige una persona y toca Enviar.
+502|Ventana para compartir
+503|Galaxy y iPhone muestran cada uno su propia ventana.
+504|Elige la app que quieras usar.
+505|Mensaje
+506|Mina Song lluvia de primavera
+507|Mina Song lista
+508|Lluvia de primavera (Audio oficial)
+509|Mina Song · 1,2 M visualizaciones · hace 2 años
+510|Mina Song – Lista de grandes éxitos
+511|Mina Song · Lista · 20 videos
+512|lluvia de primavera Mina Song
+513|lluvia de primavera letra
+514|Reproducción automática
+515|Reproduce el siguiente video automáticamente
+516|Repetir video
+517|Guardar video en…
+518|Canciones favoritas
+519|Nueva lista
+520|huerto en el balcón
+521|huerto en el balcón tomates
+522|No vistos
+523|Añadir a la cola
+524|Guardar en Ver más tarde
+525|Guardar en una lista
+526|Descargar video
+527|No me interesa
+528|No recomendar este canal
+529|Denunciar
+530|La Cocina de Mamá · 12:05
+531|Paseos por la Naturaleza · 6:40
+532|Crear
+533|Título
+534|Visibilidad
+535|Privada
+536|Guiso de tofu suave para principiantes
+537|La Cocina de Mamá · 9:30
+538|Quitar de Cocina
+539|En tu tele
+540|Abre la app de YouTube en la tele.
+541|Configuración › Vincular con código de TV
+542|Anota el código numérico azul.
+543|General
+544|Ver en la TV
+545|Notificaciones
+546|Ahorro de datos
+547|Introducir código de TV
+548|TVs vinculadas
+549|Selecciona un dispositivo
+550|Tele del salón
+551|Vincular con código de TV
+552|Reproduciendo en Tele del salón
+553|El teléfono funciona como un mando a distancia.
+554|Puedes bloquear el teléfono.
+555|Volumen
+556|Pulsa los botones de volumen del teléfono.
+557|Cambia el sonido de la tele.
+558|Desconectar
+559|Paso 1: Wi-Fi
+560|Teléfono y tele en la misma red Wi-Fi.
+561|Solo con datos móviles no se puede transmitir.
+562|Paso 2: Actualizar
+563|Actualiza YouTube en tu teléfono.
+564|Actualiza YouTube en tu tele.
+565|Paso 3: Reiniciar
+566|Apaga la tele y el router.
+567|Espera 1 minuto.
+568|Enciéndelos e inténtalo otra vez.
+569|Preferencias de calidad de video
+570|Gestionar todo el historial
+571|Privacidad
+572|Aspecto
+573|Usar tema del dispositivo
+574|Idioma de la app
+575|Idioma del dispositivo
+576|Modo restringido
+577|Oculta videos que pueden ser para adultos
+578|Recordarme que descanse
+579|Ajustes del iPhone
+580|Ajustes › Apps › YouTube
+581|iOS antiguo: Ajustes › YouTube
+582|YouTube › Idioma
+583|Elige un idioma solo para esta app.
+584|Las demás apps siguen con el idioma del iPhone.
+585|Resumen programado
+586|Recibir todas las notificaciones una vez al día
+587|Actividad de los canales a los que te suscribes
+588|Videos recomendados
+589|Actividad en mis comentarios
+590|Reproducir automáticamente el siguiente
+591|Teléfono/tablet
+592|Modo ahorro de datos
+593|Usa menos datos móviles
+594|Reducir la calidad del video
+595|Descargar solo con Wi-Fi
+596|Tema oscuro
+597|Tema claro
+598|Borrar todo el historial de reproducciones
+599|Pausar el historial de reproducciones
+600|¿Quitar del historial de búsqueda?
+601|Quitar
+602|Mantener todas mis suscripciones en privado
+603|Mantener todas mis listas guardadas en privado
+604|Cuenta de Google
+605|Cambiar de cuenta
+606|Cuenta de Google › Seguridad
+607|Activa la verificación en dos pasos.
+608|Nunca digas a nadie un código de verificación.
+609|Usa una contraseña que no uses en otro sitio.
+610|Anuncio · 0:05
+611|Omitir
+612|Anuncios
+613|Los anuncios pagan YouTube gratis.
+614|«Patrocinado» y «Anuncio» significan contenido pagado.
+615|Revisa la tienda tú mismo antes de comprar.
+616|Señales de alerta
+617|Premios a los que nunca te apuntaste
+618|Ganancias garantizadas o «duplica tu dinero»
+619|Piden que les escribas por otra app
+620|Nunca compartas
+621|Contraseñas o códigos de verificación
+622|Números de banco o de tarjeta
+623|Transferencias a desconocidos
+624|Si dudas
+625|Para y no respondas.
+626|Pregunta a alguien de confianza.
+627|Denuncia el comentario o el video.
+628|Denunciar video
+629|Contenido sexual
+630|Contenido violento o repulsivo
+631|Contenido de odio o abusivo
+632|Actos dañinos o peligrosos
+633|Spam o engañoso
+634|Denuncia enviada
+635|YouTube revisa el video.
+636|Tu nombre no se muestra al autor.
+637|Regalo gratis para ti
+638|Mi primera cosecha de tomates
+639|Compartir canal
+640|Bloquear usuario
+641|Denunciar usuario
+642|YouTube gratis
+643|Ver y buscar videos
+644|Suscribirse, dar me gusta y comentar
+645|Hacer Shorts y videos
+646|Aparecen anuncios
+647|YouTube Premium (de pago)
+648|Sin anuncios
+649|Descargar videos para verlos sin conexión
+650|Reproducción en segundo plano
+651|Incluye YouTube Music Premium
+652|Hazte YouTube Premium
+653|Antes de suscribirte
+654|Revisa el precio mensual.
+655|Apunta cuándo termina la prueba gratis.
+656|Los planes familiares y de estudiantes pueden ser más baratos.
+657|Calidad de descarga
+658|Alta (720p)
+659|Estándar (480p)
+660|Baja (144p)
+661|Segundo plano y descargas
+662|Siempre activada
+663|Auriculares o altavoces externos
+664|Compras y membresías
+665|YouTube Premium
+666|Próximo cobro: 1 dic
+667|Desactivar
+668|Ajustes › tu nombre › Suscripciones
+669|YouTube Premium › Cancelar suscripción
+670|Si te suscribiste en la web o en Android, cancela en la app de YouTube.
+671|Crea tu canal
+672|Crear canal
+673|Nombre
+674|Identificador
+675|Ver canal ›
+676|Ver canal
+677|Editar canal
+678|Gestionar videos
+679|Descripción
+680|Cuenta a los espectadores sobre tu canal
+681|Foto de perfil
+682|Elige una foto clara o un logo.
+683|No uses fotos de otras personas.
+684|Historias de mi huerto en el balcón.
+685|Crear un Short
+686|Subir un video
+687|Emitir en directo
+688|Crear una publicación
+689|Permitir acceso
+690|Galaxy: «Permitir» deja a YouTube ver tu galería.
+691|Puedes cambiarlo luego en los ajustes del teléfono.
+692|Acceso a Fotos
+693|iPhone: «Permitir acceso completo» muestra todos los videos.
+694|«Seleccionar fotos» muestra solo los que elijas.
+695|Añadir detalles
+696|Siguiente
+697|Crea un título
+698|Añade una descripción
+699|Recogiendo tomates en mi balcón en julio.
+700|Pública
+701|Todo el mundo
+702|Oculto
+703|Cualquiera con el enlace
+704|Solo tú
+705|Seleccionar audiencia
+706|Subir video
+707|¿Este video es para niños? En muchos países lo exige la ley.
+708|Audiencia
+709|Sí, es contenido para niños
+710|No, no es contenido para niños
+711|Añadir sonido
+712|Girar
+713|Velocidad
+714|Temporizador
+715|Añadir
+716|Usa solo la música de la lista.
+717|Otra música puede bloquearse por derechos de autor.
+718|Sonido
+719|Texto
+720|Línea de tiempo
+721|Filtros
+722|Los tomates de mi balcón
+723|Arrastra el asa izquierda para cortar el inicio.
+724|Arrastra el asa derecha para cortar el final.
+725|Subir Short
+726|Texto
+727|Desarrollador: Google LLC
+728|Inicia sesión con la misma cuenta de Google que tu canal.
+729|Panel del canal
+730|Visualizaciones
+731|Últimos 28 días
+732|Suscriptores
+733|+12 en los últimos 28 días
+734|Tiempo de visualización (horas)
+735|Panel
+736|Contenido
+737|Estadísticas
+738|Ganar dinero
+739|@sunny_days: ¡Qué tomates tan bonitos!
+740|@spam77: Regalo gratis, escríbeme
+741|Retenido para revisión
+742|Derechos de autor: lo básico
+743|Tus propios videos: bien
+744|Programas de TV, películas, videos ajenos: no
+745|Canciones compradas: tampoco puedes subirlas
+746|Biblioteca de audio
+747|Música y efectos de sonido gratis
+748|Algunas pistas piden que menciones al artista
+749|Pantalla de ejemplo de YouTube: {x}
+750|Consigue la app oficial de YouTube para iPhone y iPad.
+751|Toca el engranaje (Configuración) arriba en el video.

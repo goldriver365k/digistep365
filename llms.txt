@@ -1,0 +1,42 @@
+# DigiStep365
+
+> Free, sign-up-free digital lessons for seniors and smartphone beginners: how to use Samsung Galaxy, iPhone, KakaoTalk (Korea) / WhatsApp (other countries) and YouTube, step by step with pictures and voice. Korean site at https://digistep365.com/ and 19 more language sites. 17,403 pages in the sitemap.
+
+Each lesson shows one action per step with a drawn example screen and a red circle on the button to press. Pictures are drawings for learning, not screenshots of the real apps; menu names may differ slightly by phone, country and app version. DigiStep365 is independent and not affiliated with Samsung, Apple, Kakao, Meta or Google.
+
+## 한국어 (Korean site)
+- 전체 수업: https://digistep365.com/learn/
+- 갤럭시 사용법: https://digistep365.com/learn/galaxy/
+- 아이폰 사용법: https://digistep365.com/learn/iphone/
+- 카카오톡 사용법: https://digistep365.com/learn/kakaotalk/
+- 유튜브 사용법: https://digistep365.com/learn/youtube/
+- 전화 사기 예방 교실: https://digistep365.com/learn/scam/
+- 생활 디지털 연습장(키오스크·교통·병원·은행 앱): https://digistep365.com/learn/digital/
+- 시니어 AI 교실(ChatGPT·Gemini): https://digistep365.com/learn/ai/
+- 시니어 창작교실: https://digistep365.com/learn/creative/
+- 시니어 재취업·창업교실: https://digistep365.com/learn/career/
+
+## Other languages
+- English (en): https://digistep365.com/en/ — Galaxy https://digistep365.com/en/galaxy/ · iPhone https://digistep365.com/en/iphone/ · WhatsApp https://digistep365.com/en/whatsapp/ · YouTube https://digistep365.com/en/youtube/
+- Español (es): https://digistep365.com/es/ — Galaxy https://digistep365.com/es/galaxy/ · iPhone https://digistep365.com/es/iphone/ · WhatsApp https://digistep365.com/es/whatsapp/ · YouTube https://digistep365.com/es/youtube/
+- Português (Brasil) (pt): https://digistep365.com/pt/ — Galaxy https://digistep365.com/pt/galaxy/ · iPhone https://digistep365.com/pt/iphone/ · WhatsApp https://digistep365.com/pt/whatsapp/ · YouTube https://digistep365.com/pt/youtube/
+- Deutsch (de): https://digistep365.com/de/ — Galaxy https://digistep365.com/de/galaxy/ · iPhone https://digistep365.com/de/iphone/ · WhatsApp https://digistep365.com/de/whatsapp/ · YouTube https://digistep365.com/de/youtube/
+- Français (fr): https://digistep365.com/fr/ — Galaxy https://digistep365.com/fr/galaxy/ · iPhone https://digistep365.com/fr/iphone/ · WhatsApp https://digistep365.com/fr/whatsapp/ · YouTube https://digistep365.com/fr/youtube/
+- हिन्दी (hi): https://digistep365.com/hi/ — Galaxy https://digistep365.com/hi/galaxy/ · iPhone https://digistep365.com/hi/iphone/ · WhatsApp https://digistep365.com/hi/whatsapp/ · YouTube https://digistep365.com/hi/youtube/
+- Bahasa Indonesia (id): https://digistep365.com/id/ — Galaxy https://digistep365.com/id/galaxy/ · iPhone https://digistep365.com/id/iphone/ · WhatsApp https://digistep365.com/id/whatsapp/ · YouTube https://digistep365.com/id/youtube/
+- Tiếng Việt (vi): https://digistep365.com/vi/ — Galaxy https://digistep365.com/vi/galaxy/ · iPhone https://digistep365.com/vi/iphone/ · WhatsApp https://digistep365.com/vi/whatsapp/ · YouTube https://digistep365.com/vi/youtube/
+- ไทย (th): https://digistep365.com/th/ — Galaxy https://digistep365.com/th/galaxy/ · iPhone https://digistep365.com/th/iphone/ · WhatsApp https://digistep365.com/th/whatsapp/ · YouTube https://digistep365.com/th/youtube/
+- 日本語 (ja): https://digistep365.com/ja/ — Galaxy https://digistep365.com/ja/galaxy/ · iPhone https://digistep365.com/ja/iphone/ · WhatsApp https://digistep365.com/ja/whatsapp/ · YouTube https://digistep365.com/ja/youtube/
+- 简体中文 (zh-Hans): https://digistep365.com/zh-hans/ — Galaxy https://digistep365.com/zh-hans/galaxy/ · iPhone https://digistep365.com/zh-hans/iphone/ · WhatsApp https://digistep365.com/zh-hans/whatsapp/ · YouTube https://digistep365.com/zh-hans/youtube/
+- 繁體中文 (zh-Hant): https://digistep365.com/zh-hant/ — Galaxy https://digistep365.com/zh-hant/galaxy/ · iPhone https://digistep365.com/zh-hant/iphone/ · WhatsApp https://digistep365.com/zh-hant/whatsapp/ · YouTube https://digistep365.com/zh-hant/youtube/
+- Italiano (it): https://digistep365.com/it/ — Galaxy https://digistep365.com/it/galaxy/ · iPhone https://digistep365.com/it/iphone/ · WhatsApp https://digistep365.com/it/whatsapp/ · YouTube https://digistep365.com/it/youtube/
+- العربية (ar): https://digistep365.com/ar/ — Galaxy https://digistep365.com/ar/galaxy/ · iPhone https://digistep365.com/ar/iphone/ · WhatsApp https://digistep365.com/ar/whatsapp/ · YouTube https://digistep365.com/ar/youtube/
+- Русский (ru): https://digistep365.com/ru/ — Galaxy https://digistep365.com/ru/galaxy/ · iPhone https://digistep365.com/ru/iphone/ · WhatsApp https://digistep365.com/ru/whatsapp/ · YouTube https://digistep365.com/ru/youtube/
+- Türkçe (tr): https://digistep365.com/tr/ — Galaxy https://digistep365.com/tr/galaxy/ · iPhone https://digistep365.com/tr/iphone/ · WhatsApp https://digistep365.com/tr/whatsapp/ · YouTube https://digistep365.com/tr/youtube/
+- Bahasa Melayu (ms): https://digistep365.com/ms/ — Galaxy https://digistep365.com/ms/galaxy/ · iPhone https://digistep365.com/ms/iphone/ · WhatsApp https://digistep365.com/ms/whatsapp/ · YouTube https://digistep365.com/ms/youtube/
+- Filipino (fil): https://digistep365.com/fil/ — Galaxy https://digistep365.com/fil/galaxy/ · iPhone https://digistep365.com/fil/iphone/ · WhatsApp https://digistep365.com/fil/whatsapp/ · YouTube https://digistep365.com/fil/youtube/
+- বাংলা (bn): https://digistep365.com/bn/ — Galaxy https://digistep365.com/bn/galaxy/ · iPhone https://digistep365.com/bn/iphone/ · WhatsApp https://digistep365.com/bn/whatsapp/ · YouTube https://digistep365.com/bn/youtube/
+
+## More
+- Sitemap: https://digistep365.com/sitemap.xml
+- Privacy: https://digistep365.com/privacy/ · Terms: https://digistep365.com/terms/

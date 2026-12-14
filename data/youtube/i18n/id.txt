@@ -1,0 +1,751 @@
+1|Ketuk “{x}”.
+2|Aktifkan “{x}”.
+3|Pilih “{x}”.
+4|Cara Menggunakan YouTube
+5|Dari musik dan video sampai channel YouTube Anda sendiri
+6|Cara Menggunakan YouTube | Tutorial YouTube Gratis untuk Pemula & Lansia | DigiStep365
+7|Panduan YouTube gratis untuk pemula dan lansia: pasang aplikasi, cari dan tonton video, dengar musik, subscribe, subtitel, Shorts, dan buat channel — langkah demi langkah dengan gambar dan suara.
+8|DigiStep365 adalah situs edukasi independen dan tidak berafiliasi dengan, disponsori, atau didukung oleh YouTube atau Google. YouTube adalah merek dagang Google LLC.
+9|Gambar ini adalah contoh layar yang digambar untuk belajar, bukan aplikasi asli. Nama dan letak menu bisa sedikit berbeda menurut HP, negara, dan versi aplikasi.
+10|Galaxy (Android)
+11|iPhone
+12|Pilih HP Anda
+13|Langkahnya sama di Galaxy dan iPhone.
+14|YouTube Premium (berbayar)
+15|Berhenti
+16|Perangkat ini tidak punya suara untuk bahasa ini. Silakan baca teksnya.
+17|{n} pelajaran
+18|{n} langkah
+19|{c} bab · {n} pelajaran
+20|Semua pelajaran
+21|Dasar
+22|Sehari-hari
+23|Keamanan dan setelan
+24|Membuat video
+25|Mulai dari pelajaran pertama, atau pilih yang Anda perlukan. Setiap langkah hanya satu tindakan.
+26|Dari musik dan video sampai channel YouTube Anda sendiri
+27|Mulai menggunakan YouTube
+28|Mengenal layar YouTube
+29|Mencari video
+30|Menonton video
+31|Menonton video dengan lebih nyaman
+32|Subscribe ke channel
+33|Suka dan komentar
+34|Membagikan video
+35|Mendengarkan musik
+36|Menggunakan YouTube Shorts
+37|Menyimpan video untuk ditonton lagi
+38|Menonton YouTube di TV
+39|Mengatur setelan YouTube
+40|Privasi dan histori
+41|Menggunakan YouTube dengan aman
+42|Tentang YouTube Premium
+43|Membuat channel sendiri
+44|Mengupload video
+45|Membuat YouTube Shorts
+46|Mengelola channel Anda
+47|Pasang aplikasi YouTube
+48|Buka aplikasi YouTube
+49|Perbarui aplikasi YouTube
+50|Masuk ke YouTube
+51|Keluar dari YouTube
+52|Layar beranda YouTube
+53|Temukan tombol pencarian
+54|Layar Subscription
+55|Layar Shorts
+56|Halaman “Anda”
+57|Cari dengan mengetik
+58|Cari dengan suara
+59|Pakai filter penelusuran
+60|Cari channel
+61|Pakai histori penelusuran
+62|Putar video
+63|Jeda video
+64|Tonton layar penuh
+65|Maju atau mundur
+66|Lanjutkan video yang sudah ditonton
+67|Aktifkan subtitel
+68|Setelan subtitel (bahasa dan ukuran)
+69|Ubah kualitas video
+70|Ubah kecepatan putar
+71|Putar layar ke samping
+72|Subscribe ke channel
+73|Berhenti subscribe channel
+74|Lihat daftar subscription
+75|Dapat notifikasi video baru
+76|Tonton video terbaru
+77|Sukai video
+78|Tulis komentar
+79|Edit komentar Anda
+80|Hapus komentar Anda
+81|Balas komentar
+82|Salin link video
+83|Kirim video lewat aplikasi pesan
+84|Kirim video lewat SMS
+85|Bagikan ke aplikasi lain
+86|Buka link YouTube yang diterima
+87|Cari lagu berdasarkan penyanyi
+88|Cari lagu berdasarkan judul
+89|Dengarkan playlist lagu
+90|Putar lagu terus (Putar otomatis)
+91|Simpan lagu favorit
+92|Tonton Shorts
+93|Pindah ke Short berikutnya
+94|Sukai Short
+95|Bagikan Short
+96|Cari Shorts
+97|Simpan ke Tonton nanti
+98|Lihat histori tontonan
+99|Buat playlist
+100|Tambahkan video ke playlist
+101|Hapus video dari playlist
+102|Hubungkan HP ke smart TV (kode TV)
+103|Kirim video ke TV (Transmisikan)
+104|Kendalikan TV dengan HP
+105|Hentikan transmisi ke TV
+106|Jika TV tidak tersambung
+107|Ubah bahasa YouTube
+108|Nyalakan atau matikan notifikasi
+109|Matikan putar otomatis
+110|Hemat kuota data
+111|Pakai tema gelap
+112|Hapus histori tontonan
+113|Hapus histori penelusuran
+114|Jeda histori tontonan
+115|Rahasiakan subscription dan playlist
+116|Lindungi Akun Google Anda
+117|Kenali iklan
+118|Hindari penipuan di YouTube
+119|Laporkan video berbahaya
+120|Hindari channel dan blokir pengguna
+121|Aktifkan Mode Terbatas
+122|YouTube gratis vs Premium
+123|Layar pendaftaran Premium
+124|Download video untuk ditonton offline
+125|Tetap memutar saat layar mati
+126|Batalkan YouTube Premium
+127|Buat channel YouTube
+128|Ganti nama channel
+129|Ganti foto profil
+130|Tulis deskripsi channel
+131|Ganti nama sebutan channel
+132|Pilih video untuk diupload
+133|Tulis judul
+134|Tulis deskripsi
+135|Pilih siapa yang bisa melihat
+136|Upload video
+137|Rekam Short
+138|Tambahkan musik ke Short
+139|Tambahkan teks ke Short
+140|Pangkas Short
+141|Posting Short Anda
+142|Pakai aplikasi YouTube Studio
+143|Cek jumlah penayangan
+144|Cek subscriber
+145|Kelola komentar
+146|Pahami hak cipta
+147|Banyak HP Galaxy sudah punya aplikasi YouTube. Cari dulu di layar utama atau daftar aplikasi.
+148|Pasang hanya jika aplikasinya tidak ada.
+149|Ketuk kaca pembesar (Telusuri) di kanan atas.
+150|Ketik “YouTube” dan pastikan pengembangnya “Google LLC”.
+151|Pasang hanya aplikasi resmi. Jangan pernah dari link yang dikirim orang.
+152|Konfirmasi dengan kode sandi atau Face ID. Aplikasi YouTube gratis.
+153|Cari ikon segitiga di dalam kotak.
+154|Layar beranda YouTube terbuka. Video rekomendasi berlanjut ke bawah.
+155|Jika hanya terlihat “Buka”, Anda sudah punya versi terbaru.
+156|Tunggu sampai pembaruan selesai. Pakai Wi-Fi agar hemat kuota.
+157|Di Galaxy, YouTube biasanya masuk sendiri dengan Akun Google yang sudah ada di HP.
+158|Jika belum masuk, muncul daftar akun. Ketuk akun Anda.
+159|Ini gambar latihan. Ketik sandi hanya di layar asli HP Anda sendiri.
+160|Ketuk “Login”, lalu ketuk Akun Google Anda di daftar.
+161|Jika akun Anda tidak ada, ketuk “Tambahkan akun” dan masuk dengan Akun Google.
+162|Anda bisa menonton tanpa masuk. Subscribe, komentar, dan playlist perlu masuk.
+163|Ketuk nama Anda di atas.
+164|Anda juga bisa mengetuk “Ganti akun” di bawah nama Anda.
+165|Di Galaxy, Akun Google tetap di HP. Hanya YouTube yang dipakai tanpa masuk.
+166|“Beranda” adalah layar pertama. Isinya video pilihan untuk Anda.
+167|Ketuk topik di atas untuk melihat video topik itu saja.
+168|Ketuk gambar video untuk mulai menonton.
+169|Kotak pencarian terbuka bersama keyboard. Ketik apa yang ingin ditonton.
+170|Channel yang Anda subscribe tampil dalam lingkaran di atas.
+171|Video baru dari channel itu tampil di bawahnya.
+172|Shorts adalah video pendek tegak, sampai sekitar 3 menit. Geser ke atas untuk yang berikutnya.
+173|“Histori” menyimpan video yang Anda tonton, yang terbaru di atas.
+174|“Playlist” berisi video yang Anda simpan.
+175|Ketuk roda gigi (Setelan) di kanan atas.
+176|Di sini Anda mengubah setelan YouTube.
+177|Ketik apa yang ingin ditonton. Contoh: sup kimchi
+178|Anda juga bisa menekan tombol cari di keyboard.
+179|Ketuk video yang ingin ditonton.
+180|Ketuk mikrofon di samping kotak pencarian.
+181|Pertama kali, Anda diminta mengizinkan mikrofon. Ketuk “Izinkan”.
+182|Saat muncul “Mendengarkan…”, ucapkan dengan jelas yang ingin dicari.
+183|Muncul video yang sesuai dengan ucapan Anda.
+184|Cari sesuatu dulu. Hasilnya muncul.
+185|Ketuk tombol filter (dua garis) di kanan atas.
+186|Pilih “Minggu ini” untuk melihat video terbaru saja.
+187|Ketik nama channel. Contoh: Dapur Ibu
+188|Ketuk gambar bulat channel di atas hasil untuk membuka channel.
+189|Baris dengan jam adalah pencarian sebelumnya. Ketuk untuk mencari lagi.
+190|Untuk menghapus, sentuh lama lalu ketuk “Hapus”.
+191|Ketuk gambar atau judulnya.
+192|Video diputar di atas. Judul dan channel ada di bawah.
+193|Ketuk sekali video yang sedang diputar. Tombol-tombol muncul.
+194|Ketuk Jeda (dua garis) di tengah video.
+195|Ketuk Putar (segitiga) di tengah video.
+196|Ketuk lagi untuk lanjut dari tempat yang sama.
+197|Ketuk Layar penuh (empat sudut) di kanan bawah video.
+198|Miringkan HP ke samping agar memenuhi layar.
+199|Untuk kembali, ketuk video lalu ketuk lagi tombol yang sama di kanan bawah.
+200|Ketuk dua kali sisi kanan video untuk maju 10 detik.
+201|Ketuk dua kali sisi kiri untuk mundur 10 detik.
+202|Geser garis merah di bawah video ke bagian yang ingin ditonton.
+203|Video yang sudah dimulai ada di “Histori”. Garis merah di bawah gambar menunjukkan sejauh mana Anda menonton.
+204|Ketuk videonya. Video lanjut dari tempat Anda berhenti.
+205|Masuk agar bisa lanjut juga di perangkat lain.
+206|Ketuk video sekali.
+207|Ketuk CC (Subtitel) di atas video.
+208|Subtitel muncul di bawah. Ketuk CC lagi untuk mematikannya.
+209|Subtitel hanya ada jika pembuat menambahkannya atau dibuat otomatis. Tanpa tombol CC, video tidak punya subtitel.
+210|Ketuk video sekali, lalu ketuk roda gigi (Setelan) di atas.
+211|Subtitel terjemahan otomatis bisa ada kesalahan.
+212|Untuk ukuran teks, buka Anda › Setelan › Teks › “Ukuran dan gaya teks”.
+213|Anda juga bisa memakai setelan teks HP (Android) atau Aksesibilitas › Subtitel & Teks (iPhone).
+214|Kualitas tinggi memakai lebih banyak data. Tonton dengan Wi-Fi.
+215|0.75x lebih lambat. Pilih “Normal” untuk kembali.
+216|Geser ke bawah dari atas layar untuk membuka panel cepat.
+217|Ketuk “Rotasi otomatis” untuk menyalakannya. Jika tertulis “Potret”, rotasi terkunci.
+218|Kembali ke YouTube dan miringkan HP ke samping.
+219|Geser ke bawah dari sudut kanan atas untuk membuka Pusat Kontrol.
+220|Jika “Kunci Orientasi Potret” (gembok dengan panah melingkar) merah, ketuk untuk mematikannya.
+221|Kembali ke YouTube dan miringkan iPhone ke samping.
+222|Jika layar tidak berputar, cek setelan rotasi HP.
+223|Buka video dari channel yang Anda sukai.
+224|Tombol berubah menjadi “Subscribed”. Kini video baru channel ini mudah dilihat.
+225|Subscribe itu gratis. Jangan tertukar dengan tombol berbayar “Gabung” (keanggotaan).
+226|Semua channel Anda tampil. Ketuk salah satu untuk membukanya.
+227|Ketuk lonceng pada tombol “Subscribed”.
+228|“Semua” memberi tahu setiap video baru, “Dipersonalisasi” kadang-kadang, “Tidak ada” tidak pernah.
+229|Jika notifikasi YouTube mati di setelan HP, pemberitahuan tidak datang.
+230|“Hari ini” hanya menampilkan video yang diposting hari ini.
+231|Ketuk video baru untuk menontonnya.
+232|Ketuk jempol ke atas (Suka) di bawah video.
+233|Jempol jadi terisi. Video yang disukai terkumpul di halaman “Anda”.
+234|Ketuk lagi untuk membatalkan.
+235|Ketik pesan Anda. Contoh: Terima kasih atas videonya!
+236|Ketuk Kirim di kanan.
+237|Semua orang bisa membaca komentar. Jangan pernah menulis nomor HP atau alamat.
+238|Ketuk tiga titik di samping komentar Anda.
+239|Perbaiki tulisannya, lalu ketuk Kirim.
+240|Ketik balasan Anda, lalu ketuk Kirim.
+241|Muncul “Link disalin”. Di kotak pesan, sentuh lama lalu ketuk “Tempel”.
+242|Pilih penerimanya.
+243|Aplikasi pesan harus terpasang di HP agar muncul di daftar.
+244|Pilih penerimanya, lalu ketuk Kirim.
+245|Geser barisnya ke samping untuk melihat aplikasi lain.
+246|Jendela berbagi HP terbuka. Pilih aplikasi, misalnya email atau catatan.
+247|Di aplikasi pesan, ketuk link video yang Anda terima.
+248|Jika ditanya aplikasi mana, pilih YouTube. Video langsung diputar.
+249|Jangan buka link dari orang asing. Jika pesan dari kenalan terasa aneh, telepon dulu.
+250|Ketik nama penyanyi. Contoh: Mina Song
+251|Ketuk lagu yang ingin didengar.
+252|Ketik judul lagu. Menambahkan nama penyanyi akan membantu.
+253|Tambahkan “lirik” untuk mencari video yang menampilkan lirik.
+254|Cari nama penyanyi ditambah “playlist”.
+255|Playlist memutar banyak lagu berturut-turut.
+256|Untuk mengulang satu lagu, aktifkan “Putar berulang”.
+257|Pertama kali, ketuk “Playlist baru” dan beri nama.
+258|Lagu tersimpan ada di “Playlist” di halaman “Anda”.
+259|Shorts diputar layar penuh. Ketuk untuk jeda, ketuk lagi untuk putar.
+260|Geser ke atas. Short berikutnya muncul.
+261|Geser ke bawah untuk kembali ke yang baru ditonton.
+262|Ketuk jempol ke atas (Suka) di kanan.
+263|Jempol berubah biru setelah disukai.
+264|Anda juga bisa mengetuk video dua kali.
+265|Ketuk panah (Bagikan) di kanan.
+266|Ketik yang Anda cari, lalu cari.
+267|Ketuk “Shorts” untuk melihat video pendek saja.
+268|Ketuk tiga titik di kanan atas.
+269|Nanti ada di “Tonton nanti” di halaman “Anda”.
+270|Letaknya di samping “Histori”.
+271|Video yang sudah ditonton tampil, terbaru di atas. Ketuk untuk menonton lagi.
+272|Ketik nama playlist. Contoh: Memasak
+273|“Pribadi” berarti hanya Anda yang bisa melihat.
+274|Tanda centang berarti sudah tersimpan.
+275|Di playlist, sentuh lama video atau ketuk tiga titik di sampingnya.
+276|Di TV, buka YouTube, masuk Setelan, pilih “Tautkan dengan kode TV”. Muncul kode angka.
+277|TV perlu aplikasi YouTube. Nama menu TV sedikit berbeda menurut merek.
+278|Ketuk tombol Transmisikan (kotak dengan gelombang) di atas video.
+279|Video diputar di TV, tetap jalan walau Anda memakai aplikasi lain di HP.
+280|HP dan TV harus di Wi-Fi yang sama.
+281|Video di TV dijeda.
+282|Pakai tombol volume di samping HP untuk mengubah suara TV.
+283|Pastikan HP dan TV memakai Wi-Fi yang sama.
+284|Perbarui aplikasi YouTube di HP dan TV.
+285|Matikan TV dan router Wi-Fi, tunggu 1 menit, lalu nyalakan lagi.
+286|Jika masih gagal, tautkan lagi dengan “Tautkan dengan kode TV”.
+287|Pilih bahasa yang Anda mau.
+288|Buka aplikasi “Pengaturan” di iPhone.
+289|Gulir ke bawah, ketuk “App”, lalu “YouTube”.
+290|Ketuk “Bahasa” dan pilih satu.
+291|Aplikasi YouTube biasanya mengikuti bahasa HP.
+292|Terlalu banyak notifikasi? Matikan “Video rekomendasi”.
+293|Ketuk “Putar otomatis video berikutnya” untuk mematikannya. Video berhenti saat selesai.
+294|Menurunkan kualitas saat pakai data seluler agar hemat.
+295|“Gunakan tema perangkat” mengikuti setelan HP.
+296|Menghapus histori tidak bisa dibatalkan. Rekomendasi mulai dari awal.
+297|Sentuh lama pencarian yang ingin dihapus.
+298|Untuk menghapus semuanya, buka Anda › Setelan › “Kelola semua histori”.
+299|Video yang ditonton selama dijeda tidak disimpan.
+300|Di “Keamanan”, aktifkan “Verifikasi 2 Langkah”. Meski orang tahu sandi Anda, HP Anda harus mengonfirmasi.
+301|YouTube memakai Akun Google Anda. Keamanan diatur di Akun Google.
+302|Label kuning “Iklan” berarti iklan, bukan videonya.
+303|Sebagian iklan menampilkan “Lewati” setelah beberapa detik. Ada yang tidak bisa dilewati.
+304|Pikir dua kali sebelum membeli atau mengirim uang lewat iklan.
+305|Komentar dan video “Anda menang hadiah” atau “investasi pasti untung” bisa jadi penipuan.
+306|Abaikan komentar yang mengaku artis atau staf YouTube dan meminta Anda menghubungi mereka.
+307|Jika ragu, tanya keluarga atau polisi sebelum memutuskan.
+308|Ketuk “Berikutnya”, lalu “Laporkan”. Pengupload tidak diberi tahu siapa pelapornya.
+309|Untuk orang yang menulis komentar buruk di channel Anda, buka channel-nya dan ketuk tiga titik.
+310|Mereka tidak bisa lagi berkomentar di video Anda.
+311|YouTube tidak punya tombol untuk menyembunyikan channel sepenuhnya. “Jangan rekomendasikan channel” menjauhkannya dari rekomendasi Anda.
+312|Mode Terbatas menyembunyikan video yang mungkin untuk dewasa. Tidak sempurna.
+313|YouTube gratis: tonton, cari, subscribe, komentar, Shorts, dan channel sendiri. Ada iklan.
+314|YouTube Premium (bayar bulanan): tanpa iklan, download, dan tetap memutar saat layar mati (latar belakang).
+315|Harga dan manfaat berbeda menurut negara dan cara mendaftar. Selalu cek harga di layar pendaftaran.
+316|Baca harga dan masa uji coba gratis. Mendaftar perlu data pembayaran.
+317|Setelah uji coba gratis, tagihan datang tiap bulan. Jangan ketuk tombol bayar saat latihan.
+318|Video yang didownload ada di “Download” di halaman “Anda”. Tonton tanpa internet.
+319|Download terutama fitur Premium. Di beberapa negara, pengguna gratis bisa mendownload sebagian video.
+320|Putar di latar belakang adalah fitur Premium. Tanpa Premium, video berhenti saat keluar aplikasi.
+321|Di layar berikutnya, ketuk “Lanjutkan pembatalan”.
+322|Jika mendaftar lewat App Store, batalkan di Pengaturan iPhone. Buka “Pengaturan”.
+323|Ketuk nama Anda di atas, lalu “Langganan”.
+324|Ketuk “YouTube Premium”, lalu “Batalkan Langganan”.
+325|Setelah dibatalkan, Premium tetap aktif sampai akhir periode yang dibayar.
+326|Periksa nama channel dan nama sebutan (alamat yang diawali @). Bisa diubah nanti.
+327|Membuat channel gratis. Usia minimal 13 tahun (bisa berbeda per negara).
+328|Ketuk “Nama” dan ketik nama baru.
+329|Nama bisa diganti dua kali dalam 14 hari.
+330|Ketuk foto profil yang bulat.
+331|Pilih foto dari Galeri (Foto di iPhone), lalu ketuk “Simpan”.
+332|Ketuk “Deskripsi” dan tulis tentang channel Anda. Contoh: Cerita dari kebun balkon saya.
+333|Jangan tulis nomor HP atau alamat rumah.
+334|Ketuk “Nama sebutan” dan ubah nama setelah @. Nama sebutan yang sudah dipakai tidak bisa.
+335|Nama sebutan bisa diganti dua kali dalam 14 hari.
+336|Ketuk tombol + di tengah bawah.
+337|Pertama kali, Anda diminta mengizinkan akses foto dan video. Ketuk “Izinkan”.
+338|Ketuk video yang ingin diupload.
+339|Saat ditanya soal Foto, pilih “Izinkan Akses Penuh” atau “Pilih Foto”.
+340|Tulis judul singkat tentang isinya. Contoh: Panen tomat pertama saya
+341|Tulis beberapa baris: apa, kapan, dan di mana Anda merekam.
+342|Untuk keluarga saja, pilih “Tidak publik” lalu kirim link-nya.
+343|Biarkan aplikasi terbuka sampai upload selesai. Lebih baik pakai Wi-Fi.
+344|Pertama kali, izinkan kamera dan mikrofon.
+345|Ketuk lingkaran merah di bawah. Ketuk lagi untuk berhenti.
+346|Ketuk tanda centang (Selesai) di kanan bawah.
+347|Ketuk lagu yang Anda suka, lalu ketuk tanda centang.
+348|Ketik teks Anda dan ketuk “Selesai”. Geser teks dengan jari untuk memindahkannya.
+349|Geser pegangan di kedua ujung untuk memotong bagian yang tidak perlu, lalu ketuk “Selesai”.
+350|Tulis keterangan dan periksa visibilitas.
+351|Cari “YouTube Studio” di Play Store (App Store di iPhone) dan pasang.
+352|Buka aplikasinya. Ringkasan channel (dasbor) muncul.
+353|YouTube Studio adalah aplikasi gratis dari YouTube untuk mengelola channel.
+354|Di “Penayangan”, lihat berapa kali video Anda ditonton dalam 28 hari terakhir.
+355|Di dasbor, “Subscriber” menunjukkan total dan berapa yang baru bergabung.
+356|Balas dengan “Balas”, atau ketuk tiga titik untuk menghapus komentar atau memblokir pengguna.
+357|Upload hanya video, musik, dan foto buatan sendiri.
+358|Untuk musik, pakai lagu gratis di Library Audio YouTube Studio.
+359|Jika dapat klaim atau teguran hak cipta, cek di Studio pada “Konten”.
+360|Kamera
+361|Galeri
+362|Setelan
+363|Pesan
+364|Telepon
+365|Contoh layar untuk belajar
+366|Berisi iklan
+367|Instal
+368|Dapatkan aplikasi YouTube resmi untuk HP dan tablet Android.
+369|Buka
+370|Foto
+371|Foto & Video
+372|Dapatkan
+373|Semua
+374|Musik
+375|Berita
+376|Memasak
+377|Live
+378|Sup kimchi mudah di rumah
+379|Dapur Ibu · 25 rb x ditonton · 3 hari lalu
+380|Jalan pagi di taman
+381|Jalan-Jalan Alam · 8 rb x ditonton · 1 minggu lalu
+382|Beranda
+383|Shorts
+384|Subscription
+385|Anda
+386|Perbarui
+387|Menginstal…
+388|Akun Google Anda
+389|YouTube memakai Akun Google di HP Anda.
+390|Anda tidak perlu sandi baru untuk YouTube.
+391|Buat channel
+392|Histori
+393|Lihat semua
+394|Playlist
+395|Tonton nanti
+396|Video yang disukai
+397|Video Anda
+398|Download
+399|Pilih akun
+400|Tambahkan akun
+401|Hanya gambar latihan. Masuk di HP Anda sendiri, jangan di halaman yang dikirim orang.
+402|Akun
+403|Kelola akun di perangkat ini
+404|Gunakan YouTube tanpa login
+405|Logout
+406|Telusuri YouTube
+407|resep sup kimchi
+408|peregangan pagi
+409|sup kimchi
+410|sup kimchi mudah
+411|Dapur Ibu
+412|Jalan-Jalan Alam
+413|Catatan Kebun
+414|Tips Sehat
+415|Hari ini
+416|Video
+417|Tidak suka
+418|Bagikan
+419|Remix
+420|Subscribe
+421|Menanam tomat di balkon saya
+422|Mendengarkan…
+423|jalan pagi
+424|Filter penelusuran
+425|Urutkan menurut
+426|Relevansi
+427|Jenis
+428|Tanggal upload
+429|Kapan saja
+430|Durasi
+431|Apa saja
+432|Dapur Ibu kimchi
+433|25 rb x ditonton · 3 hari lalu
+434|182 rb subscriber
+435|Download
+436|Simpan
+437|Komentar 128
+438|Resepnya mudah sekali. Terima kasih!
+439|« 10 detik
+440|Pertama, cuci kimchi sampai bersih.
+441|Kualitas
+442|Otomatis (480p)
+443|Kecepatan putar
+444|Normal
+445|Teks
+446|Nonaktif
+447|Setelan tambahan
+448|Matikan teks
+449|Inggris (dibuat otomatis)
+450|Korea (diterjemahkan otomatis)
+451|Ukuran dan gaya teks
+452|Ukuran teks
+453|Gaya teks
+454|Putih di atas hitam
+455|Kualitas video saat ini
+456|Otomatis (direkomendasikan)
+457|Kualitas gambar lebih tinggi
+458|Penghemat data
+459|Lanjutan
+460|Panel cepat Galaxy
+461|Geser satu jari dari atas ke bawah.
+462|Cari “Rotasi otomatis” atau “Potret”.
+463|Rotasi otomatis
+464|Aktif: layar berputar mengikuti HP.
+465|Potret: layar tetap tegak.
+466|Pusat Kontrol iPhone
+467|Geser ke bawah dari sudut kanan atas.
+468|Cari gembok dengan panah melingkar.
+469|Kunci Orientasi Potret
+470|Merah: layar tetap tegak.
+471|Abu-abu: layar berputar mengikuti iPhone.
+472|Subscribed
+473|Dipersonalisasi
+474|Tidak ada
+475|Berhenti subscribe
+476|Berhenti subscribe Dapur Ibu?
+477|Channel ini tidak akan tampil lagi di Subscription Anda.
+478|Batal
+479|Semua subscription
+480|Komentar
+481|Balas
+482|Saya coba hari ini, keluarga saya suka sekali.
+483|Tambahkan komentar…
+484|Tambahkan komentar
+485|Terima kasih atas videonya!
+486|Terima kasih!
+487|Edit
+488|Hapus
+489|Hapus komentar?
+490|Hapus komentar Anda selamanya?
+491|Saya juga! Enak sekali.
+492|KakaoTalk
+493|Email
+494|Lainnya
+495|Salin link
+496|Link disalin
+497|Bagikan ke
+498|Keluarga
+499|Lihat resep ini!
+500|Link video sudah ada di pesan.
+501|Pilih orang, lalu ketuk Kirim.
+502|Jendela berbagi
+503|Galaxy dan iPhone punya jendela berbagi masing-masing.
+504|Pilih aplikasi yang ingin dipakai.
+505|Pesan
+506|Mina Song hujan musim semi
+507|Mina Song playlist
+508|Hujan Musim Semi (Audio Resmi)
+509|Mina Song · 1,2 jt x ditonton · 2 tahun lalu
+510|Mina Song – Playlist Lagu Hits
+511|Mina Song · Playlist · 20 video
+512|hujan musim semi Mina Song
+513|hujan musim semi lirik
+514|Putar otomatis
+515|Memutar video berikutnya secara otomatis
+516|Putar berulang
+517|Simpan video ke…
+518|Lagu favorit
+519|Playlist baru
+520|kebun balkon
+521|kebun balkon tomat
+522|Belum ditonton
+523|Tambahkan ke antrean
+524|Simpan ke Tonton nanti
+525|Simpan ke playlist
+526|Download video
+527|Tidak tertarik
+528|Jangan rekomendasikan channel
+529|Laporkan
+530|Dapur Ibu · 12:05
+531|Jalan-Jalan Alam · 6:40
+532|Buat
+533|Judul
+534|Visibilitas
+535|Pribadi
+536|Sup tahu lembut untuk pemula
+537|Dapur Ibu · 9:30
+538|Hapus dari Memasak
+539|Di TV Anda
+540|Buka aplikasi YouTube di TV.
+541|Setelan › Tautkan dengan kode TV
+542|Catat kode angka biru.
+543|Umum
+544|Tonton di TV
+545|Notifikasi
+546|Penghemat data
+547|Masukkan kode TV
+548|TV tertaut
+549|Pilih perangkat
+550|TV ruang tamu
+551|Tautkan dengan kode TV
+552|Diputar di TV ruang tamu
+553|HP berfungsi seperti remote.
+554|Anda bisa mengunci HP.
+555|Volume
+556|Tekan tombol volume HP.
+557|Suara TV berubah.
+558|Putuskan
+559|Cek 1: Wi-Fi
+560|HP dan TV di jaringan Wi-Fi yang sama.
+561|Data seluler saja tidak bisa untuk transmisi.
+562|Cek 2: Perbarui
+563|Perbarui YouTube di HP.
+564|Perbarui YouTube di TV.
+565|Cek 3: Mulai ulang
+566|Matikan TV dan router.
+567|Tunggu 1 menit.
+568|Nyalakan lalu coba lagi.
+569|Preferensi kualitas video
+570|Kelola semua histori
+571|Privasi
+572|Tampilan
+573|Gunakan tema perangkat
+574|Bahasa aplikasi
+575|Bahasa perangkat
+576|Mode Terbatas
+577|Menyembunyikan video yang mungkin untuk dewasa
+578|Ingatkan saya untuk istirahat
+579|Pengaturan iPhone
+580|Pengaturan › App › YouTube
+581|iOS lama: Pengaturan › YouTube
+582|YouTube › Bahasa
+583|Pilih bahasa untuk aplikasi ini saja.
+584|Aplikasi lain tetap memakai bahasa iPhone.
+585|Ringkasan terjadwal
+586|Terima semua notifikasi sekali sehari
+587|Aktivitas dari channel yang Anda subscribe
+588|Video rekomendasi
+589|Aktivitas di komentar saya
+590|Putar otomatis video berikutnya
+591|Ponsel/tablet
+592|Mode penghemat data
+593|Memakai lebih sedikit data seluler
+594|Kurangi kualitas video
+595|Download hanya lewat Wi-Fi
+596|Tema gelap
+597|Tema terang
+598|Hapus semua histori tontonan
+599|Jeda histori tontonan
+600|Hapus dari histori penelusuran?
+601|Hapus
+602|Rahasiakan semua subscription saya
+603|Rahasiakan semua playlist yang disimpan
+604|Akun Google
+605|Ganti akun
+606|Akun Google › Keamanan
+607|Aktifkan Verifikasi 2 Langkah.
+608|Jangan pernah beri tahu kode verifikasi kepada siapa pun.
+609|Pakai sandi yang tidak dipakai di tempat lain.
+610|Iklan · 0:05
+611|Lewati
+612|Iklan
+613|Iklan membiayai YouTube gratis.
+614|“Bersponsor” dan “Iklan” berarti konten berbayar.
+615|Cek tokonya sendiri sebelum membeli.
+616|Tanda bahaya
+617|Hadiah undian yang tidak pernah Anda ikuti
+618|Untung pasti atau “uang jadi dua kali lipat”
+619|Meminta Anda menghubungi lewat aplikasi lain
+620|Jangan pernah berikan
+621|Sandi atau kode verifikasi
+622|Nomor rekening atau kartu
+623|Transfer uang ke orang asing
+624|Jika ragu
+625|Berhenti dan jangan membalas.
+626|Tanya orang yang Anda percaya.
+627|Laporkan komentar atau videonya.
+628|Laporkan video
+629|Konten seksual
+630|Konten kekerasan atau menjijikkan
+631|Konten kebencian atau pelecehan
+632|Tindakan berbahaya
+633|Spam atau menyesatkan
+634|Laporan terkirim
+635|YouTube meninjau video tersebut.
+636|Nama Anda tidak ditampilkan ke pengupload.
+637|Hadiah gratis untuk Anda
+638|Panen tomat pertama saya
+639|Bagikan channel
+640|Blokir pengguna
+641|Laporkan pengguna
+642|YouTube gratis
+643|Tonton dan cari video
+644|Subscribe, suka, dan komentar
+645|Buat Shorts dan video
+646|Ada iklan
+647|YouTube Premium (berbayar)
+648|Tanpa iklan
+649|Download video untuk ditonton offline
+650|Putar di latar belakang
+651|Termasuk YouTube Music Premium
+652|Dapatkan YouTube Premium
+653|Sebelum mendaftar
+654|Cek harga bulanan.
+655|Catat kapan uji coba gratis berakhir.
+656|Paket keluarga dan pelajar bisa lebih murah.
+657|Kualitas download
+658|Tinggi (720p)
+659|Standar (480p)
+660|Rendah (144p)
+661|Latar belakang & download
+662|Selalu aktif
+663|Headphone atau speaker eksternal
+664|Pembelian dan keanggotaan
+665|YouTube Premium
+666|Tagihan berikutnya: 1 Des
+667|Nonaktifkan
+668|Pengaturan › nama Anda › Langganan
+669|YouTube Premium › Batalkan Langganan
+670|Jika mendaftar lewat web atau Android, batalkan di aplikasi YouTube.
+671|Buat channel Anda
+672|Buat channel
+673|Nama
+674|Nama sebutan
+675|Lihat channel ›
+676|Lihat channel
+677|Edit channel
+678|Kelola video
+679|Deskripsi
+680|Ceritakan channel Anda kepada penonton
+681|Foto profil
+682|Pilih foto yang jelas atau logo.
+683|Jangan pakai foto orang lain.
+684|Cerita dari kebun balkon saya.
+685|Buat Short
+686|Upload video
+687|Mulai live
+688|Buat postingan
+689|Izinkan akses
+690|Galaxy: “Izinkan” membuat YouTube bisa melihat galeri Anda.
+691|Anda bisa mengubahnya nanti di setelan HP.
+692|Akses Foto
+693|iPhone: “Izinkan Akses Penuh” menampilkan semua video.
+694|“Pilih Foto” hanya menampilkan yang Anda pilih.
+695|Tambahkan detail
+696|Berikutnya
+697|Buat judul
+698|Tambahkan deskripsi
+699|Memetik tomat di balkon saya pada bulan Juli.
+700|Publik
+701|Semua orang
+702|Tidak publik
+703|Siapa saja yang punya link
+704|Hanya Anda
+705|Pilih penonton
+706|Upload video
+707|Apakah video ini dibuat untuk anak-anak? Ini diwajibkan hukum di banyak negara.
+708|Penonton
+709|Ya, dibuat untuk anak-anak
+710|Tidak, bukan untuk anak-anak
+711|Tambahkan suara
+712|Balik
+713|Kecepatan
+714|Timer
+715|Tambah
+716|Pakai hanya musik dari daftar.
+717|Musik lain bisa diblokir karena hak cipta.
+718|Suara
+719|Teks
+720|Linimasa
+721|Filter
+722|Tomat di balkon saya
+723|Geser pegangan kiri untuk memotong awal.
+724|Geser pegangan kanan untuk memotong akhir.
+725|Upload Short
+726|Keterangan
+727|Pengembang: Google LLC
+728|Masuk dengan Akun Google yang sama dengan channel Anda.
+729|Dasbor channel
+730|Penayangan
+731|28 hari terakhir
+732|Subscriber
+733|+12 dalam 28 hari terakhir
+734|Waktu tonton (jam)
+735|Dasbor
+736|Konten
+737|Analytics
+738|Hasilkan uang
+739|@sunny_days: Tomatnya cantik sekali!
+740|@spam77: Hadiah gratis, chat saya
+741|Ditahan untuk ditinjau
+742|Dasar hak cipta
+743|Video buatan sendiri: boleh
+744|Acara TV, film, video orang lain: tidak boleh
+745|Lagu yang dibeli: tetap tidak boleh diupload
+746|Library Audio
+747|Musik dan efek suara gratis
+748|Beberapa lagu meminta Anda menyebut nama artis
+749|Contoh layar YouTube: {x}
+750|Dapatkan aplikasi YouTube resmi untuk iPhone dan iPad.
+751|Ketuk roda gigi (Setelan) di atas video.

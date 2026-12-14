@@ -1,0 +1,751 @@
+1|Chạm vào “{x}”.
+2|Bật “{x}”.
+3|Chọn “{x}”.
+4|Cách dùng YouTube
+5|Từ nghe nhạc, xem video đến tạo kênh YouTube của riêng bạn
+6|Cách dùng YouTube | Hướng dẫn YouTube miễn phí cho người mới và người cao tuổi | DigiStep365
+7|Hướng dẫn YouTube miễn phí cho người mới và người cao tuổi: cài ứng dụng, tìm và xem video, nghe nhạc, đăng ký kênh, phụ đề, Shorts và tạo kênh — từng bước có hình và giọng đọc.
+8|DigiStep365 là trang giáo dục độc lập, không liên kết, không được tài trợ hay xác nhận bởi YouTube hoặc Google. YouTube là nhãn hiệu của Google LLC.
+9|Hình là màn hình ví dụ vẽ để học, không phải ứng dụng thật. Tên và vị trí menu có thể hơi khác tùy điện thoại, quốc gia và phiên bản ứng dụng.
+10|Galaxy (Android)
+11|iPhone
+12|Chọn điện thoại của bạn
+13|Các bước giống nhau trên Galaxy và iPhone.
+14|YouTube Premium (trả phí)
+15|Dừng
+16|Thiết bị này không có giọng đọc cho ngôn ngữ này. Vui lòng đọc chữ.
+17|{n} bài
+18|{n} bước
+19|{c} chương · {n} bài
+20|Tất cả bài học
+21|Cơ bản
+22|Dùng hằng ngày
+23|An toàn và cài đặt
+24|Làm video
+25|Bắt đầu từ bài đầu tiên hoặc chọn bài bạn cần. Mỗi bước chỉ một thao tác.
+26|Từ nghe nhạc, xem video đến tạo kênh YouTube của riêng bạn
+27|Bắt đầu với YouTube
+28|Làm quen màn hình YouTube
+29|Tìm video
+30|Xem video
+31|Xem video thoải mái hơn
+32|Đăng ký kênh
+33|Thích và bình luận
+34|Chia sẻ video
+35|Nghe nhạc
+36|Dùng YouTube Shorts
+37|Lưu video để xem lại
+38|Xem YouTube trên TV
+39|Quản lý cài đặt YouTube
+40|Quyền riêng tư và nhật ký
+41|Dùng YouTube an toàn
+42|Tìm hiểu YouTube Premium
+43|Tạo kênh của riêng bạn
+44|Tải video lên
+45|Làm YouTube Shorts
+46|Quản lý kênh
+47|Cài ứng dụng YouTube
+48|Mở ứng dụng YouTube
+49|Cập nhật ứng dụng YouTube
+50|Đăng nhập YouTube
+51|Đăng xuất YouTube
+52|Màn hình chính của YouTube
+53|Tìm nút tìm kiếm
+54|Màn hình Kênh đăng ký
+55|Màn hình Shorts
+56|Trang “Bạn”
+57|Tìm bằng cách gõ chữ
+58|Tìm bằng giọng nói
+59|Dùng bộ lọc tìm kiếm
+60|Tìm một kênh
+61|Dùng nhật ký tìm kiếm
+62|Phát video
+63|Tạm dừng video
+64|Xem toàn màn hình
+65|Tua tới hoặc lùi
+66|Xem tiếp video đang xem dở
+67|Bật phụ đề
+68|Cài đặt phụ đề (ngôn ngữ và cỡ chữ)
+69|Đổi chất lượng video
+70|Đổi tốc độ phát
+71|Xoay ngang màn hình
+72|Đăng ký một kênh
+73|Hủy đăng ký kênh
+74|Xem các kênh đã đăng ký
+75|Nhận thông báo video mới
+76|Xem video mới nhất
+77|Thích video
+78|Viết bình luận
+79|Sửa bình luận
+80|Xóa bình luận
+81|Trả lời bình luận
+82|Sao chép đường liên kết video
+83|Gửi video qua ứng dụng nhắn tin
+84|Gửi video bằng tin nhắn SMS
+85|Chia sẻ sang ứng dụng khác
+86|Mở đường liên kết YouTube nhận được
+87|Tìm bài hát theo ca sĩ
+88|Tìm bài hát theo tên
+89|Nghe danh sách phát bài hát
+90|Nghe nhạc liên tục (Tự động phát)
+91|Lưu bài hát yêu thích
+92|Xem Shorts
+93|Chuyển sang Short tiếp theo
+94|Thích một Short
+95|Chia sẻ một Short
+96|Tìm Shorts
+97|Lưu vào Xem sau
+98|Xem nhật ký xem
+99|Tạo danh sách phát
+100|Thêm video vào danh sách phát
+101|Xóa video khỏi danh sách phát
+102|Liên kết điện thoại với smart TV (mã TV)
+103|Gửi video lên TV (Truyền)
+104|Điều khiển TV bằng điện thoại
+105|Ngừng truyền lên TV
+106|Khi TV không kết nối được
+107|Đổi ngôn ngữ YouTube
+108|Bật hoặc tắt thông báo
+109|Tắt tự động phát
+110|Tiết kiệm dữ liệu di động
+111|Dùng giao diện tối
+112|Xóa nhật ký xem
+113|Xóa nhật ký tìm kiếm
+114|Tạm dừng nhật ký xem
+115|Để kênh đăng ký và danh sách phát ở chế độ riêng tư
+116|Bảo vệ Tài khoản Google
+117|Nhận biết quảng cáo
+118|Tránh lừa đảo trên YouTube
+119|Báo cáo video có hại
+120|Tránh một kênh và chặn người dùng
+121|Bật Chế độ hạn chế
+122|YouTube miễn phí và Premium
+123|Màn hình đăng ký Premium
+124|Tải video xuống để xem ngoại tuyến
+125|Phát tiếp khi tắt màn hình
+126|Hủy YouTube Premium
+127|Tạo kênh YouTube
+128|Đổi tên kênh
+129|Đổi ảnh hồ sơ
+130|Viết phần mô tả kênh
+131|Đổi tên người dùng của kênh
+132|Chọn video để tải lên
+133|Viết tiêu đề
+134|Viết mô tả
+135|Chọn ai được xem
+136|Tải video lên
+137|Quay một Short
+138|Thêm nhạc vào Short
+139|Thêm chữ vào Short
+140|Cắt Short
+141|Đăng Short
+142|Dùng ứng dụng YouTube Studio
+143|Xem số lượt xem
+144|Xem số người đăng ký
+145|Quản lý bình luận
+146|Hiểu về bản quyền
+147|Nhiều điện thoại Galaxy đã có sẵn ứng dụng YouTube. Hãy tìm trên màn hình chính hoặc danh sách ứng dụng trước.
+148|Chỉ cài nếu bạn không tìm thấy ứng dụng.
+149|Chạm vào kính lúp (Tìm kiếm) ở góc trên bên phải.
+150|Gõ “YouTube” và kiểm tra nhà phát triển là “Google LLC”.
+151|Chỉ cài ứng dụng chính thức. Đừng bao giờ cài từ đường liên kết người khác gửi.
+152|Xác nhận bằng mật mã hoặc Face ID. Ứng dụng YouTube miễn phí.
+153|Tìm biểu tượng có hình tam giác trong khung.
+154|Màn hình chính YouTube mở ra. Video đề xuất kéo dài xuống dưới.
+155|Nếu chỉ thấy “Mở”, bạn đã có phiên bản mới nhất.
+156|Đợi cập nhật xong. Dùng Wi-Fi để tiết kiệm dữ liệu.
+157|Trên Galaxy, YouTube thường tự đăng nhập bằng Tài khoản Google đã có trong điện thoại.
+158|Nếu chưa đăng nhập, danh sách tài khoản sẽ hiện ra. Chạm vào tài khoản của bạn.
+159|Đây là hình luyện tập. Chỉ nhập mật khẩu trên màn hình thật của điện thoại bạn.
+160|Chạm vào “Đăng nhập”, rồi chạm vào Tài khoản Google của bạn trong danh sách.
+161|Nếu không có tài khoản của bạn, chạm “Thêm tài khoản” và đăng nhập bằng Tài khoản Google.
+162|Bạn có thể xem video mà không cần đăng nhập. Đăng ký kênh, bình luận và danh sách phát cần đăng nhập.
+163|Chạm vào tên bạn ở trên cùng.
+164|Bạn cũng có thể chạm “Chuyển đổi tài khoản” dưới tên mình.
+165|Trên Galaxy, Tài khoản Google vẫn ở trong điện thoại. Chỉ YouTube được dùng khi đã đăng xuất.
+166|“Trang chủ” là màn hình đầu tiên. Có các video chọn cho bạn.
+167|Chạm vào một chủ đề ở trên để chỉ xem video về chủ đề đó.
+168|Chạm vào hình video để bắt đầu xem.
+169|Ô tìm kiếm mở ra cùng bàn phím. Gõ thứ bạn muốn xem.
+170|Các kênh bạn đã đăng ký hiện thành vòng tròn ở trên.
+171|Video mới của các kênh đó hiện bên dưới.
+172|Shorts là video ngắn, dọc, dài tối đa khoảng 3 phút. Vuốt lên để xem video tiếp theo.
+173|“Video đã xem” lưu các video bạn xem, mới nhất ở trên.
+174|“Danh sách phát” chứa video bạn đã lưu.
+175|Chạm vào bánh răng (Cài đặt) ở góc trên bên phải.
+176|Bạn đổi cài đặt YouTube ở đây.
+177|Gõ thứ bạn muốn xem. Ví dụ: canh kim chi
+178|Bạn cũng có thể nhấn phím tìm kiếm trên bàn phím.
+179|Chạm vào video bạn muốn xem.
+180|Chạm vào micrô cạnh ô tìm kiếm.
+181|Lần đầu, ứng dụng hỏi có cho dùng micrô không. Chạm “Cho phép”.
+182|Khi thấy “Đang nghe…”, hãy nói rõ thứ bạn muốn tìm.
+183|Video khớp với lời bạn nói sẽ hiện ra.
+184|Trước tiên hãy tìm một thứ gì đó. Kết quả hiện ra.
+185|Chạm vào nút bộ lọc (hai đường kẻ) ở góc trên bên phải.
+186|Chọn “Tuần này” để chỉ xem video mới.
+187|Gõ tên kênh. Ví dụ: Bếp Của Mẹ
+188|Chạm vào hình tròn của kênh ở đầu kết quả để mở kênh.
+189|Dòng có đồng hồ là những lần tìm trước. Chạm vào để tìm lại.
+190|Muốn xóa, hãy chạm và giữ, rồi chạm “Xóa”.
+191|Chạm vào hình hoặc tiêu đề.
+192|Video phát ở phía trên. Tiêu đề và tên kênh ở bên dưới.
+193|Chạm một lần vào video đang phát. Các nút hiện ra.
+194|Chạm Tạm dừng (hai vạch) ở giữa video.
+195|Chạm Phát (hình tam giác) ở giữa video.
+196|Chạm lại để xem tiếp từ chỗ cũ.
+197|Chạm Toàn màn hình (bốn góc) ở góc dưới bên phải video.
+198|Xoay ngang điện thoại để video lấp đầy màn hình.
+199|Muốn quay lại, chạm vào video rồi chạm lại đúng nút đó ở góc dưới bên phải.
+200|Chạm hai lần vào bên phải video để tua tới 10 giây.
+201|Chạm hai lần vào bên trái để lùi 10 giây.
+202|Kéo vạch đỏ dưới video đến đoạn bạn muốn xem.
+203|Video đang xem dở nằm trong “Video đã xem”. Vạch đỏ dưới hình cho biết bạn đã xem đến đâu.
+204|Chạm vào video. Video tiếp tục từ chỗ bạn dừng.
+205|Hãy đăng nhập để xem tiếp trên các thiết bị khác.
+206|Chạm vào video một lần.
+207|Chạm CC (Phụ đề) ở phía trên video.
+208|Phụ đề hiện ở phía dưới. Chạm CC lần nữa để tắt.
+209|Chỉ có phụ đề khi người làm video thêm vào hoặc được tạo tự động. Không có nút CC là video không có phụ đề.
+210|Chạm vào video một lần, rồi chạm bánh răng (Cài đặt) ở phía trên.
+211|Phụ đề dịch tự động có thể có lỗi.
+212|Để đổi cỡ chữ, vào Bạn › Cài đặt › Phụ đề › “Cỡ chữ và kiểu phụ đề”.
+213|Bạn cũng có thể dùng cài đặt phụ đề của điện thoại (Android) hoặc Trợ năng › Phụ đề (iPhone).
+214|Chất lượng cao tốn nhiều dữ liệu hơn. Hãy xem bằng Wi-Fi.
+215|0.75x là chậm hơn. Chọn “Bình thường” để quay lại.
+216|Vuốt xuống từ cạnh trên màn hình để mở bảng cài đặt nhanh.
+217|Chạm “Tự động xoay” để bật. Nếu ghi “Dọc”, màn hình đang bị khóa xoay.
+218|Quay lại YouTube và xoay ngang điện thoại.
+219|Vuốt xuống từ góc trên bên phải để mở Trung tâm điều khiển.
+220|Nếu “Khóa hướng dọc” (ổ khóa có mũi tên tròn) màu đỏ, chạm vào để tắt.
+221|Quay lại YouTube và xoay ngang iPhone.
+222|Nếu màn hình không xoay, hãy kiểm tra cài đặt xoay của điện thoại.
+223|Mở một video của kênh bạn thích.
+224|Nút đổi thành “Đã đăng ký”. Giờ bạn dễ dàng xem video mới của kênh này.
+225|Đăng ký kênh là miễn phí. Đừng nhầm với nút trả phí “Tham gia” (hội viên).
+226|Tất cả kênh của bạn hiện ra. Chạm vào một kênh để mở.
+227|Chạm vào chuông trên nút “Đã đăng ký”.
+228|“Tất cả” báo mỗi video mới, “Dành riêng cho bạn” thỉnh thoảng, “Không” thì không bao giờ.
+229|Nếu thông báo YouTube bị tắt trong cài đặt điện thoại, sẽ không có thông báo.
+230|“Hôm nay” chỉ hiện video đăng hôm nay.
+231|Chạm vào video mới để xem.
+232|Chạm vào ngón cái hướng lên (Thích) dưới video.
+233|Ngón cái được tô đầy. Video đã thích được gom ở trang “Bạn”.
+234|Chạm lại để hủy.
+235|Gõ lời nhắn. Ví dụ: Cảm ơn bạn vì video!
+236|Chạm Gửi ở bên phải.
+237|Ai cũng đọc được bình luận. Đừng bao giờ viết số điện thoại hay địa chỉ.
+238|Chạm vào ba chấm cạnh bình luận của bạn.
+239|Sửa chữ rồi chạm Gửi.
+240|Gõ câu trả lời rồi chạm Gửi.
+241|Bạn thấy “Đã sao chép đường liên kết”. Trong ô tin nhắn, chạm và giữ rồi chạm “Dán”.
+242|Chọn người nhận.
+243|Ứng dụng nhắn tin phải được cài trên điện thoại mới hiện trong danh sách.
+244|Chọn người nhận rồi chạm Gửi.
+245|Vuốt hàng sang bên để xem thêm ứng dụng.
+246|Cửa sổ chia sẻ của điện thoại mở ra. Chọn một ứng dụng, như email hoặc ghi chú.
+247|Trong ứng dụng nhắn tin, chạm vào đường liên kết video bạn nhận được.
+248|Nếu được hỏi mở bằng ứng dụng nào, chọn YouTube. Video bắt đầu phát.
+249|Đừng mở đường liên kết từ người lạ. Nếu tin nhắn của người quen có vẻ lạ, hãy gọi hỏi trước.
+250|Gõ tên ca sĩ. Ví dụ: Mina Song
+251|Chạm vào bài hát bạn muốn nghe.
+252|Gõ tên bài hát. Thêm tên ca sĩ sẽ dễ tìm hơn.
+253|Thêm chữ “lời bài hát” để tìm video có hiện lời.
+254|Tìm tên ca sĩ kèm chữ “danh sách phát”.
+255|Danh sách phát sẽ phát nhiều bài liên tiếp.
+256|Muốn nghe lặp một bài, hãy bật “Phát lặp lại video”.
+257|Lần đầu, chạm “Danh sách phát mới” và đặt tên.
+258|Tìm lại bài đã lưu trong “Danh sách phát” ở trang “Bạn”.
+259|Shorts phát toàn màn hình. Chạm để dừng, chạm lại để phát.
+260|Vuốt lên. Short tiếp theo hiện ra.
+261|Vuốt xuống để quay lại Short vừa xem.
+262|Chạm vào ngón cái hướng lên (Thích) ở bên phải.
+263|Ngón cái chuyển màu xanh khi bạn đã thích.
+264|Bạn cũng có thể chạm hai lần vào video.
+265|Chạm vào mũi tên (Chia sẻ) ở bên phải.
+266|Gõ thứ bạn cần tìm rồi tìm kiếm.
+267|Chạm “Shorts” để chỉ xem video ngắn.
+268|Chạm vào ba chấm ở góc trên bên phải.
+269|Sau này bạn tìm nó ở “Xem sau” trong trang “Bạn”.
+270|Nó nằm cạnh “Video đã xem”.
+271|Video bạn đã xem hiện ra, mới nhất ở trên. Chạm để xem lại.
+272|Gõ tên danh sách phát. Ví dụ: Nấu ăn
+273|“Riêng tư” nghĩa là chỉ mình bạn xem được.
+274|Dấu tích nghĩa là đã lưu.
+275|Trong danh sách phát, chạm và giữ video hoặc chạm ba chấm cạnh video.
+276|Trên TV, mở YouTube, vào Cài đặt và chọn “Liên kết bằng mã TV”. Một mã số sẽ hiện ra.
+277|TV cần có ứng dụng YouTube. Tên menu hơi khác tùy hãng TV.
+278|Chạm nút Truyền (hình chữ nhật có sóng) ở phía trên video.
+279|Video phát trên TV, vẫn tiếp tục dù bạn dùng ứng dụng khác trên điện thoại.
+280|Điện thoại và TV phải dùng cùng Wi-Fi.
+281|Video trên TV tạm dừng.
+282|Dùng nút âm lượng bên cạnh điện thoại để chỉnh tiếng TV.
+283|Kiểm tra điện thoại và TV có dùng cùng Wi-Fi không.
+284|Cập nhật ứng dụng YouTube trên điện thoại và TV.
+285|Tắt TV và bộ phát Wi-Fi, đợi 1 phút rồi bật lại.
+286|Nếu vẫn không được, hãy liên kết lại bằng “Liên kết bằng mã TV”.
+287|Chọn ngôn ngữ bạn muốn.
+288|Mở ứng dụng “Cài đặt” của iPhone.
+289|Cuộn xuống, chạm “Ứng dụng”, rồi chạm “YouTube”.
+290|Chạm “Ngôn ngữ” và chọn một ngôn ngữ.
+291|Ứng dụng YouTube thường theo ngôn ngữ của điện thoại.
+292|Quá nhiều thông báo? Tắt “Video đề xuất”.
+293|Chạm “Tự động phát video tiếp theo” để tắt. Video sẽ dừng khi kết thúc.
+294|Giảm chất lượng khi dùng dữ liệu di động để tiết kiệm.
+295|“Dùng giao diện của thiết bị” theo cài đặt điện thoại.
+296|Xóa nhật ký thì không khôi phục được. Đề xuất sẽ bắt đầu lại từ đầu.
+297|Chạm và giữ lần tìm bạn muốn xóa.
+298|Muốn xóa hết, vào Bạn › Cài đặt › “Quản lý toàn bộ nhật ký”.
+299|Video xem khi đang tạm dừng sẽ không được lưu.
+300|Trong “Bảo mật”, bật “Xác minh 2 bước”. Dù ai đó biết mật khẩu, điện thoại của bạn vẫn phải xác nhận.
+301|YouTube dùng Tài khoản Google của bạn. Bảo mật được quản lý trong Tài khoản Google.
+302|Nhãn vàng “Quảng cáo” nghĩa là quảng cáo, không phải video.
+303|Một số quảng cáo hiện “Bỏ qua” sau vài giây. Có quảng cáo không bỏ qua được.
+304|Hãy suy nghĩ kỹ trước khi mua hàng hay chuyển tiền qua quảng cáo.
+305|Bình luận và video kiểu “Bạn đã trúng thưởng” hay “đầu tư chắc chắn lời” có thể là lừa đảo.
+306|Bỏ qua bình luận tự xưng là người nổi tiếng hay nhân viên YouTube và đòi bạn liên hệ.
+307|Nếu không chắc, hãy hỏi gia đình hoặc công an trước khi quyết định.
+308|Chạm “Tiếp”, rồi “Báo cáo”. Người đăng sẽ không biết ai đã báo cáo.
+309|Với người để lại bình luận xấu trên kênh bạn, hãy mở kênh của họ và chạm ba chấm.
+310|Họ sẽ không thể bình luận trên video của bạn nữa.
+311|YouTube không có nút ẩn hoàn toàn một kênh. “Không đề xuất kênh này” giúp kênh đó không xuất hiện trong đề xuất.
+312|Chế độ hạn chế ẩn video có thể dành cho người lớn. Không hoàn hảo.
+313|YouTube miễn phí: xem, tìm, đăng ký kênh, bình luận, Shorts và kênh riêng. Có quảng cáo.
+314|YouTube Premium (trả phí hằng tháng): không quảng cáo, tải xuống, và phát khi tắt màn hình (phát trong nền).
+315|Giá và quyền lợi khác nhau theo quốc gia và cách đăng ký. Luôn xem giá trên màn hình đăng ký.
+316|Đọc giá và thời gian dùng thử miễn phí. Đăng ký cần thông tin thanh toán.
+317|Sau thời gian dùng thử, bạn bị tính phí mỗi tháng. Đừng chạm nút thanh toán khi đang tập.
+318|Video đã tải xuống nằm ở “Nội dung tải xuống” trong trang “Bạn”. Xem không cần internet.
+319|Tải xuống chủ yếu là tính năng Premium. Ở một số quốc gia, người dùng miễn phí có thể tải một số video.
+320|Phát trong nền là tính năng Premium. Không có Premium, video dừng khi bạn rời ứng dụng.
+321|Ở màn hình tiếp theo, chạm “Tiếp tục hủy”.
+322|Nếu đăng ký qua App Store, hãy hủy trong Cài đặt của iPhone. Mở “Cài đặt”.
+323|Chạm tên bạn ở trên cùng, rồi chạm “Đăng ký”.
+324|Chạm “YouTube Premium”, rồi “Hủy đăng ký”.
+325|Sau khi hủy, bạn vẫn dùng Premium đến hết kỳ đã trả tiền.
+326|Kiểm tra tên kênh và tên người dùng (địa chỉ bắt đầu bằng @). Bạn có thể đổi sau.
+327|Tạo kênh là miễn phí. Bạn phải từ 13 tuổi trở lên (có thể khác theo quốc gia).
+328|Chạm “Tên” và gõ tên mới.
+329|Bạn có thể đổi tên hai lần trong 14 ngày.
+330|Chạm vào ảnh hồ sơ hình tròn.
+331|Chọn ảnh từ Thư viện (Ảnh trên iPhone), rồi chạm “Lưu”.
+332|Chạm “Mô tả” và viết về kênh của bạn. Ví dụ: Chuyện vườn rau ban công của tôi.
+333|Đừng viết số điện thoại hay địa chỉ nhà.
+334|Chạm “Tên người dùng” và đổi tên sau @. Không dùng được tên đã có người dùng.
+335|Bạn có thể đổi tên người dùng hai lần trong 14 ngày.
+336|Chạm nút + ở giữa phía dưới.
+337|Lần đầu, ứng dụng xin quyền truy cập ảnh và video. Chạm “Cho phép”.
+338|Chạm vào video bạn muốn tải lên.
+339|Khi được hỏi về Ảnh, chọn “Cho phép truy cập toàn bộ” hoặc “Chọn ảnh”.
+340|Viết tiêu đề ngắn nói video về gì. Ví dụ: Lần thu hoạch cà chua đầu tiên
+341|Viết vài dòng: quay gì, khi nào và ở đâu.
+342|Muốn chỉ cho gia đình xem, chọn “Không công khai” rồi gửi đường liên kết.
+343|Để ứng dụng mở cho đến khi tải lên xong. Tốt nhất dùng Wi-Fi.
+344|Lần đầu, hãy cho phép máy ảnh và micrô.
+345|Chạm vòng tròn đỏ ở dưới. Chạm lần nữa để dừng.
+346|Chạm dấu tích (Xong) ở góc dưới bên phải.
+347|Chạm bài hát bạn thích, rồi chạm dấu tích.
+348|Gõ chữ rồi chạm “Xong”. Kéo chữ bằng ngón tay để di chuyển.
+349|Kéo tay cầm ở hai đầu để cắt phần không cần, rồi chạm “Xong”.
+350|Viết chú thích và kiểm tra chế độ hiển thị.
+351|Tìm “YouTube Studio” trong Play Store (App Store trên iPhone) và cài đặt.
+352|Mở ứng dụng. Phần tóm tắt kênh (trang tổng quan) hiện ra.
+353|YouTube Studio là ứng dụng miễn phí của YouTube để quản lý kênh.
+354|Ở “Lượt xem”, xem video của bạn được xem bao nhiêu lần trong 28 ngày qua.
+355|Trên trang tổng quan, “Người đăng ký” cho biết tổng số và số người mới tham gia.
+356|Trả lời bằng “Phản hồi”, hoặc chạm ba chấm để xóa bình luận hay chặn người dùng.
+357|Chỉ tải lên video, nhạc và ảnh do chính bạn làm.
+358|Muốn có nhạc, hãy dùng bản nhạc miễn phí trong Thư viện âm thanh của YouTube Studio.
+359|Nếu bị khiếu nại hay cảnh cáo bản quyền, kiểm tra trong Studio ở mục “Nội dung”.
+360|Máy ảnh
+361|Thư viện
+362|Cài đặt
+363|Tin nhắn
+364|Điện thoại
+365|Màn hình ví dụ để học
+366|Có quảng cáo
+367|Cài đặt
+368|Tải ứng dụng YouTube chính thức cho điện thoại và máy tính bảng Android.
+369|Mở
+370|Ảnh
+371|Ảnh & Video
+372|Nhận
+373|Tất cả
+374|Âm nhạc
+375|Tin tức
+376|Nấu ăn
+377|Trực tiếp
+378|Canh kim chi dễ nấu tại nhà
+379|Bếp Của Mẹ · 25 N lượt xem · 3 ngày trước
+380|Đi bộ buổi sáng trong công viên
+381|Dạo Bước Thiên Nhiên · 8 N lượt xem · 1 tuần trước
+382|Trang chủ
+383|Shorts
+384|Kênh đăng ký
+385|Bạn
+386|Cập nhật
+387|Đang cài đặt…
+388|Tài khoản Google của bạn
+389|YouTube dùng Tài khoản Google trên điện thoại của bạn.
+390|Bạn không cần mật khẩu mới cho YouTube.
+391|Tạo kênh
+392|Video đã xem
+393|Xem tất cả
+394|Danh sách phát
+395|Xem sau
+396|Video đã thích
+397|Video của bạn
+398|Nội dung tải xuống
+399|Chọn tài khoản
+400|Thêm tài khoản
+401|Chỉ là hình luyện tập. Hãy đăng nhập trên điện thoại của bạn, không bao giờ trên trang người khác gửi.
+402|Tài khoản
+403|Quản lý tài khoản trên thiết bị này
+404|Dùng YouTube khi đã đăng xuất
+405|Đăng xuất
+406|Tìm kiếm trên YouTube
+407|cách nấu canh kim chi
+408|giãn cơ buổi sáng
+409|canh kim chi
+410|canh kim chi dễ làm
+411|Bếp Của Mẹ
+412|Dạo Bước Thiên Nhiên
+413|Nhật Ký Vườn
+414|Mẹo Sức Khỏe
+415|Hôm nay
+416|Video
+417|Không thích
+418|Chia sẻ
+419|Phối lại
+420|Đăng ký
+421|Trồng cà chua trên ban công
+422|Đang nghe…
+423|đi bộ buổi sáng
+424|Bộ lọc tìm kiếm
+425|Sắp xếp theo
+426|Mức độ liên quan
+427|Loại
+428|Ngày tải lên
+429|Mọi lúc
+430|Thời lượng
+431|Bất kỳ
+432|Bếp Của Mẹ kim chi
+433|25 N lượt xem · 3 ngày trước
+434|182 N người đăng ký
+435|Tải xuống
+436|Lưu
+437|Bình luận 128
+438|Công thức này dễ quá. Cảm ơn bạn!
+439|« 10 giây
+440|Trước tiên, rửa sạch kim chi.
+441|Chất lượng
+442|Tự động (480p)
+443|Tốc độ phát
+444|Bình thường
+445|Phụ đề
+446|Tắt
+447|Cài đặt khác
+448|Tắt phụ đề
+449|Tiếng Anh (tạo tự động)
+450|Tiếng Hàn (dịch tự động)
+451|Cỡ chữ và kiểu phụ đề
+452|Cỡ chữ
+453|Kiểu phụ đề
+454|Chữ trắng nền đen
+455|Chất lượng cho video hiện tại
+456|Tự động (nên dùng)
+457|Chất lượng hình ảnh cao hơn
+458|Tiết kiệm dữ liệu
+459|Nâng cao
+460|Bảng cài đặt nhanh Galaxy
+461|Dùng một ngón tay vuốt từ trên xuống.
+462|Tìm “Tự động xoay” hoặc “Dọc”.
+463|Tự động xoay
+464|Bật: màn hình xoay theo điện thoại.
+465|Dọc: màn hình luôn đứng.
+466|Trung tâm điều khiển iPhone
+467|Vuốt xuống từ góc trên bên phải.
+468|Tìm ổ khóa có mũi tên tròn.
+469|Khóa hướng dọc
+470|Đỏ: màn hình luôn đứng.
+471|Xám: màn hình xoay theo iPhone.
+472|Đã đăng ký
+473|Dành riêng cho bạn
+474|Không
+475|Hủy đăng ký
+476|Hủy đăng ký Bếp Của Mẹ?
+477|Bạn sẽ không còn thấy kênh này trong Kênh đăng ký.
+478|Hủy
+479|Tất cả kênh đăng ký
+480|Bình luận
+481|Phản hồi
+482|Hôm nay tôi làm thử, cả nhà rất thích.
+483|Thêm bình luận…
+484|Thêm bình luận
+485|Cảm ơn bạn vì video!
+486|Cảm ơn bạn!
+487|Chỉnh sửa
+488|Xóa
+489|Xóa bình luận?
+490|Xóa vĩnh viễn bình luận của bạn?
+491|Tôi cũng vậy! Ngon lắm.
+492|KakaoTalk
+493|Email
+494|Thêm
+495|Sao chép đường liên kết
+496|Đã sao chép đường liên kết
+497|Chia sẻ với
+498|Gia đình
+499|Xem công thức này nè!
+500|Đường liên kết video đã có sẵn trong tin nhắn.
+501|Chọn một người rồi chạm Gửi.
+502|Cửa sổ chia sẻ
+503|Galaxy và iPhone mỗi máy có cửa sổ riêng.
+504|Chọn ứng dụng bạn muốn dùng.
+505|Tin nhắn
+506|Mina Song mưa xuân
+507|Mina Song danh sách phát
+508|Mưa Xuân (Audio chính thức)
+509|Mina Song · 1,2 Tr lượt xem · 2 năm trước
+510|Mina Song – Danh sách phát bài hát hay nhất
+511|Mina Song · Danh sách phát · 20 video
+512|mưa xuân Mina Song
+513|mưa xuân lời bài hát
+514|Tự động phát
+515|Tự động phát video tiếp theo
+516|Phát lặp lại video
+517|Lưu video vào…
+518|Bài hát yêu thích
+519|Danh sách phát mới
+520|vườn ban công
+521|vườn ban công cà chua
+522|Chưa xem
+523|Thêm vào danh sách chờ
+524|Lưu vào Xem sau
+525|Lưu vào danh sách phát
+526|Tải video xuống
+527|Không quan tâm
+528|Không đề xuất kênh này
+529|Báo cáo
+530|Bếp Của Mẹ · 12:05
+531|Dạo Bước Thiên Nhiên · 6:40
+532|Tạo
+533|Tiêu đề
+534|Chế độ hiển thị
+535|Riêng tư
+536|Canh đậu hũ non cho người mới
+537|Bếp Của Mẹ · 9:30
+538|Xóa khỏi Nấu ăn
+539|Trên TV
+540|Mở ứng dụng YouTube trên TV.
+541|Cài đặt › Liên kết bằng mã TV
+542|Ghi lại mã số màu xanh.
+543|Chung
+544|Xem trên TV
+545|Thông báo
+546|Tiết kiệm dữ liệu
+547|Nhập mã TV
+548|TV đã liên kết
+549|Chọn thiết bị
+550|TV phòng khách
+551|Liên kết bằng mã TV
+552|Đang phát trên TV phòng khách
+553|Điện thoại hoạt động như điều khiển từ xa.
+554|Bạn có thể khóa điện thoại.
+555|Âm lượng
+556|Nhấn nút âm lượng của điện thoại.
+557|Âm thanh TV thay đổi.
+558|Ngắt kết nối
+559|Kiểm tra 1: Wi-Fi
+560|Điện thoại và TV dùng cùng mạng Wi-Fi.
+561|Chỉ dùng dữ liệu di động thì không truyền được.
+562|Kiểm tra 2: Cập nhật
+563|Cập nhật YouTube trên điện thoại.
+564|Cập nhật YouTube trên TV.
+565|Kiểm tra 3: Khởi động lại
+566|Tắt TV và bộ phát Wi-Fi.
+567|Đợi 1 phút.
+568|Bật lại và thử lần nữa.
+569|Lựa chọn ưu tiên chất lượng video
+570|Quản lý toàn bộ nhật ký
+571|Quyền riêng tư
+572|Giao diện
+573|Dùng giao diện của thiết bị
+574|Ngôn ngữ ứng dụng
+575|Ngôn ngữ thiết bị
+576|Chế độ hạn chế
+577|Ẩn video có thể dành cho người lớn
+578|Nhắc tôi nghỉ giải lao
+579|Cài đặt iPhone
+580|Cài đặt › Ứng dụng › YouTube
+581|iOS cũ: Cài đặt › YouTube
+582|YouTube › Ngôn ngữ
+583|Chọn ngôn ngữ chỉ cho ứng dụng này.
+584|Các ứng dụng khác vẫn dùng ngôn ngữ của iPhone.
+585|Thông báo tóm tắt theo lịch
+586|Nhận tất cả thông báo một lần mỗi ngày
+587|Hoạt động của các kênh bạn đăng ký
+588|Video đề xuất
+589|Hoạt động trên bình luận của tôi
+590|Tự động phát video tiếp theo
+591|Điện thoại/máy tính bảng
+592|Chế độ tiết kiệm dữ liệu
+593|Dùng ít dữ liệu di động hơn
+594|Giảm chất lượng video
+595|Chỉ tải xuống qua Wi-Fi
+596|Giao diện tối
+597|Giao diện sáng
+598|Xóa toàn bộ nhật ký xem
+599|Tạm dừng nhật ký xem
+600|Xóa khỏi nhật ký tìm kiếm?
+601|Xóa
+602|Giữ riêng tư tất cả kênh tôi đăng ký
+603|Giữ riêng tư tất cả danh sách phát đã lưu
+604|Tài khoản Google
+605|Chuyển đổi tài khoản
+606|Tài khoản Google › Bảo mật
+607|Bật Xác minh 2 bước.
+608|Đừng bao giờ nói mã xác minh cho ai.
+609|Dùng mật khẩu không dùng ở nơi khác.
+610|Quảng cáo · 0:05
+611|Bỏ qua
+612|Quảng cáo
+613|Quảng cáo giúp YouTube miễn phí.
+614|“Được tài trợ” và “Quảng cáo” là nội dung trả tiền.
+615|Tự kiểm tra cửa hàng trước khi mua.
+616|Dấu hiệu cảnh báo
+617|Giải thưởng từ cuộc thi bạn chưa tham gia
+618|Lời chắc chắn hay “nhân đôi tiền”
+619|Đòi bạn nhắn tin qua ứng dụng khác
+620|Đừng bao giờ chia sẻ
+621|Mật khẩu hay mã xác minh
+622|Số tài khoản ngân hàng hay số thẻ
+623|Chuyển tiền cho người lạ
+624|Khi nghi ngờ
+625|Dừng lại, đừng trả lời.
+626|Hỏi người bạn tin tưởng.
+627|Báo cáo bình luận hoặc video.
+628|Báo cáo video
+629|Nội dung tình dục
+630|Nội dung bạo lực hoặc gây phản cảm
+631|Nội dung kích động thù địch hoặc lăng mạ
+632|Hành vi nguy hiểm hoặc có hại
+633|Nội dung rác hoặc gây hiểu lầm
+634|Đã gửi báo cáo
+635|YouTube xem xét video.
+636|Tên bạn không hiện cho người đăng.
+637|Quà miễn phí cho bạn
+638|Lần thu hoạch cà chua đầu tiên
+639|Chia sẻ kênh
+640|Chặn người dùng
+641|Báo cáo người dùng
+642|YouTube miễn phí
+643|Xem và tìm video
+644|Đăng ký, thích và bình luận
+645|Làm Shorts và video
+646|Có quảng cáo
+647|YouTube Premium (trả phí)
+648|Không có quảng cáo
+649|Tải video để xem ngoại tuyến
+650|Phát trong nền
+651|Có YouTube Music Premium
+652|Dùng YouTube Premium
+653|Trước khi đăng ký
+654|Xem giá hằng tháng.
+655|Ghi lại ngày hết dùng thử miễn phí.
+656|Gói gia đình và sinh viên có thể rẻ hơn.
+657|Chất lượng tải xuống
+658|Cao (720p)
+659|Tiêu chuẩn (480p)
+660|Thấp (144p)
+661|Phát trong nền và tải xuống
+662|Luôn bật
+663|Tai nghe hoặc loa ngoài
+664|Giao dịch mua và gói thành viên
+665|YouTube Premium
+666|Ngày thanh toán tiếp theo: 1 thg 12
+667|Hủy kích hoạt
+668|Cài đặt › tên bạn › Đăng ký
+669|YouTube Premium › Hủy đăng ký
+670|Nếu đăng ký trên web hoặc Android, hãy hủy trong ứng dụng YouTube.
+671|Tạo kênh của bạn
+672|Tạo kênh
+673|Tên
+674|Tên người dùng
+675|Xem kênh ›
+676|Xem kênh
+677|Chỉnh sửa kênh
+678|Quản lý video
+679|Mô tả
+680|Giới thiệu kênh với người xem
+681|Ảnh hồ sơ
+682|Chọn ảnh rõ nét hoặc logo.
+683|Đừng dùng ảnh của người khác.
+684|Chuyện vườn rau ban công của tôi.
+685|Tạo Short
+686|Tải video lên
+687|Phát trực tiếp
+688|Tạo bài đăng
+689|Cho phép truy cập
+690|Galaxy: “Cho phép” để YouTube xem thư viện ảnh.
+691|Bạn có thể đổi sau trong cài đặt điện thoại.
+692|Truy cập Ảnh
+693|iPhone: “Cho phép truy cập toàn bộ” hiện mọi video.
+694|“Chọn ảnh” chỉ hiện những video bạn chọn.
+695|Thêm chi tiết
+696|Tiếp
+697|Tạo tiêu đề
+698|Thêm mô tả
+699|Hái cà chua trên ban công vào tháng Bảy.
+700|Công khai
+701|Mọi người
+702|Không công khai
+703|Bất kỳ ai có đường liên kết
+704|Chỉ mình bạn
+705|Chọn người xem
+706|Tải video lên
+707|Video này có dành cho trẻ em không? Nhiều nước bắt buộc theo luật.
+708|Người xem
+709|Có, nội dung dành cho trẻ em
+710|Không, nội dung không dành cho trẻ em
+711|Thêm âm thanh
+712|Lật
+713|Tốc độ
+714|Hẹn giờ
+715|Thêm
+716|Chỉ dùng nhạc trong danh sách.
+717|Nhạc khác có thể bị chặn vì bản quyền.
+718|Âm thanh
+719|Văn bản
+720|Dòng thời gian
+721|Bộ lọc
+722|Cà chua ban công nhà tôi
+723|Kéo tay cầm bên trái để cắt phần đầu.
+724|Kéo tay cầm bên phải để cắt phần cuối.
+725|Tải Short lên
+726|Chú thích
+727|Nhà phát triển: Google LLC
+728|Đăng nhập bằng cùng Tài khoản Google với kênh.
+729|Trang tổng quan của kênh
+730|Lượt xem
+731|28 ngày qua
+732|Người đăng ký
+733|+12 trong 28 ngày qua
+734|Thời gian xem (giờ)
+735|Tổng quan
+736|Nội dung
+737|Số liệu phân tích
+738|Kiếm tiền
+739|@sunny_days: Cà chua đẹp quá!
+740|@spam77: Quà miễn phí, nhắn tôi nhé
+741|Đang chờ xem xét
+742|Bản quyền cơ bản
+743|Video tự quay: được
+744|Chương trình TV, phim, video người khác: không được
+745|Bài hát đã mua: vẫn không được tải lên
+746|Thư viện âm thanh
+747|Nhạc và hiệu ứng âm thanh miễn phí
+748|Một số bản nhạc yêu cầu ghi tên nghệ sĩ
+749|Màn hình YouTube ví dụ: {x}
+750|Tải ứng dụng YouTube chính thức cho iPhone và iPad.
+751|Chạm vào bánh răng (Cài đặt) ở phía trên video.

@@ -1,0 +1,751 @@
+1|“{x}” seçeneğine dokunun.
+2|“{x}” seçeneğini açın.
+3|“{x}” seçeneğini seçin.
+4|YouTube Nasıl Kullanılır
+5|Müzik ve videolardan kendi YouTube kanalınıza kadar
+6|YouTube Nasıl Kullanılır | Yeni Başlayanlar ve Yaşlılar için Ücretsiz YouTube Rehberi | DigiStep365
+7|Yeni başlayanlar ve yaşlılar için ücretsiz YouTube rehberi: uygulamayı yükleme, video arama ve izleme, müzik dinleme, abone olma, altyazı, Shorts ve kanal açma — resimli ve sesli, adım adım.
+8|DigiStep365 bağımsız bir eğitim sitesidir; YouTube veya Google ile bağlantılı değildir, onlar tarafından desteklenmez ya da onaylanmaz. YouTube, Google LLC’nin ticari markasıdır.
+9|Resimler öğrenmek için çizilmiş örnek ekranlardır, gerçek uygulama değildir. Menü adları ve yerleri telefona, ülkeye ve uygulama sürümüne göre biraz farklı olabilir.
+10|Galaxy (Android)
+11|iPhone
+12|Telefonunuzu seçin
+13|Adımlar Galaxy ve iPhone’da aynıdır.
+14|YouTube Premium (ücretli)
+15|Durdur
+16|Bu cihazda bu dil için ses yok. Lütfen metni okuyun.
+17|{n} ders
+18|{n} adım
+19|{c} bölüm · {n} ders
+20|Tüm dersler
+21|Temel bilgiler
+22|Günlük kullanım
+23|Güvenlik ve ayarlar
+24|Video oluşturma
+25|İlk dersten başlayın ya da ihtiyacınız olanı seçin. Her adımda tek bir işlem var.
+26|Müzik ve videolardan kendi YouTube kanalınıza kadar
+27|YouTube’a başlarken
+28|YouTube ekranını tanıma
+29|Video arama
+30|Video izleme
+31|Videoları daha rahat izleme
+32|Kanallara abone olma
+33|Beğeniler ve yorumlar
+34|Video paylaşma
+35|Müzik dinleme
+36|YouTube Shorts kullanma
+37|Videoları tekrar izlemek için kaydetme
+38|YouTube’u televizyonda izleme
+39|YouTube ayarlarını yönetme
+40|Gizlilik ve geçmiş
+41|YouTube’u güvenle kullanma
+42|YouTube Premium hakkında
+43|Kendi kanalınızı açma
+44|Video yükleme
+45|YouTube Shorts yapma
+46|Kanalınızı yönetme
+47|YouTube uygulamasını yükleyin
+48|YouTube uygulamasını açın
+49|YouTube uygulamasını güncelleyin
+50|YouTube’da oturum açın
+51|YouTube’da oturumu kapatın
+52|YouTube ana ekranı
+53|Arama düğmesini bulun
+54|Abonelikler ekranı
+55|Shorts ekranı
+56|“Siz” sayfası
+57|Yazarak arayın
+58|Sesinizle arayın
+59|Arama filtrelerini kullanın
+60|Bir kanal arayın
+61|Arama geçmişini kullanın
+62|Video oynatın
+63|Videoyu duraklatın
+64|Tam ekran izleyin
+65|İleri veya geri sarın
+66|Yarım kalan videoya devam edin
+67|Altyazıyı açın
+68|Altyazı ayarları (dil ve boyut)
+69|Video kalitesini değiştirin
+70|Oynatma hızını değiştirin
+71|Ekranı yan çevirin
+72|Bir kanala abone olun
+73|Kanal aboneliğinden çıkın
+74|Aboneliklerinizi görün
+75|Yeni videolardan haberdar olun
+76|En yeni videoları izleyin
+77|Videoyu beğenin
+78|Yorum yazın
+79|Yorumunuzu düzenleyin
+80|Yorumunuzu silin
+81|Yoruma yanıt verin
+82|Video bağlantısını kopyalayın
+83|Mesajlaşma uygulamasıyla video gönderin
+84|SMS ile video gönderin
+85|Başka uygulamalarda paylaşın
+86|Gelen YouTube bağlantısını açın
+87|Şarkıcıya göre şarkı bulun
+88|Ada göre şarkı bulun
+89|Şarkı oynatma listesi dinleyin
+90|Şarkıları kesintisiz dinleyin (Otomatik oynatma)
+91|Sevdiğiniz şarkıyı kaydedin
+92|Shorts izleyin
+93|Sonraki Short’a geçin
+94|Short’u beğenin
+95|Short paylaşın
+96|Shorts arayın
+97|Daha sonra izle’ye kaydedin
+98|İzleme geçmişini görün
+99|Oynatma listesi oluşturun
+100|Oynatma listesine video ekleyin
+101|Oynatma listesinden video çıkarın
+102|Telefonu akıllı TV’ye bağlayın (TV kodu)
+103|Videoyu TV’ye gönderin (Yayınla)
+104|TV’yi telefonla kontrol edin
+105|TV’ye yayını durdurun
+106|TV bağlanmadığında
+107|YouTube dilini değiştirin
+108|Bildirimleri açın veya kapatın
+109|Otomatik oynatmayı kapatın
+110|Mobil veriden tasarruf edin
+111|Koyu temayı kullanın
+112|İzleme geçmişini temizleyin
+113|Arama geçmişini temizleyin
+114|İzleme geçmişini duraklatın
+115|Abonelikleri ve listeleri gizli tutun
+116|Google Hesabınızı koruyun
+117|Reklamları tanıyın
+118|YouTube’da dolandırıcılıktan korunun
+119|Zararlı bir videoyu bildirin
+120|Bir kanaldan kaçının ve kullanıcı engelleyin
+121|Kısıtlı Modu açın
+122|Ücretsiz YouTube ve Premium
+123|Premium kayıt ekranı
+124|Videoları çevrimdışı izlemek için indirin
+125|Ekran kapalıyken çalmaya devam edin
+126|YouTube Premium’u iptal edin
+127|YouTube kanalı açın
+128|Kanal adını değiştirin
+129|Profil resmini değiştirin
+130|Kanal açıklaması yazın
+131|Kanal herkese açık adını değiştirin
+132|Yüklenecek videoyu seçin
+133|Başlık yazın
+134|Açıklama yazın
+135|Kimlerin görebileceğini seçin
+136|Videoyu yükleyin
+137|Short kaydedin
+138|Short’a müzik ekleyin
+139|Short’a metin ekleyin
+140|Short’u kırpın
+141|Short’unuzu yayınlayın
+142|YouTube Studio uygulamasını kullanın
+143|Görüntüleme sayınıza bakın
+144|Abonelerinize bakın
+145|Yorumları yönetin
+146|Telif hakkını anlayın
+147|Birçok Galaxy telefonda YouTube uygulaması zaten vardır. Önce ana ekranda veya uygulama listesinde arayın.
+148|Uygulamayı bulamazsanız yükleyin.
+149|Sağ üstteki büyütece (Ara) dokunun.
+150|“YouTube” yazın ve geliştiricinin “Google LLC” olduğunu kontrol edin.
+151|Yalnızca resmi uygulamayı yükleyin. Birinin gönderdiği bağlantıdan asla yüklemeyin.
+152|Şifreniz veya Face ID ile onaylayın. YouTube uygulaması ücretsizdir.
+153|Kutu içinde üçgen olan simgeyi arayın.
+154|YouTube ana ekranı açılır. Önerilen videolar aşağı doğru devam eder.
+155|Yalnızca “Aç” görüyorsanız en yeni sürüm zaten sizde.
+156|Güncelleme bitene kadar bekleyin. Veri tasarrufu için Wi-Fi kullanın.
+157|Galaxy’de YouTube çoğu zaman telefondaki Google Hesabı ile kendiliğinden oturum açar.
+158|Oturum açık değilse hesap listesi görünür. Hesabınıza dokunun.
+159|Bu bir alıştırma resmidir. Şifrenizi yalnızca kendi telefonunuzun gerçek ekranına yazın.
+160|“Oturum aç”a, sonra listedeki Google Hesabınıza dokunun.
+161|Hesabınız yoksa “Hesap ekle”ye dokunup Google Hesabınızla oturum açın.
+162|Oturum açmadan video izleyebilirsiniz. Abone olmak, yorum ve listeler için oturum açmak gerekir.
+163|Üstteki adınıza dokunun.
+164|Adınızın altındaki “Hesap değiştir”e de dokunabilirsiniz.
+165|Galaxy’de Google Hesabı telefonda kalır. Yalnızca YouTube oturum kapalı kullanılır.
+166|“Ana sayfa” ilk ekrandır. Sizin için seçilen videoları gösterir.
+167|Yalnızca o konudaki videoları görmek için üstte bir konuya dokunun.
+168|İzlemeye başlamak için video resmine dokunun.
+169|Arama kutusu klavyeyle açılır. İzlemek istediğinizi yazın.
+170|Abone olduğunuz kanallar üstte yuvarlak olarak görünür.
+171|O kanalların yeni videoları altta görünür.
+172|Shorts, en fazla yaklaşık 3 dakikalık kısa dikey videolardır. Sonraki için yukarı kaydırın.
+173|“Geçmiş” izlediğiniz videoları en yeniden başlayarak saklar.
+174|“Oynatma listeleri” kaydettiğiniz videoları içerir.
+175|Sağ üstteki dişliye (Ayarlar) dokunun.
+176|YouTube ayarlarını burada değiştirirsiniz.
+177|İzlemek istediğinizi yazın. Örnek: kimchi çorbası
+178|Klavyedeki arama tuşuna da basabilirsiniz.
+179|İzlemek istediğiniz videoya dokunun.
+180|Arama kutusunun yanındaki mikrofona dokunun.
+181|İlk seferde mikrofon izni istenir. “İzin ver”e dokunun.
+182|“Dinleniyor…” yazısını görünce aradığınızı açıkça söyleyin.
+183|Söylediğinize uyan videolar görünür.
+184|Önce bir şey arayın. Sonuçlar görünür.
+185|Sağ üstteki filtre düğmesine (iki çizgi) dokunun.
+186|Yalnızca yeni videoları görmek için “Bu hafta”yı seçin.
+187|Kanal adını yazın. Örnek: Annemin Mutfağı
+188|Kanalı açmak için sonuçların üstündeki yuvarlak kanal resmine dokunun.
+189|Saatli satırlar önceki aramalardır. Tekrar aramak için dokunun.
+190|Birini kaldırmak için basılı tutun, sonra “Kaldır”a dokunun.
+191|Resme veya başlığa dokunun.
+192|Video üstte oynar. Başlık ve kanal altındadır.
+193|Oynayan videoya bir kez dokunun. Düğmeler görünür.
+194|Videonun ortasındaki Duraklat’a (iki çubuk) dokunun.
+195|Videonun ortasındaki Oynat’a (üçgen) dokunun.
+196|Aynı yerden devam etmek için tekrar dokunun.
+197|Videonun sağ altındaki Tam ekran’a (dört köşe) dokunun.
+198|Ekranı doldurmak için telefonu yan çevirin.
+199|Geri dönmek için videoya, sonra sağ alttaki aynı düğmeye tekrar dokunun.
+200|10 saniye ileri gitmek için videonun sağ tarafına iki kez dokunun.
+201|10 saniye geri gitmek için sol tarafa iki kez dokunun.
+202|Videonun altındaki kırmızı çizgiyi izlemek istediğiniz yere sürükleyin.
+203|Başladığınız videolar “Geçmiş”tedir. Resmin altındaki kırmızı çizgi ne kadar izlediğinizi gösterir.
+204|Videoya dokunun. Kaldığınız yerden devam eder.
+205|Diğer cihazlarınızda da devam etmek için oturum açın.
+206|Videoya bir kez dokunun.
+207|Videonun üstündeki CC’ye (Altyazılar) dokunun.
+208|Altyazılar altta görünür. Kapatmak için CC’ye tekrar dokunun.
+209|Altyazı yalnızca içerik üretici eklediyse ya da otomatik oluşturulduysa vardır. CC düğmesi yoksa video altyazısızdır.
+210|Videoya bir kez, sonra üstteki dişliye (Ayarlar) dokunun.
+211|Otomatik çevrilen altyazılarda hatalar olabilir.
+212|Metin boyutu için Siz › Ayarlar › Altyazılar › “Altyazı boyutu ve stili”ne gidin.
+213|Telefonun altyazı ayarlarını (Android) veya Erişilebilirlik › Altyazılar’ı (iPhone) da kullanabilirsiniz.
+214|Yüksek kalite daha çok veri kullanır. Wi-Fi’da izleyin.
+215|0.75x daha yavaştır. Geri dönmek için “Normal”i seçin.
+216|Hızlı paneli açmak için ekranın üstünden aşağı kaydırın.
+217|Açmak için “Otomatik döndür”e dokunun. “Dikey” yazıyorsa döndürme kilitlidir.
+218|YouTube’a dönün ve telefonu yan çevirin.
+219|Denetim Merkezi’ni açmak için sağ üst köşeden aşağı kaydırın.
+220|“Dikey Yön Kilidi” (yuvarlak oklu kilit) kırmızıysa kapatmak için dokunun.
+221|YouTube’a dönün ve iPhone’u yan çevirin.
+222|Ekran dönmüyorsa telefonun döndürme ayarını kontrol edin.
+223|Sevdiğiniz bir kanalın videosunu açın.
+224|Düğme “Abone olundu” olur. Artık bu kanalın yeni videolarını kolayca görürsünüz.
+225|Abone olmak ücretsizdir. Ücretli “Katıl” (kanal üyeliği) düğmesiyle karıştırmayın.
+226|Tüm kanallarınız listelenir. Açmak için birine dokunun.
+227|“Abone olundu” düğmesindeki zile dokunun.
+228|“Tümü” her yeni videoda, “Kişiselleştirilmiş” bazen bildirir, “Hiçbiri” hiç bildirmez.
+229|Telefon ayarlarında YouTube bildirimleri kapalıysa uyarı gelmez.
+230|“Bugün” yalnızca bugün yayınlanan videoları gösterir.
+231|İzlemek için yeni bir videoya dokunun.
+232|Videonun altındaki yukarı başparmağa (Beğen) dokunun.
+233|Başparmak dolar. Beğendiğiniz videolar “Siz” sayfanızda toplanır.
+234|Geri almak için tekrar dokunun.
+235|Mesajınızı yazın. Örnek: Video için teşekkürler!
+236|Sağdaki Gönder’e dokunun.
+237|Yorumları herkes okuyabilir. Telefon numaranızı veya adresinizi asla yazmayın.
+238|Yorumunuzun yanındaki üç noktaya dokunun.
+239|Yazıyı düzeltin, sonra Gönder’e dokunun.
+240|Yanıtınızı yazın, sonra Gönder’e dokunun.
+241|“Bağlantı kopyalandı” görürsünüz. Bir mesaj kutusunda basılı tutup “Yapıştır”a dokunun.
+242|Kime göndereceğinizi seçin.
+243|Listede görünmesi için mesajlaşma uygulaması telefonda yüklü olmalıdır.
+244|Kime göndereceğinizi seçin, sonra Gönder’e dokunun.
+245|Daha fazla uygulama için satırı yana kaydırın.
+246|Telefonun paylaşım penceresi açılır. E-posta veya notlar gibi bir uygulama seçin.
+247|Mesajlaşma uygulamanızda gelen video bağlantısına dokunun.
+248|Hangi uygulamayla açılacağı sorulursa YouTube’u seçin. Video başlar.
+249|Tanımadığınız kişilerden gelen bağlantıları açmayın. Tanıdığınızdan gelen mesaj tuhafsa önce arayın.
+250|Şarkıcının adını yazın. Örnek: Mina Song
+251|Dinlemek istediğiniz şarkıya dokunun.
+252|Şarkı adını yazın. Şarkıcının adını eklemek yardımcı olur.
+253|Sözlerin göründüğü videolar için “şarkı sözleri” ekleyin.
+254|Şarkıcının adıyla birlikte “oynatma listesi” arayın.
+255|Oynatma listesi birçok şarkıyı art arda çalar.
+256|Bir şarkıyı tekrarlamak için “Videoyu döngüye al”ı açın.
+257|İlk seferde “Yeni oynatma listesi”ne dokunun ve ad verin.
+258|Kaydedilen şarkıları “Siz” sayfanızdaki “Oynatma listeleri”nde bulun.
+259|Shorts tam ekran oynar. Duraklatmak için dokunun, oynatmak için tekrar dokunun.
+260|Yukarı kaydırın. Sonraki Short görünür.
+261|Az önce izlediğinize dönmek için aşağı kaydırın.
+262|Sağdaki yukarı başparmağa (Beğen) dokunun.
+263|Beğendiğinizde başparmak maviye döner.
+264|Videoya iki kez de dokunabilirsiniz.
+265|Sağdaki oka (Paylaş) dokunun.
+266|Aradığınızı yazın ve arayın.
+267|Yalnızca kısa videoları görmek için “Shorts”a dokunun.
+268|Sağ üstteki üç noktaya dokunun.
+269|Sonra “Siz” sayfanızdaki “Daha sonra izle”de bulabilirsiniz.
+270|“Geçmiş”in yanındadır.
+271|İzlediğiniz videolar en yeniden başlayarak listelenir. Tekrar izlemek için dokunun.
+272|Oynatma listesine ad yazın. Örnek: Yemek
+273|“Gizli” yalnızca sizin görebileceğiniz anlamına gelir.
+274|Onay işareti kaydedildiği anlamına gelir.
+275|Oynatma listesinde videoya basılı tutun veya yanındaki üç noktaya dokunun.
+276|TV’de YouTube’u açın, Ayarlar’a gidin ve “TV koduyla bağla”yı seçin. Bir sayı kodu görünür.
+277|TV’de YouTube uygulaması olmalıdır. Menü adları markaya göre biraz değişir.
+278|Videonun üstündeki Yayınla düğmesine (dalgalı dikdörtgen) dokunun.
+279|Video TV’de oynar; telefonda başka uygulama kullansanız da devam eder.
+280|Telefon ve TV aynı Wi-Fi’da olmalıdır.
+281|TV’deki video duraklar.
+282|TV sesini değiştirmek için telefonun yanındaki ses düğmelerini kullanın.
+283|Telefon ve TV’nin aynı Wi-Fi’ı kullandığını kontrol edin.
+284|Telefondaki ve TV’deki YouTube uygulamasını güncelleyin.
+285|TV’yi ve Wi-Fi modemini kapatın, 1 dakika bekleyin, sonra açın.
+286|Hâlâ olmazsa “TV koduyla bağla” ile tekrar bağlayın.
+287|İstediğiniz dili seçin.
+288|iPhone’un “Ayarlar” uygulamasını açın.
+289|Aşağı kaydırın, “Uygulamalar”a, sonra “YouTube”a dokunun.
+290|“Dil”e dokunun ve bir dil seçin.
+291|YouTube uygulaması genellikle telefonun dilini izler.
+292|Çok mu bildirim var? “Önerilen videolar”ı kapatın.
+293|Kapatmak için “Sonraki videoyu otomatik oynat”a dokunun. Videolar bitince durur.
+294|Veri tasarrufu için mobil veride kaliteyi düşürür.
+295|“Cihaz temasını kullan” telefon ayarını izler.
+296|Geçmişi temizlemek geri alınamaz. Öneriler baştan başlar.
+297|Kaldırmak istediğiniz aramaya basılı tutun.
+298|Hepsini temizlemek için Siz › Ayarlar › “Tüm geçmişi yönet”e gidin.
+299|Duraklatılmışken izlenen videolar kaydedilmez.
+300|“Güvenlik”te “2 Adımlı Doğrulama”yı açın. Biri şifrenizi öğrense bile telefonunuzun onaylaması gerekir.
+301|YouTube Google Hesabınızı kullanır. Güvenlik Google Hesabınızda yönetilir.
+302|Sarı “Reklam” etiketi bunun reklam olduğunu, video olmadığını gösterir.
+303|Bazı reklamlar birkaç saniye sonra “Atla” gösterir. Bazıları atlanamaz.
+304|Bir reklamdan alışveriş yapmadan veya para göndermeden önce iki kez düşünün.
+305|“Ödül kazandınız” veya “garantili yatırım” yorumları ve videoları dolandırıcılık olabilir.
+306|Ünlü veya YouTube çalışanı olduğunu söyleyip iletişim isteyen yorumları dikkate almayın.
+307|Emin değilseniz karar vermeden önce ailenize veya polise sorun.
+308|“İleri”ye, sonra “Bildir”e dokunun. Yükleyene kimin bildirdiği söylenmez.
+309|Kanalınıza kötü yorum yazan biri için onun kanalını açın ve üç noktaya dokunun.
+310|Artık videolarınıza yorum yapamaz.
+311|YouTube’da bir kanalı tamamen gizleyen düğme yoktur. “Kanalı önerme” onu önerilerinizden uzak tutar.
+312|Kısıtlı Mod yetişkinlere yönelik olabilecek videoları gizler. Kusursuz değildir.
+313|Ücretsiz YouTube: izleme, arama, abone olma, yorum, Shorts ve kendi kanalınız. Reklam gösterilir.
+314|YouTube Premium (aylık ücret): reklamsız, indirme ve ekran kapalıyken oynatma (arka planda oynatma).
+315|Fiyatlar ve avantajlar ülkeye ve kayıt şekline göre değişir. Fiyatı her zaman kayıt ekranında kontrol edin.
+316|Fiyatı ve ücretsiz deneme süresini okuyun. Kayıt için ödeme bilgisi gerekir.
+317|Ücretsiz denemeden sonra her ay ücret alınır. Alıştırma yaparken ödeme düğmesine dokunmayın.
+318|İndirilen videolar “Siz” sayfanızdaki “İndirilenler”dedir. İnternetsiz izleyin.
+319|İndirme çoğunlukla Premium özelliğidir. Bazı ülkelerde ücretsiz kullanıcılar bazı videoları indirebilir.
+320|Arka planda oynatma Premium özelliğidir. Premium olmadan uygulamadan çıkınca durur.
+321|Sonraki ekranda “İptale devam et”e dokunun.
+322|App Store üzerinden kaydolduysanız iPhone Ayarları’ndan iptal edin. “Ayarlar”ı açın.
+323|Üstteki adınıza, sonra “Abonelikler”e dokunun.
+324|“YouTube Premium”a, sonra “Aboneliği İptal Et”e dokunun.
+325|İptalden sonra ödediğiniz dönem bitene kadar Premium sizde kalır.
+326|Kanal adını ve herkese açık adı (@ ile başlayan adres) kontrol edin. Sonra değiştirebilirsiniz.
+327|Kanal açmak ücretsizdir. En az 13 yaşında olmalısınız (ülkeye göre değişebilir).
+328|“Ad”a dokunun ve yeni adı yazın.
+329|Adı 14 gün içinde iki kez değiştirebilirsiniz.
+330|Yuvarlak profil resmine dokunun.
+331|Galeri’den (iPhone’da Fotoğraflar) bir fotoğraf seçin, sonra “Kaydet”e dokunun.
+332|“Açıklama”ya dokunun ve kanalınızı anlatın. Örnek: Balkon bahçemden hikâyeler.
+333|Telefon numaranızı veya ev adresinizi yazmayın.
+334|“Herkese açık ad”a dokunun ve @’den sonraki adı değiştirin. Kullanılan adlar kabul edilmez.
+335|Herkese açık adı 14 gün içinde iki kez değiştirebilirsiniz.
+336|Alt ortadaki + düğmesine dokunun.
+337|İlk seferde fotoğraf ve videolara erişim izni istenir. “İzin ver”e dokunun.
+338|Yüklemek istediğiniz videoya dokunun.
+339|Fotoğraflar sorulunca “Tam Erişime İzin Ver” veya “Fotoğrafları Seç”i seçin.
+340|Konusunu anlatan kısa bir başlık yazın. Örnek: İlk domates hasadım
+341|Neyi, ne zaman ve nerede çektiğinizi birkaç satırla yazın.
+342|Yalnızca aileye göstermek için “Liste dışı”yı seçin ve bağlantıyı gönderin.
+343|Yükleme bitene kadar uygulamayı açık tutun. En iyisi Wi-Fi.
+344|İlk seferde kameraya ve mikrofona izin verin.
+345|Alttaki kırmızı daireye dokunun. Durdurmak için tekrar dokunun.
+346|Sağ alttaki onay işaretine (Bitti) dokunun.
+347|Sevdiğiniz bir şarkıya, sonra onay işaretine dokunun.
+348|Metninizi yazın ve “Bitti”ye dokunun. Taşımak için metni parmağınızla sürükleyin.
+349|Gereksiz kısmı kesmek için iki uçtaki tutamaçları sürükleyin, sonra “Bitti”ye dokunun.
+350|Bir açıklama yazın ve görünürlüğü kontrol edin.
+351|Play Store’da (iPhone’da App Store) “YouTube Studio”yu arayıp yükleyin.
+352|Uygulamayı açın. Kanal özetiniz (kontrol paneli) görünür.
+353|YouTube Studio, kanalınızı yönetmek için YouTube’un ücretsiz uygulamasıdır.
+354|“Görüntüleme”de videolarınızın son 28 günde kaç kez izlendiğini görün.
+355|Kontrol panelinde “Aboneler” toplamı ve son katılanları gösterir.
+356|“Yanıtla” ile yanıt verin ya da yorumu kaldırmak veya kullanıcıyı engellemek için üç noktaya dokunun.
+357|Yalnızca kendi çektiğiniz video, müzik ve fotoğrafları yükleyin.
+358|Müzik için YouTube Studio Ses Kitaplığı’ndaki ücretsiz parçaları kullanın.
+359|Telif hakkı hak talebi veya ihtarı alırsanız Studio’da “İçerik” bölümünden kontrol edin.
+360|Kamera
+361|Galeri
+362|Ayarlar
+363|Mesajlar
+364|Telefon
+365|Öğrenmek için örnek ekran
+366|Reklam içerir
+367|Yükle
+368|Android telefon ve tabletler için resmi YouTube uygulamasını edinin.
+369|Aç
+370|Fotoğraflar
+371|Fotoğraf ve Video
+372|Al
+373|Tümü
+374|Müzik
+375|Haberler
+376|Yemek
+377|Canlı
+378|Evde kolay kimchi çorbası
+379|Annemin Mutfağı · 25 B görüntüleme · 3 gün önce
+380|Parkta sabah yürüyüşü
+381|Doğa Yürüyüşleri · 8 B görüntüleme · 1 hafta önce
+382|Ana sayfa
+383|Shorts
+384|Abonelikler
+385|Siz
+386|Güncelle
+387|Yükleniyor…
+388|Google Hesabınız
+389|YouTube telefonunuzdaki Google Hesabı’nı kullanır.
+390|YouTube için yeni şifreye gerek yok.
+391|Kanal oluştur
+392|Geçmiş
+393|Tümünü göster
+394|Oynatma listeleri
+395|Daha sonra izle
+396|Beğenilen videolar
+397|Videolarınız
+398|İndirilenler
+399|Bir hesap seçin
+400|Hesap ekle
+401|Yalnızca alıştırma resmi. Kendi telefonunuzda oturum açın, birinin gönderdiği sayfada asla açmayın.
+402|Hesaplar
+403|Bu cihazdaki hesapları yönet
+404|YouTube’u oturum açmadan kullan
+405|Oturumu kapat
+406|YouTube’da ara
+407|kimchi çorbası tarifi
+408|sabah esneme hareketleri
+409|kimchi çorbası
+410|kolay kimchi çorbası
+411|Annemin Mutfağı
+412|Doğa Yürüyüşleri
+413|Bahçe Günlüğü
+414|Sağlık İpuçları
+415|Bugün
+416|Videolar
+417|Beğenme
+418|Paylaş
+419|Remiksle
+420|Abone ol
+421|Balkonuma domates ekiyorum
+422|Dinleniyor…
+423|sabah yürüyüşü
+424|Arama filtreleri
+425|Sıralama ölçütü
+426|Alaka düzeyi
+427|Tür
+428|Yükleme tarihi
+429|Herhangi bir zaman
+430|Süre
+431|Herhangi
+432|Annemin Mutfağı kimchi
+433|25 B görüntüleme · 3 gün önce
+434|182 B abone
+435|İndir
+436|Kaydet
+437|Yorumlar 128
+438|Bu tarif çok kolay. Teşekkürler!
+439|« 10 saniye
+440|Önce kimchiyi iyice yıkayın.
+441|Kalite
+442|Otomatik (480p)
+443|Oynatma hızı
+444|Normal
+445|Altyazılar
+446|Kapalı
+447|Ek ayarlar
+448|Altyazıları kapat
+449|İngilizce (otomatik oluşturuldu)
+450|Korece (otomatik çevrildi)
+451|Altyazı boyutu ve stili
+452|Metin boyutu
+453|Altyazı stili
+454|Siyah üzerine beyaz
+455|Geçerli videonun kalitesi
+456|Otomatik (önerilen)
+457|Daha yüksek resim kalitesi
+458|Veri tasarrufu
+459|Gelişmiş
+460|Galaxy hızlı paneli
+461|Tek parmakla yukarıdan aşağı kaydırın.
+462|“Otomatik döndür” veya “Dikey”i bulun.
+463|Otomatik döndür
+464|Açık: ekran telefonla birlikte döner.
+465|Dikey: ekran dik kalır.
+466|iPhone Denetim Merkezi
+467|Sağ üst köşeden aşağı kaydırın.
+468|Yuvarlak oklu kilidi bulun.
+469|Dikey Yön Kilidi
+470|Kırmızı: ekran dik kalır.
+471|Gri: ekran iPhone ile birlikte döner.
+472|Abone olundu
+473|Kişiselleştirilmiş
+474|Hiçbiri
+475|Abonelikten çık
+476|Annemin Mutfağı aboneliğinden çıkılsın mı?
+477|Bu kanalı artık Abonelikler’de görmeyeceksiniz.
+478|İptal
+479|Tüm abonelikler
+480|Yorumlar
+481|Yanıtla
+482|Bugün denedim, ailem çok sevdi.
+483|Yorum ekleyin…
+484|Yorum ekleyin
+485|Video için teşekkürler!
+486|Teşekkürler!
+487|Düzenle
+488|Sil
+489|Yorum silinsin mi?
+490|Yorumunuz kalıcı olarak silinsin mi?
+491|Ben de! Çok lezzetliydi.
+492|KakaoTalk
+493|E-posta
+494|Diğer
+495|Bağlantıyı kopyala
+496|Bağlantı kopyalandı
+497|Şununla paylaş
+498|Aile
+499|Şu tarife bak!
+500|Video bağlantısı mesajda zaten var.
+501|Bir kişi seçin, sonra Gönder’e dokunun.
+502|Paylaşım penceresi
+503|Galaxy ve iPhone’un her birinin kendi penceresi vardır.
+504|Kullanmak istediğiniz uygulamayı seçin.
+505|Mesaj
+506|Mina Song bahar yağmuru
+507|Mina Song oynatma listesi
+508|Bahar Yağmuru (Resmi Ses)
+509|Mina Song · 1,2 Mn görüntüleme · 2 yıl önce
+510|Mina Song – En Sevilenler Oynatma Listesi
+511|Mina Song · Oynatma listesi · 20 video
+512|bahar yağmuru Mina Song
+513|bahar yağmuru şarkı sözleri
+514|Otomatik oynatma
+515|Sonraki videoyu otomatik oynatır
+516|Videoyu döngüye al
+517|Videoyu şuraya kaydet…
+518|Sevdiğim şarkılar
+519|Yeni oynatma listesi
+520|balkon bahçesi
+521|balkon bahçesi domates
+522|İzlenmemiş
+523|Sıraya ekle
+524|Daha sonra izle’ye kaydet
+525|Oynatma listesine kaydet
+526|Videoyu indir
+527|İlgilenmiyorum
+528|Kanalı önerme
+529|Bildir
+530|Annemin Mutfağı · 12:05
+531|Doğa Yürüyüşleri · 6:40
+532|Oluştur
+533|Başlık
+534|Görünürlük
+535|Gizli
+536|Yeni başlayanlar için yumuşak tofu çorbası
+537|Annemin Mutfağı · 9:30
+538|Yemek listesinden kaldır
+539|TV’nizde
+540|TV’de YouTube uygulamasını açın.
+541|Ayarlar › TV koduyla bağla
+542|Mavi sayı kodunu not edin.
+543|Genel
+544|TV’de izle
+545|Bildirimler
+546|Veri tasarrufu
+547|TV kodunu girin
+548|Bağlı TV’ler
+549|Bir cihaz seçin
+550|Salon TV’si
+551|TV koduyla bağla
+552|Salon TV’sinde oynatılıyor
+553|Telefon uzaktan kumanda gibi çalışır.
+554|Telefonunuzu kilitleyebilirsiniz.
+555|Ses düzeyi
+556|Telefonun ses düğmelerine basın.
+557|TV’nin sesi değişir.
+558|Bağlantıyı kes
+559|Kontrol 1: Wi-Fi
+560|Telefon ve TV aynı Wi-Fi ağında.
+561|Yalnızca mobil veriyle yayın yapılamaz.
+562|Kontrol 2: Güncelleme
+563|Telefondaki YouTube’u güncelleyin.
+564|TV’deki YouTube’u güncelleyin.
+565|Kontrol 3: Yeniden başlatma
+566|TV’yi ve modemi kapatın.
+567|1 dakika bekleyin.
+568|Açın ve tekrar deneyin.
+569|Video kalitesi tercihleri
+570|Tüm geçmişi yönet
+571|Gizlilik
+572|Görünüm
+573|Cihaz temasını kullan
+574|Uygulama dili
+575|Cihaz dili
+576|Kısıtlı Mod
+577|Yetişkinlere yönelik olabilecek videoları gizler
+578|Mola vermemi hatırlat
+579|iPhone Ayarları
+580|Ayarlar › Uygulamalar › YouTube
+581|Eski iOS: Ayarlar › YouTube
+582|YouTube › Dil
+583|Yalnızca bu uygulama için dil seçin.
+584|Diğer uygulamalar iPhone dilinde kalır.
+585|Planlanmış özet
+586|Tüm bildirimleri günde bir kez al
+587|Abone olduğunuz kanalların etkinlikleri
+588|Önerilen videolar
+589|Yorumlarımdaki etkinlik
+590|Sonraki videoyu otomatik oynat
+591|Cep telefonu/tablet
+592|Veri tasarrufu modu
+593|Daha az mobil veri kullanır
+594|Video kalitesini düşür
+595|Yalnızca Wi-Fi ile indir
+596|Koyu tema
+597|Açık tema
+598|Tüm izleme geçmişini temizle
+599|İzleme geçmişini duraklat
+600|Arama geçmişinden kaldırılsın mı?
+601|Kaldır
+602|Tüm aboneliklerimi gizli tut
+603|Kaydedilen tüm oynatma listelerimi gizli tut
+604|Google Hesabı
+605|Hesap değiştir
+606|Google Hesabı › Güvenlik
+607|2 Adımlı Doğrulama’yı açın.
+608|Doğrulama kodunu asla kimseye söylemeyin.
+609|Başka yerde kullanmadığınız bir şifre kullanın.
+610|Reklam · 0:05
+611|Atla
+612|Reklamlar
+613|Reklamlar ücretsiz YouTube’u finanse eder.
+614|“Sponsorlu” ve “Reklam” ücretli içerik demektir.
+615|Satın almadan önce mağazayı kendiniz kontrol edin.
+616|Uyarı işaretleri
+617|Katılmadığınız çekilişten ödül
+618|Garantili kazanç veya “paranızı ikiye katlayın”
+619|Başka bir uygulamadan yazmanızı istemeleri
+620|Asla paylaşmayın
+621|Şifreler veya doğrulama kodları
+622|Banka veya kart numaraları
+623|Tanımadığınız kişilere para transferi
+624|Şüphe duyarsanız
+625|Durun ve yanıt vermeyin.
+626|Güvendiğiniz birine sorun.
+627|Yorumu veya videoyu bildirin.
+628|Videoyu bildir
+629|Cinsel içerik
+630|Şiddet içeren veya itici içerik
+631|Nefret söylemi veya taciz içeren içerik
+632|Zararlı veya tehlikeli eylemler
+633|Spam veya yanıltıcı içerik
+634|Bildirim gönderildi
+635|YouTube videoyu inceler.
+636|Adınız yükleyene gösterilmez.
+637|Size ücretsiz hediye
+638|İlk domates hasadım
+639|Kanalı paylaş
+640|Kullanıcıyı engelle
+641|Kullanıcıyı bildir
+642|Ücretsiz YouTube
+643|Video izleme ve arama
+644|Abone olma, beğenme ve yorum
+645|Shorts ve video yapma
+646|Reklam gösterilir
+647|YouTube Premium (ücretli)
+648|Reklamsız
+649|Çevrimdışı izlemek için video indirme
+650|Arka planda oynatma
+651|YouTube Music Premium dahil
+652|YouTube Premium edinin
+653|Kaydolmadan önce
+654|Aylık fiyatı kontrol edin.
+655|Ücretsiz denemenin bitiş tarihini not edin.
+656|Aile ve öğrenci planları daha ucuz olabilir.
+657|İndirme kalitesi
+658|Yüksek (720p)
+659|Standart (480p)
+660|Düşük (144p)
+661|Arka plan ve indirmeler
+662|Her zaman açık
+663|Kulaklık veya harici hoparlör
+664|Satın alma işlemleri ve üyelikler
+665|YouTube Premium
+666|Sonraki ödeme: 1 Ara
+667|Devre dışı bırak
+668|Ayarlar › adınız › Abonelikler
+669|YouTube Premium › Aboneliği İptal Et
+670|Web’de veya Android’de kaydolduysanız YouTube uygulamasından iptal edin.
+671|Kanalınızı oluşturun
+672|Kanal oluştur
+673|Ad
+674|Herkese açık ad
+675|Kanalı görüntüle ›
+676|Kanalı görüntüle
+677|Kanalı düzenle
+678|Videoları yönet
+679|Açıklama
+680|İzleyicilere kanalınızı anlatın
+681|Profil resmi
+682|Net bir fotoğraf veya logo seçin.
+683|Başkalarının fotoğraflarını kullanmayın.
+684|Balkon bahçemden hikâyeler.
+685|Short oluştur
+686|Video yükle
+687|Canlı yayın yap
+688|Gönderi oluştur
+689|Erişime izin ver
+690|Galaxy: “İzin ver” YouTube’un galerinizi görmesini sağlar.
+691|Bunu sonra telefon ayarlarından değiştirebilirsiniz.
+692|Fotoğraflar erişimi
+693|iPhone: “Tam Erişime İzin Ver” tüm videoları gösterir.
+694|“Fotoğrafları Seç” yalnızca seçtiklerinizi gösterir.
+695|Ayrıntı ekle
+696|İleri
+697|Başlık oluştur
+698|Açıklama ekle
+699|Temmuzda balkonumda domates topluyorum.
+700|Herkese açık
+701|Herkes
+702|Liste dışı
+703|Bağlantıya sahip herkes
+704|Yalnızca siz
+705|Kitle seçin
+706|Video yükle
+707|Bu video çocuklara özel mi? Birçok ülkede yasa gereğidir.
+708|Kitle
+709|Evet, çocuklara özel
+710|Hayır, çocuklara özel değil
+711|Ses ekle
+712|Çevir
+713|Hız
+714|Zamanlayıcı
+715|Ekle
+716|Yalnızca listedeki müzikleri kullanın.
+717|Diğer müzikler telif hakkı nedeniyle engellenebilir.
+718|Ses
+719|Metin
+720|Zaman çizelgesi
+721|Filtreler
+722|Balkonumun domatesleri
+723|Başı kesmek için sol tutamacı sürükleyin.
+724|Sonu kesmek için sağ tutamacı sürükleyin.
+725|Short yükle
+726|Açıklama
+727|Geliştirici: Google LLC
+728|Kanalınızla aynı Google Hesabı ile oturum açın.
+729|Kanal kontrol paneli
+730|Görüntüleme
+731|Son 28 gün
+732|Aboneler
+733|Son 28 günde +12
+734|İzlenme süresi (saat)
+735|Kontrol paneli
+736|İçerik
+737|Analizler
+738|Para kazan
+739|@sunny_days: Ne güzel domatesler!
+740|@spam77: Ücretsiz hediye, bana yaz
+741|İnceleme için bekletiliyor
+742|Telif hakkının temelleri
+743|Kendi videolarınız: olur
+744|TV programları, filmler, başkalarının videoları: olmaz
+745|Satın aldığınız şarkılar: yine de yüklenmez
+746|Ses Kitaplığı
+747|Ücretsiz müzik ve ses efektleri
+748|Bazı parçalar sanatçının adını belirtmenizi ister
+749|Örnek YouTube ekranı: {x}
+750|iPhone ve iPad için resmi YouTube uygulamasını edinin.
+751|Videonun üstündeki dişliye (Ayarlar) dokunun.
