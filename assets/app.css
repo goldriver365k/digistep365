@@ -457,3 +457,18 @@ body { font-family: var(--font); font-size: var(--fs-body); line-height: 1.7; }
 .ssr { max-width: var(--wrap); }
 .toc > li, .lesson-list > li { display: grid; }
 .home-hero__marks .chip-mark { flex: none; }
+
+/* 상단 로고: 파나플렉스 라이트박스 + 은은한 자체 발광 (HelloLife365 계열 공통 스타일) */
+.topbar__brand {
+  display: inline-flex; align-items: center; gap: 8px; margin: 6px 4px; padding: 4px 14px; min-height: 0; border-radius: 10px;
+  background: radial-gradient(ellipse at 50% 35%, #fff 0%, #f5f8ff 60%, #e1e8fb 100%);
+  box-shadow: 0 0 0 2px #c9ced2, 0 0 0 4px #5b6166, 0 0 6px 1px rgb(110 160 255 / .3), 0 0 14px 3px rgb(80 130 240 / .16), inset 0 0 12px rgb(255 255 255 / .95);
+  animation: hl-sign 3.2s ease-in-out infinite;
+}
+.topbar__brand .logo-text { color: #102BB7 !important; }
+.topbar__brand .logo-text b { color: #29982F !important; }
+.topbar__brand .logo-sub { color: #4a5568 !important; }
+.topbar__brand .logo-mark { background: none !important; padding: 0 !important; height: 2.4rem !important; }
+@keyframes hl-sign { 50% { box-shadow: 0 0 0 2px #c9ced2, 0 0 0 4px #5b6166, 0 0 8px 2px rgb(110 160 255 / .38), 0 0 18px 4px rgb(80 130 240 / .22), inset 0 0 12px rgb(255 255 255 / .95); } }
+@media (prefers-reduced-motion: reduce) {
+  .topbar__brand { animation: none; } }
