@@ -109,7 +109,7 @@ function topbar({ back, backLabel = '뒤로', title = '' } = {}) {
 /* ---------- 화면: 홈 ---------- */
 
 function viewHome() {
-  document.title = '휴대폰 사용법 | 갤럭시·아이폰·카카오톡 사용법 | DigiStep365';
+  document.title = '휴대폰 사용법·스마트폰 사용법 | 디지털 배움 DigiStep365';
   return `${topbar()}
   <section class="band home-band">
     <div class="band__in home-hero">
