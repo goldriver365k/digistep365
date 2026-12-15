@@ -8,8 +8,18 @@
   const get = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
   const set = (v) => { try { localStorage.setItem(KEY, v); } catch { /* ignore */ } };
   let loaded = false;
+  // 네이버 애널리틱스(서비스 ID는 공개되는 값): 방문 통계 동의 후에만 불러온다. 한국어 앱의 #/ 화면 전환도 페이지뷰로 센다.
+  const loadNaver = () => {
+    window.wcs_add = window.wcs_add || {}; window.wcs_add['wa'] = '20350cc00da7d00';
+    const n = document.createElement('script');
+    n.async = true; n.src = 'https://wcs.pstatic.net/wcslog.js';
+    n.onload = () => { if (window.wcs && window.wcs_do) window.wcs_do(); };
+    document.head.appendChild(n);
+    window.addEventListener('hashchange', () => { if (window.wcs && window.wcs_do) window.wcs_do(); });
+  };
   const load = () => {
     if (loaded) return; loaded = true;
+    loadNaver();
     if (window.__dsGtmHead) {
       // GTM is already on the page (Consent Mode): just allow analytics cookies.
       window.gtag('consent', 'update', { analytics_storage: 'granted' });
