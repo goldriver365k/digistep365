@@ -3,6 +3,8 @@
 export const CONTACT_EMAIL = 'goldriver365@gmail.com';
 export const SITE_HOME = 'https://digistep365.com/';
 export const TERMS_DATE = '2026-11-26';
+// 개인정보처리방침만 따로 갱신한 날짜(네이버 애널리틱스 추가). 이용약관 시행일은 그대로 둔다.
+export const PRIVACY_DATE = '2026-12-16';
 
 /**
  * Per language:

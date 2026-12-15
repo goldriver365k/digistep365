@@ -12,7 +12,7 @@ import { renderScreen, setTranslator } from '../assets/screens.js';
 import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
-import { siteFooter, FOOTER, CONTACT_EMAIL, TERMS_DATE } from '../i18n/footer.js';
+import { siteFooter, FOOTER, CONTACT_EMAIL, TERMS_DATE, PRIVACY_DATE } from '../i18n/footer.js';
 import { buildKakaotalk } from './build-kakaotalk.mjs';
 import { buildWhatsapp, waCourse, loadCatalog as loadWaCatalog } from './build-whatsapp.mjs';
 import { renderWhatsApp, setWaTranslator } from '../assets/whatsapp-screens.js';
@@ -575,6 +575,29 @@ ${footer(false, alternates, note)}
 `;
 }
 
+// 네이버 애널리틱스 안내(통계 동의 시에만 로드되는 도구). 방문 통계 동의 설정이 있는 사이트에서만 개인정보처리방침에 붙인다.
+const NAVER_NOTE = {
+  "en": "We also use Naver Analytics (NAVER Corp.) to count visits. It is loaded only if you accept analytics cookies in the notice, and it collects usage information such as pages visited, visit time, device and browser type and approximate region through cookies. Nothing is loaded if you decline.",
+  "es": "También usamos Naver Analytics (NAVER Corp.) para contar visitas. Solo se carga si aceptas las cookies de estadísticas en el aviso y recopila mediante cookies información de uso como las páginas visitadas, la hora, el tipo de dispositivo y navegador y la región aproximada. Si lo rechazas, no se carga nada.",
+  "pt": "Também usamos o Naver Analytics (NAVER Corp.) para contar visitas. Ele só é carregado se você aceitar os cookies de estatísticas no aviso e coleta, por cookies, informações de uso como páginas visitadas, horário, tipo de dispositivo e navegador e região aproximada. Se você recusar, nada é carregado.",
+  "de": "Außerdem nutzen wir Naver Analytics (NAVER Corp.), um Besuche zu zählen. Es wird nur geladen, wenn Sie im Hinweis Statistik-Cookies akzeptieren, und erfasst per Cookie Nutzungsdaten wie besuchte Seiten, Besuchszeit, Geräte- und Browsertyp sowie ungefähre Region. Bei Ablehnung wird nichts geladen.",
+  "fr": "Nous utilisons aussi Naver Analytics (NAVER Corp.) pour compter les visites. Il n'est chargé que si vous acceptez les cookies de statistiques dans l'avis et collecte par cookies des informations d'usage comme les pages visitées, l'heure, le type d'appareil et de navigateur et la région approximative. Si vous refusez, rien n'est chargé.",
+  "hi": "हम विज़िट गिनने के लिए Naver Analytics (NAVER Corp.) का भी उपयोग करते हैं। यह तभी लोड होता है जब आप सूचना में आँकड़ा कुकी स्वीकार करते हैं, और कुकी के ज़रिए देखे गए पेज, समय, डिवाइस और ब्राउज़र का प्रकार तथा अनुमानित क्षेत्र जैसी उपयोग जानकारी एकत्र करता है। मना करने पर कुछ भी लोड नहीं होता।",
+  "id": "Kami juga memakai Naver Analytics (NAVER Corp.) untuk menghitung kunjungan. Layanan ini dimuat hanya jika Anda menerima cookie statistik pada pemberitahuan, dan mengumpulkan informasi penggunaan seperti halaman yang dikunjungi, waktu, jenis perangkat dan browser, serta perkiraan wilayah melalui cookie. Jika Anda menolak, tidak ada yang dimuat.",
+  "vi": "Chúng tôi cũng dùng Naver Analytics (NAVER Corp.) để đếm lượt truy cập. Công cụ này chỉ được tải nếu bạn đồng ý cookie thống kê trong thông báo, và thu thập qua cookie các thông tin sử dụng như trang đã xem, thời gian, loại thiết bị và trình duyệt, khu vực gần đúng. Nếu bạn từ chối, sẽ không tải gì cả.",
+  "th": "เรายังใช้ Naver Analytics (NAVER Corp.) เพื่อนับการเข้าชม โดยจะโหลดก็ต่อเมื่อคุณยอมรับคุกกี้สถิติในประกาศ และเก็บข้อมูลการใช้งาน เช่น หน้าที่เข้าชม เวลา ประเภทอุปกรณ์และเบราว์เซอร์ และพื้นที่โดยประมาณ ผ่านคุกกี้ หากคุณปฏิเสธ จะไม่มีการโหลดสิ่งใดเลย",
+  "ja": "訪問数の集計に NAVER アナリティクス(Naver Analytics、NAVER Corp.)も使います。お知らせで統計用クッキーに同意した場合のみ読み込まれ、閲覧したページ、時刻、端末・ブラウザの種類、おおよその地域などの利用情報をクッキーで収集します。同意しない場合は何も読み込まれません。",
+  "zh-Hans": "我们还使用 Naver Analytics(NAVER Corp.)统计访问量。只有在您于提示中接受统计 Cookie 时才会加载,并通过 Cookie 收集访问的页面、时间、设备和浏览器类型、大致地区等使用信息。如果您拒绝,则不会加载任何内容。",
+  "zh-Hant": "我們也使用 Naver Analytics(NAVER Corp.)統計造訪量。只有在您於提示中接受統計 Cookie 時才會載入,並透過 Cookie 蒐集造訪的頁面、時間、裝置與瀏覽器類型、大致地區等使用資訊。若您拒絕,則不會載入任何內容。",
+  "it": "Usiamo anche Naver Analytics (NAVER Corp.) per contare le visite. Viene caricato solo se accetti i cookie statistici nell'avviso e raccoglie tramite cookie informazioni d'uso come pagine visitate, orario, tipo di dispositivo e browser e area approssimativa. Se rifiuti, non viene caricato nulla.",
+  "ar": "نستخدم أيضًا Naver Analytics (NAVER Corp.) لحساب الزيارات. لا يُحمَّل إلا إذا قبلت ملفات تعريف الارتباط الإحصائية في الإشعار، ويجمع عبر ملفات تعريف الارتباط معلومات الاستخدام مثل الصفحات التي زرتها والوقت ونوع الجهاز والمتصفح والمنطقة التقريبية. وإذا رفضت فلن يُحمَّل شيء.",
+  "ru": "Мы также используем Naver Analytics (NAVER Corp.) для подсчёта посещений. Он загружается только если вы приняли статистические cookie в уведомлении, и собирает с помощью cookie сведения об использовании: посещённые страницы, время, тип устройства и браузера, примерный регион. Если вы откажетесь, ничего не загружается.",
+  "tr": "Ziyaretleri saymak için ayrıca Naver Analytics (NAVER Corp.) kullanıyoruz. Yalnızca bildirimde istatistik çerezlerini kabul ederseniz yüklenir ve çerezler aracılığıyla ziyaret edilen sayfalar, zaman, cihaz ve tarayıcı türü ile yaklaşık bölge gibi kullanım bilgilerini toplar. Reddederseniz hiçbir şey yüklenmez.",
+  "ms": "Kami juga menggunakan Naver Analytics (NAVER Corp.) untuk mengira lawatan. Ia dimuatkan hanya jika anda menerima kuki statistik dalam notis, dan mengumpul maklumat penggunaan seperti halaman yang dilawati, masa, jenis peranti dan pelayar serta kawasan anggaran melalui kuki. Jika anda menolak, tiada apa yang dimuatkan.",
+  "fil": "Gumagamit din kami ng Naver Analytics (NAVER Corp.) para bilangin ang mga pagbisita. Nilo-load lamang ito kung tatanggapin mo ang statistics cookies sa abiso, at kinokolekta nito sa pamamagitan ng cookies ang impormasyon sa paggamit gaya ng mga binisitang pahina, oras, uri ng device at browser, at tinatayang rehiyon. Kapag tumanggi ka, walang ilo-load.",
+  "bn": "আমরা ভিজিট গণনার জন্য Naver Analytics (NAVER Corp.)-ও ব্যবহার করি। বিজ্ঞপ্তিতে পরিসংখ্যান কুকি গ্রহণ করলেই এটি লোড হয় এবং কুকির মাধ্যমে দেখা পেজ, সময়, ডিভাইস ও ব্রাউজারের ধরন এবং আনুমানিক অঞ্চলের মতো ব্যবহারের তথ্য সংগ্রহ করে। প্রত্যাখ্যান করলে কিছুই লোড হয় না।"
+};
+
 function privacyPage() {
   const { UI } = L;
   const alternates = allLangs('privacy/');
@@ -590,6 +613,7 @@ ${header()}
 <p>${UI.privacySaved}</p>
 <h2>${UI.privacyAnalyticsH}</h2>
 <p>${AN ? UI.privacyAnalyticsOn : UI.privacyAnalyticsOff}</p>
+${AN ? `<p>${NAVER_NOTE[L.code] ?? NAVER_NOTE.en}</p>` : ''}
 ${AN ? `<p><button type="button" class="btn" data-consent-reset>${UI.privacyReset}</button></p>` : ''}
 <h2>${F.privacyShareH}</h2>
 <p>${F.privacyShare}</p>
@@ -597,7 +621,7 @@ ${AN ? `<p><button type="button" class="btn" data-consent-reset>${UI.privacyRese
 <p>${UI.privacyLinks}</p>
 <h2>${F.privacyContactH}</h2>
 <p>${F.privacyContact} <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
-<p class="based">${F.effective}: ${TERMS_DATE}</p>
+<p class="based">${F.effective}: ${PRIVACY_DATE}</p>
 </main>
 ${footer(false, alternates)}
 </body>

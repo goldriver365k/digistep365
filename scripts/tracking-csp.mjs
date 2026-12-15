@@ -1,5 +1,8 @@
 // https://developers.google.com/tag-platform/security/guides/csp
 const GTM = 'https://www.googletagmanager.com';
+// 네이버 애널리틱스(wcslog.js 는 ssl.pstatic.net 의 보조 모듈도 불러온다)
+const NAVER_SCRIPTS = ['https://wcs.pstatic.net', 'https://ssl.pstatic.net'];
+const NAVER_PIXEL = ['https://wcs.naver.com'];
 const GA = 'https://*.google-analytics.com';
 const GOOGLE = 'https://www.google.com';
 const ADS_SCRIPT = 'https://www.googleadservices.com';
@@ -26,10 +29,10 @@ export function trackingCsp(base, { gtmId, ga4Id }) {
 
   const adsScripts = gtmId ? [ADS_SCRIPT, GOOGLE, ADS_CONVERSION] : [];
   const adsEndpoints = gtmId ? [ADS_SCRIPT, ...ADS_PIXEL, ...REGIONAL_GOOGLE] : [];
-  allow('script-src', [GTM, ...adsScripts]);
-  allow('script-src-elem', [GTM, ...adsScripts], 'script-src');
-  allow('img-src', [GTM, GA, ...(gtmId ? [GOOGLE, ...adsEndpoints] : [])]);
-  allow('connect-src', [GTM, GA, 'https://analytics.google.com', 'https://*.analytics.google.com', GOOGLE, ...adsEndpoints,
+  allow('script-src', [...NAVER_SCRIPTS, GTM, ...adsScripts]);
+  allow('script-src-elem', [...NAVER_SCRIPTS, GTM, ...adsScripts], 'script-src');
+  allow('img-src', [...NAVER_PIXEL, 'https://wcs.pstatic.net', GTM, GA, ...(gtmId ? [GOOGLE, ...adsEndpoints] : [])]);
+  allow('connect-src', [...NAVER_PIXEL, GTM, GA, 'https://analytics.google.com', 'https://*.analytics.google.com', GOOGLE, ...adsEndpoints,
     ...(gtmId ? ['https://ad.doubleclick.net'] : [])]);
   if (gtmId) allow('frame-src', [GTM]);
 

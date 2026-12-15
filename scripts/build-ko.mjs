@@ -16,7 +16,7 @@ import { BASE } from '../data/galaxy/helpers.js';
 import { renderScreen, setTranslator } from '../assets/screens.js';
 import { renderKakao } from '../assets/kakao-screens.js';
 import { SITE_URL, BRAND_TAGLINE, LANGUAGES } from '../i18n/languages.js';
-import { siteFooter, CONTACT_EMAIL, SITE_HOME, TERMS_DATE } from '../i18n/footer.js';
+import { siteFooter, CONTACT_EMAIL, SITE_HOME, TERMS_DATE, PRIVACY_DATE } from '../i18n/footer.js';
 import { TOPIC, DESC_TAIL, COURSE_SEO, HUB_SEO, HOME_SEO } from '../i18n/ko-seo.js';
 import { metaOf } from '../data/galaxy/meta.js';
 import { kakaoCourse, DISCLAIMER as KAKAO_DISCLAIMER } from './build-kakaotalk.mjs';
@@ -309,7 +309,7 @@ ${footer()}
 const allAlts = (suffix) => Object.fromEntries(LANGUAGES.filter((x) => x.code !== 'ko').map((x) => [x.code, `/${x.code.toLowerCase()}/${suffix}`]));
 
 /** 정책 페이지 공통 틀 */
-function policyPage({ path, title, h1, desc, sections, en }) {
+function policyPage({ path, title, h1, desc, sections, en, date = TERMS_DATE }) {
   const crumbs = [['처음 화면', '/'], [h1, path]];
   return `${head({ title: `${title} | DigiStep365`, desc, path, crumbs, alternates: allAlts(en.replace(/^\/en\//, '')) })}
 <body>
@@ -318,7 +318,7 @@ ${header()}
 ${crumbNav(crumbs)}
 <h1>${h1}</h1>
 ${sections.map(([h, body]) => `<h2>${h}</h2>\n${body}`).join('\n')}
-<p class="based">시행일: ${TERMS_DATE}</p>
+<p class="based">시행일: ${date}</p>
 </main>
 ${footer()}
 </body>
@@ -329,10 +329,10 @@ const mail = `<a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>`;
 
 function privacyPage() {
   const analytics = GTM
-    ? '<p>수업을 더 좋게 만들기 위해 구글 태그 관리자(Google Tag Manager)와 구글 애널리틱스(Google Analytics 4)로 방문 통계를 냅니다.</p><ul><li><b>‘좋아요’를 누른 경우:</b> 방문 통계 쿠키(무작위 식별값), 본 페이지 주소와 제목, 들어온 경로, 기기·브라우저 종류, 화면 크기, 대략적인 지역(국가·도시 수준)</li><li><b>‘괜찮아요’를 누르거나 고르지 않은 경우:</b> 쿠키를 쓰지 않고, 쿠키 없는 집계 신호(페이지 주소, 기기 종류 등)만 구글에 보내져 대략적인 방문 수를 셉니다.</li><li>광고용 저장(ad_storage)·광고 개인화는 항상 사용하지 않습니다.</li></ul>'
+    ? '<p>수업을 더 좋게 만들기 위해 구글 태그 관리자(Google Tag Manager)와 구글 애널리틱스(Google Analytics 4), 그리고 네이버 애널리틱스(Naver Analytics)로 방문 통계를 냅니다.</p><ul><li><b>‘좋아요’를 누른 경우:</b> 방문 통계 쿠키(무작위 식별값), 본 페이지 주소와 제목, 들어온 경로, 기기·브라우저 종류, 화면 크기, 대략적인 지역(국가·도시 수준)</li><li><b>‘괜찮아요’를 누르거나 고르지 않은 경우:</b> 쿠키를 쓰지 않고, 쿠키 없는 집계 신호(페이지 주소, 기기 종류 등)만 구글에 보내져 대략적인 방문 수를 셉니다.</li><li><b>네이버 애널리틱스:</b> ‘좋아요’를 누른 경우에만 불러옵니다. 방문한 페이지, 방문 시각, 기기·브라우저 종류, 대략적인 지역 같은 이용 정보를 쿠키로 수집하며, ‘괜찮아요’를 누르거나 고르지 않으면 불러오지 않습니다.</li><li>광고용 저장(ad_storage)·광고 개인화는 항상 사용하지 않습니다.</li></ul>'
     : GA ? '<p>‘좋아요’를 누른 분에 한해 구글 애널리틱스로 방문 수와 많이 본 수업을 셉니다. ‘괜찮아요’를 누르면 아무것도 불러오지 않습니다.</p>' : '<p>현재 방문 통계 도구를 쓰지 않습니다.</p>';
   return policyPage({
-    path: '/privacy/', title: '개인정보처리방침', h1: '개인정보처리방침', en: '/en/privacy/',
+    date: PRIVACY_DATE, path: '/privacy/', title: '개인정보처리방침', h1: '개인정보처리방침', en: '/en/privacy/',
     desc: '개인정보처리방침: 회원 가입 없이 이용하며, 수업 진도는 내 브라우저에만 저장돼요. 방문 통계와 문의 처리 안내.',
     sections: [
       ['1. 기본 원칙', '<p>DigiStep365(이하 ‘사이트’)는 회원 가입 없이 이용하는 무료 교육 사이트입니다. 이름, 전화번호, 주민등록번호 같은 개인정보를 입력받지 않으며, 「개인정보 보호법」 등 관련 법령을 지킵니다.</p>'],
@@ -340,9 +340,9 @@ function privacyPage() {
 <p><b>② 방문 통계</b></p>${analytics}
 <p><b>③ 문의 메일</b> — 이메일로 문의하시면 보내신 이메일 주소와 내용을 답변하는 데에만 씁니다.</p>
 <p><b>④ 접속 기록</b> — 웹사이트를 전송하는 호스팅 서버(Netlify)가 보안과 안정적인 운영을 위해 IP 주소, 접속 시각, 요청한 주소 같은 기본 접속 기록을 자동으로 남길 수 있습니다.</p>`],
-      ['3. 보유 및 파기', '<ul><li>기기에 저장된 정보: 브라우저의 ‘사이트 데이터 삭제’로 언제든 바로 지울 수 있습니다.</li><li>방문 통계: 구글 애널리틱스의 데이터 보존 설정(최대 14개월)에 따라 자동 삭제됩니다.</li><li>문의 메일: 답변을 마친 뒤 1년 이내에 삭제합니다(법령상 보관 의무가 있으면 그 기간).</li><li>접속 기록: 호스팅 업체의 보관 정책에 따라 자동 삭제됩니다.</li></ul>'],
+      ['3. 보유 및 파기', '<ul><li>기기에 저장된 정보: 브라우저의 ‘사이트 데이터 삭제’로 언제든 바로 지울 수 있습니다.</li><li>방문 통계: 구글 애널리틱스의 데이터 보존 설정(최대 14개월)과 네이버 애널리틱스의 보관 설정에 따라 자동 삭제됩니다.</li><li>문의 메일: 답변을 마친 뒤 1년 이내에 삭제합니다(법령상 보관 의무가 있으면 그 기간).</li><li>접속 기록: 호스팅 업체의 보관 정책에 따라 자동 삭제됩니다.</li></ul>'],
       ['4. 제3자 제공', '<p>개인정보를 다른 사람이나 회사에 제공하지 않습니다. 법령에 따라 요구되는 경우는 예외입니다.</p>'],
-      ['5. 처리 위탁 및 국외 이전', '<p>사이트 운영을 위해 아래 업체의 서비스를 씁니다. 각 업체는 미국 등 국외에서 정보를 처리할 수 있습니다.</p><ul><li><b>Google LLC</b> — 방문 통계(구글 태그 관리자·구글 애널리틱스). 방문할 때 인터넷으로 전송.</li><li><b>Netlify, Inc.</b> — 웹사이트 호스팅·전송(접속 기록). 방문할 때 인터넷으로 전송.</li></ul><p>방문 통계를 원하지 않으면 동의 상자에서 ‘괜찮아요’를 누르거나 아래 ‘선택 다시 하기’로 바꿀 수 있습니다.</p>'],
+      ['5. 처리 위탁 및 국외 이전', '<p>사이트 운영을 위해 아래 업체의 서비스를 씁니다. 각 업체는 미국 등 국외에서 정보를 처리할 수 있습니다.</p><ul><li><b>Google LLC</b> — 방문 통계(구글 태그 관리자·구글 애널리틱스). 방문할 때 인터넷으로 전송.</li><li><b>네이버 주식회사(NAVER Corp., 대한민국)</b> — 방문 통계(네이버 애널리틱스). ‘좋아요’를 누른 경우에만 방문할 때 인터넷으로 전송.</li><li><b>Netlify, Inc.</b> — 웹사이트 호스팅·전송(접속 기록). 방문할 때 인터넷으로 전송.</li></ul><p>방문 통계를 원하지 않으면 동의 상자에서 ‘괜찮아요’를 누르거나 아래 ‘선택 다시 하기’로 바꿀 수 있습니다.</p>'],
       ['6. 공유 버튼', '<p>하단의 카카오톡·페이스북·WhatsApp 버튼은 누를 때만 해당 서비스(카카오, Meta, WhatsApp)를 엽니다. 사이트가 그 서비스에 정보를 보내지 않으며, 열린 뒤에는 각 서비스의 개인정보처리방침이 적용됩니다. ‘주소 복사’, ‘QR코드’, ‘공유하기’는 내 기기 안에서만 동작합니다.</p>'],
       ['7. 쿠키 설정과 거부', `<p>처음 방문하면 방문 통계 동의 상자가 나옵니다. 언제든 선택을 바꿀 수 있고, 브라우저 설정에서 쿠키를 지우거나 막을 수도 있습니다(막아도 수업은 모두 볼 수 있습니다).</p>${AN ? '<p><button type="button" class="btn" data-consent-reset>방문 통계 선택 다시 하기</button></p>' : ''}`],
       ['8. 이용자의 권리', `<p>개인정보의 열람·정정·삭제·처리정지를 요구할 수 있습니다. ${mail}로 알려 주시면 지체 없이 처리합니다.</p>`],
