@@ -74,14 +74,13 @@
   const css = document.createElement('link');
   css.rel = 'stylesheet'; css.href = '/assets/hl-bar.css';
   document.head.appendChild(css);
+  css.href = '/assets/hl-bar.css?v=20261215';
   const bar = document.createElement('div');
   bar.className = 'hl-bar';
-  const a = document.createElement('a');
-  a.href = 'https://hellolife365.com';
-  const arrow = document.createElement('span'); arrow.setAttribute('aria-hidden', 'true'); arrow.textContent = '🏠';
-  const name = document.createElement('span'); name.textContent = 'HelloLife365';
-  const label = document.createElement('span'); label.textContent = L[key] || L.en;
-  a.append(arrow, name, label); bar.appendChild(a);
+  const txt = L[key] || L.en;
+  // 토끼가 달려가며 글자가 나타난다(고정 문구만 사용, 사용자 입력 없음)
+  bar.innerHTML = '<a href="https://hellolife365.com" aria-label="HelloLife365 ' + txt + '"><span class="hl-txt"><span class="hl-t"><span aria-hidden="true">🏠</span><b>HelloLife365</b><span class="hl-sub"></span></span><span class="hl-run" aria-hidden="true"><svg class="hl-rab" viewBox="0 0 56 56" width="44" height="44" aria-hidden="true" focusable="false"><ellipse cx="20" cy="14" rx="5" ry="12" fill="#fff" stroke="#18483F" stroke-width="2.5"/><ellipse cx="36" cy="14" rx="5" ry="12" fill="#fff" stroke="#18483F" stroke-width="2.5"/><ellipse cx="20" cy="15" rx="2" ry="7" fill="#FFB7C3"/><ellipse cx="36" cy="15" rx="2" ry="7" fill="#FFB7C3"/><circle cx="28" cy="35" r="17" fill="#fff" stroke="#18483F" stroke-width="2.5"/><circle cx="22" cy="33" r="2.2" fill="#18483F"/><circle cx="34" cy="33" r="2.2" fill="#18483F"/><path d="M25 40q3 3 6 0" fill="none" stroke="#18483F" stroke-width="2.2" stroke-linecap="round"/><path d="M14 46q14 8 28 0" fill="none" stroke="#F2B100" stroke-width="5" stroke-linecap="round"/></svg></span></span></a>';
+  bar.querySelector('.hl-sub').textContent = txt;
   const first = document.body.firstElementChild;
   if (first && first.tagName === 'A' && /sr-only|skip/.test(first.className)) first.after(bar); else document.body.prepend(bar);
 })();
